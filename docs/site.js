@@ -26,7 +26,8 @@
           paint: { 'raster-brightness-max': ['interpolate', ['linear'], ['zoom'], 5, 0.45, 12, 0.8],
                    'raster-saturation': ['interpolate', ['linear'], ['zoom'], 5, -0.5, 12, -0.1] } }] }
   });
-  const ready = new Promise(r => map.once('load', r));   // listen now: the data may arrive after the map has loaded
+  const ready = new Promise(r => map.once('load', r));
+  ready.then(() => { const el = document.querySelector('.maplibregl-ctrl-attrib'); if (el && innerWidth <= 760) { el.classList.remove('maplibregl-compact-show'); el.removeAttribute('open'); } });   // listen now: the data may arrive after the map has loaded
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Imagery: Esri, Maxar, Earthstar Geographics' }));
