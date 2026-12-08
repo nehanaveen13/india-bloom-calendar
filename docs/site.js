@@ -42,7 +42,7 @@
 
   let trees, calendar, points;
   try {
-    const get = f => fetch('data/' + f).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+    const get = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
     const [t, c, p] = await Promise.all([get('trees.json'), get('calendar.json'), get('sightings.json')]);
     trees = t; calendar = c.trees; points = p;
   } catch (e) {
