@@ -1,11 +1,15 @@
-"""Download every research-grade sighting of each tree in India.
+"""Download every photo sighting of each tree in India from iNaturalist.
 
-    python scripts/02_inat_download.py --test      # 3 trees, prints a data check
+    python scripts/02_inat_download.py --test      # 3 trees
     python scripts/02_inat_download.py             # all 24 trees
 
-Run 01_species.py first. Writes data/clean/sightings.csv with one row per
-sighting: tree, date, coordinates, whether it was tagged flowering, licence
-and the sighting's id (so the site can link back to the photo).
+Run 01_species.py first. Street trees are planted, and iNaturalist files planted
+trees as "casual" rather than "research grade", so this keeps every sighting that
+has a photo, a date and a place, and records its grade. Only sightings whose
+owners chose CC0, CC BY or CC BY-NC are pulled.
+
+Writes data/clean/sightings.csv (one row per sighting) and data/clean/states.csv
+(the iNaturalist place id of each state, used for the effort baseline).
 """
 
 import argparse
@@ -16,31 +20,27 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import inat  # noqa: E402
+from regions import region_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SPECIES = ROOT / "data" / "clean" / "species.csv"
 OUT = ROOT / "data" / "clean" / "sightings.csv"
+STATES = ROOT / "data" / "clean" / "states.csv"
 TEST_TREES = ["Cassia fistula", "Delonix regia", "Tabebuia rosea"]
-
-# Rough city boxes, only for the data check printout. Real city and region
-# assignment uses boundaries in 04_regions.py.
-CITY_BOXES = {
-    "Bengaluru": (77.35, 12.75, 77.85, 13.20),
-    "Pune": (73.70, 18.40, 74.05, 18.65),
-}
-FIELDS = ["scientific_name", "taxon_id", "observed_on", "month", "lat", "lng",
-          "phenology_tagged", "flowering", "licence", "obs_id"]
+STATE_LEVEL = 10  # iNaturalist's admin_level for a state or province
+FIELDS = ["scientific_name", "obs_id", "observed_on", "year", "month", "lat", "lng", "state",
+          "region", "grade", "captive", "phenology_tagged", "flowering", "obscured", "licence"]
 
 
 def sightings_for(taxon_id, place_id):
-    """Yield every sighting, paging with id_above so large trees work too."""
+    """Yield every sighting, paging with id_above so big trees work too."""
     last_id = 0
     while True:
         data = inat.get("/observations", {
-            "taxon_id": taxon_id, "place_id": place_id, "quality_grade": "research",
+            "taxon_id": taxon_id, "place_id": place_id, "photos": "true",
             "license": inat.LICENCES, "per_page": 200, "order_by": "id", "order": "asc",
             "id_above": last_id,
-        })
+        }, use_cache=False)
         results = data.get("results", [])
         if not results:
             return
@@ -48,50 +48,37 @@ def sightings_for(taxon_id, place_id):
         last_id = results[-1]["id"]
 
 
-def to_row(obs, scientific_name, taxon_id):
+def to_row(obs, scientific_name):
+    """One CSV row, or None when the sighting has no usable date or place."""
     loc = obs.get("location") or ""
-    lat, lng = (loc.split(",") + ["", ""])[:2]
     date = obs.get("observed_on") or ""
+    if "," not in loc or len(date) < 7:
+        return None
+    lat, lng = loc.split(",")[:2]
     return {
-        "scientific_name": scientific_name, "taxon_id": taxon_id, "observed_on": date,
-        "month": int(date[5:7]) if len(date) >= 7 else "", "lat": lat, "lng": lng,
+        "scientific_name": scientific_name, "obs_id": obs["id"], "observed_on": date,
+        "year": int(date[:4]), "month": int(date[5:7]),
+        "lat": round(float(lat), 4), "lng": round(float(lng), 4), "state": "", "region": "",
+        "grade": obs.get("quality_grade") or "", "captive": int(bool(obs.get("captive"))),
         "phenology_tagged": int(inat.has_phenology_tag(obs)),
         "flowering": int(inat.is_flowering(obs)),
-        "licence": obs.get("license_code") or "", "obs_id": obs["id"],
+        "obscured": int(bool(obs.get("obscured"))),
+        "licence": obs.get("license_code") or "",
+        "_places": obs.get("place_ids") or [],
     }
 
 
-def city_of(row):
-    try:
-        lat, lng = float(row["lat"]), float(row["lng"])
-    except ValueError:
-        return None
-    for city, (w, s, e, n) in CITY_BOXES.items():
-        if w <= lng <= e and s <= lat <= n:
-            return city
-    return None
-
-
-def summary(rows):
-    """The early data check: is there enough to work with?"""
-    lines = []
-    by_tree = {}
-    for row in rows:
-        by_tree.setdefault(row["scientific_name"], []).append(row)
-    for name, tree_rows in by_tree.items():
-        tagged = [r for r in tree_rows if r["phenology_tagged"]]
-        flowering = [r for r in tree_rows if r["flowering"]]
-        months = Counter(r["month"] for r in flowering)
-        cities = Counter(city_of(r) for r in flowering)
-        lines.append(f"\n{name}: {len(tree_rows)} sightings, {len(tagged)} with a phenology tag, "
-                     f"{len(flowering)} flowering")
-        lines.append("  flowering by month: " +
-                     " ".join(f"{m}:{months.get(m, 0)}" for m in range(1, 13)))
-        for city in CITY_BOXES:
-            n = cities.get(city, 0)
-            verdict = "enough" if n >= 20 else "too few, will use the region"
-            lines.append(f"  {city}: {n} flowering sightings ({verdict})")
-    return "\n".join(lines)
+def find_states(rows):
+    """Work out which place ids are states, by asking iNaturalist about the common ones."""
+    counts = Counter(p for r in rows for p in r["_places"])
+    ids = [p for p, n in counts.most_common(1500) if n >= 2]
+    states = {}
+    for i in range(0, len(ids), 100):
+        chunk = ",".join(str(p) for p in ids[i:i + 100])
+        for place in inat.get(f"/places/{chunk}", {"per_page": 100}).get("results", []):
+            if place.get("admin_level") == STATE_LEVEL and region_of(place.get("name")):
+                states[place["id"]] = place["name"]
+    return states
 
 
 def main(argv=None):
@@ -111,8 +98,19 @@ def main(argv=None):
     for sp in species:
         n0 = len(rows)
         for obs in sightings_for(sp["taxon_id"], place_id):
-            rows.append(to_row(obs, sp["scientific_name"], sp["taxon_id"]))
-        print(f'{sp["scientific_name"]}: {len(rows) - n0} sightings')
+            row = to_row(obs, sp["scientific_name"])
+            if row:
+                rows.append(row)
+        print(f'{sp["scientific_name"]}: {len(rows) - n0} sightings', flush=True)
+
+    states = find_states(rows)
+    print(f"{len(states)} states and union territories found")
+    for row in rows:
+        for p in row.pop("_places"):
+            if p in states:
+                row["state"] = states[p]
+                row["region"] = region_of(states[p])
+                break
 
     out = OUT.with_name("sightings_test.csv") if args.test else OUT
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -120,8 +118,13 @@ def main(argv=None):
         writer = csv.DictWriter(f, fieldnames=FIELDS)
         writer.writeheader()
         writer.writerows(rows)
-    print(f"\nWrote {out.relative_to(ROOT)}")
-    print(summary(rows))
+    with STATES.open("w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["place_id", "state", "region"])
+        for pid, name in sorted(states.items(), key=lambda kv: kv[1]):
+            writer.writerow([pid, name, region_of(name)])
+    no_state = sum(1 for r in rows if not r["state"])
+    print(f"Wrote {out.relative_to(ROOT)}: {len(rows)} sightings, {no_state} without a state")
     return 0
 
 

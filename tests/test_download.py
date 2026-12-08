@@ -1,4 +1,4 @@
-"""Checks for the iNaturalist download that run offline, on made-up sightings."""
+"""Checks that run offline, on made-up sightings."""
 
 import csv
 import importlib.util
@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import inat  # noqa: E402
+import regions  # noqa: E402
 
 
 def load(name):
@@ -19,14 +20,16 @@ def load(name):
 
 download = load("02_inat_download")
 species = load("01_species")
+table = load("05_bloom_table")
 
 FLOWERING = {"controlled_attribute_id": 12, "controlled_value_id": 13}
 FRUITING = {"controlled_attribute_id": 12, "controlled_value_id": 14}
 
 
-def obs(i, date, lat, lng, annotations):
-    return {"id": i, "observed_on": date, "location": f"{lat},{lng}",
-            "annotations": annotations, "license_code": "cc-by-nc"}
+def obs(i, date, lat, lng, annotations, **extra):
+    return {"id": i, "observed_on": date, "location": f"{lat},{lng}", "annotations": annotations,
+            "license_code": "cc-by-nc", "quality_grade": "casual", "captive": True,
+            "place_ids": [6681, 7], **extra}
 
 
 def test_flowering_tag():
@@ -37,25 +40,56 @@ def test_flowering_tag():
     assert not inat.has_phenology_tag({"annotations": []})
 
 
-def test_row_and_city():
-    row = download.to_row(obs(7, "2025-04-12", 12.97, 77.59, [FLOWERING]), "Delonix regia", 1)
-    assert row["month"] == 4 and row["flowering"] == 1 and row["phenology_tagged"] == 1
-    assert download.city_of(row) == "Bengaluru"
-    pune = download.to_row(obs(8, "2025-04-12", 18.52, 73.85, []), "Delonix regia", 1)
-    assert download.city_of(pune) == "Pune" and pune["flowering"] == 0
-    nowhere = download.to_row({"id": 9, "observed_on": None, "location": None}, "x", 1)
-    assert nowhere["month"] == "" and download.city_of(nowhere) is None
+def test_row():
+    row = download.to_row(obs(7, "2025-04-12", 12.97, 77.59, [FLOWERING]), "Delonix regia")
+    assert row["month"] == 4 and row["year"] == 2025 and row["flowering"] == 1
+    assert row["captive"] == 1 and row["grade"] == "casual" and row["_places"] == [6681, 7]
+    assert download.to_row({"id": 9, "observed_on": None, "location": None}, "x") is None
+    assert download.to_row({"id": 9, "observed_on": "2025-04-01", "location": ""}, "x") is None
 
 
-def test_summary_flags_thin_cities():
-    rows = [download.to_row(obs(i, "2025-04-01", 12.97, 77.59, [FLOWERING]), "Delonix regia", 1)
-            for i in range(25)]
-    rows += [download.to_row(obs(100 + i, "2025-05-01", 18.52, 73.85, [FLOWERING]), "Delonix regia", 1)
-             for i in range(3)]
-    text = download.summary(rows)
-    assert "28 sightings" in text and "4:25 5:3" in text
-    assert "Bengaluru: 25 flowering sightings (enough)" in text
-    assert "Pune: 3 flowering sightings (too few" in text
+def test_regions_and_cities():
+    assert regions.region_of("Karnataka") == "South"
+    assert regions.region_of("NCT of Delhi") == "North"
+    assert regions.region_of("Orissa") == "East"
+    assert regions.region_of("Sri Lanka") is None
+    assert regions.city_of(12.97, 77.59) == "Bengaluru"
+    assert regions.city_of(18.52, 73.85) == "Pune"
+    assert regions.city_of(28.6, 77.2) is None
+
+
+def test_effort_cancels_a_busy_month():
+    # Twice the photos in April, but April also has twice the plant photos overall.
+    photos = [10, 10, 10, 20, 10, 10, 10, 10, 10, 10, 10, 10]
+    effort = [100, 100, 100, 200, 100, 100, 100, 100, 100, 100, 100, 100]
+    big = [p * 20 for p in photos]
+    assert table.bloom_index(big, effort) == [1.0] * 12
+    assert table.bloom_index([0] * 12, effort) is None
+
+
+def test_summarise_picks_the_signal():
+    effort = [1000] * 12
+    spring = [0, 5, 40, 60, 30, 5, 0, 0, 0, 0, 0, 0]
+    tagged = table.summarise(spring, spring, effort, showy=False)
+    assert tagged["method"] == "flowering tags" and tagged["peak"] == 4 and 4 in tagged["window"]
+    showy = table.summarise(spring, [0] * 12, effort, showy=True)
+    assert showy["method"] == "all photos" and showy["peak"] == 4
+    quiet = table.summarise(spring, [0] * 12, effort, showy=False)
+    assert quiet["method"] == "not enough" and "index" not in quiet
+    assert table.summarise([1] * 12, [0] * 12, effort, showy=True)["method"] == "not enough"
+
+
+def test_thin_city_borrows_its_region():
+    sp = [{"scientific_name": "Delonix regia", "showy": "1"}]
+    rows = [{"scientific_name": "Delonix regia", "month": "4", "lat": "15.3", "lng": "75.1",
+             "region": "South", "flowering": "0"} for _ in range(60)]
+    rows += [{"scientific_name": "Delonix regia", "month": "5", "lat": "12.97", "lng": "77.59",
+              "region": "South", "flowering": "0"} for _ in range(3)]
+    effort = {a: [100] * 12 for a in table.AREAS}
+    cal = table.build(rows, effort, sp)["Delonix regia"]
+    assert cal["South"]["method"] == "all photos" and cal["South"]["peak"] == 4
+    assert cal["Bengaluru"]["method"] == "not enough" and cal["Bengaluru"]["borrowed_from"] == "South"
+    assert cal["Bengaluru"]["peak"] == 4
 
 
 def test_best_match_prefers_exact_name():
@@ -70,3 +104,4 @@ def test_species_list_has_24_trees_with_colours():
     assert len(rows) == 24
     assert all(r["hex"].startswith("#") and len(r["hex"]) == 7 for r in rows)
     assert len({r["scientific_name"] for r in rows}) == 24
+    assert sum(r["showy"] == "1" for r in rows) == 14

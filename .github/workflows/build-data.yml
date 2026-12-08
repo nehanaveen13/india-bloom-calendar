@@ -1,0 +1,44 @@
+name: build data
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Download sightings again from iNaturalist"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "30 21 * * 0"   # Mondays 3 am IST
+  push:
+    paths: ["scripts/**", "data/species.csv", ".github/workflows/build-data.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: build-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pytest
+      - run: python -m pytest -q
+      - name: Download sightings (skipped when they are already in the repo)
+        run: |
+          if [ ! -f data/clean/sightings.csv ] || [ "${{ inputs.refresh }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/01_species.py
+            python scripts/02_inat_download.py
+            python scripts/03_effort.py
+          fi
+      - run: python scripts/05_bloom_table.py
+      - run: python scripts/10_build_site.py
+      - name: Commit the data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/clean/species.csv data/clean/sightings.csv data/clean/states.csv data/clean/effort.csv outputs docs/data
+          git commit -q -m "Update bloom data" || echo "nothing new"
+          git pull -q --rebase && git push -q
