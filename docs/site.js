@@ -26,6 +26,7 @@
           paint: { 'raster-brightness-max': ['interpolate', ['linear'], ['zoom'], 5, 0.45, 12, 0.8],
                    'raster-saturation': ['interpolate', ['linear'], ['zoom'], 5, -0.5, 12, -0.1] } }] }
   });
+  const ready = new Promise(r => map.once('load', r));   // listen now: the data may arrive after the map has loaded
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Imagery: Esri, Maxar, Earthstar Geographics' }));
@@ -63,7 +64,7 @@
   };
   const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
 
-  await new Promise(r => map.loaded() ? r() : map.once('load', r));
+  await ready;
   map.addSource('sightings', { type: 'geojson', data: { type: 'FeatureCollection',
     features: points.map(p => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [p[0], p[1]] },
       properties: { m: p[2], t: p[3], f: p[4], id: p[5], hex: T[p[3]].hex } })) } });
