@@ -47,6 +47,7 @@ a { color: var(--ink); }
 footer { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 12px; }
 footer p { margin: 0 0 6px; }
 .city { color: #fff; font: 600 11px "Public Sans", sans-serif; text-shadow: 0 0 4px #000, 0 0 2px #000; pointer-events: none; opacity: .85; }
+#map.far .city.minor { display: none; }
 .maplibregl-popup-content { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font: 13px "Public Sans", sans-serif; }
 .maplibregl-popup-content a { color: var(--pink); }
 .maplibregl-popup-tip { display: none; }

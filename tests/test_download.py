@@ -67,6 +67,16 @@ def test_effort_cancels_a_busy_month():
     assert table.bloom_index([0] * 12, effort) is None
 
 
+def test_bloom_window_drops_stray_months_but_keeps_a_second_season():
+    spring = [0.1, 0.6, 1.0, 0.7, 0.2, 0.1, 0.1, 0.1, 0.1, 0.55, 0.1, 0.1]
+    assert table.bloom_window(spring) == [2, 3, 4]                    # October's blip is left out
+    twice = [0.1, 0.6, 1.0, 0.7, 0.2, 0.1, 0.1, 0.1, 0.6, 0.85, 0.1, 0.1]
+    assert table.bloom_window(twice) == [2, 3, 4, 9, 10]
+    winter = [0.9, 0.6, 0.2, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.3, 0.7, 1.0]
+    assert table.bloom_window(winter) == [1, 2, 11, 12]               # wraps round the new year
+    assert table.bloom_window([1.0] * 12) == list(range(1, 13))
+
+
 def test_summarise_picks_the_signal():
     effort = [1000] * 12
     spring = [0, 5, 40, 60, 30, 5, 0, 0, 0, 0, 0, 0]

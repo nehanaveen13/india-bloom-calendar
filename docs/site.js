@@ -30,9 +30,13 @@
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: 'Imagery: Esri, Maxar, Earthstar Geographics' }));
   for (const [name, lng, lat] of CITIES) {
-    const el = document.createElement('div'); el.className = 'city'; el.textContent = name;
+    const el = document.createElement('div'); el.textContent = name;
+    el.className = 'city' + (['Delhi', 'Mumbai', 'Bengaluru', 'Kolkata', 'Hyderabad', 'Guwahati'].includes(name) ? '' : ' minor');
     new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat([lng, lat]).addTo(map);
   }
+
+  const minor = () => document.getElementById('map').classList.toggle('far', map.getZoom() < 4.4);
+  map.on('zoom', minor); minor();
 
   let trees, calendar, points;
   try {

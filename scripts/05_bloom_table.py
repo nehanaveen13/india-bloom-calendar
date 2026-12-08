@@ -34,8 +34,10 @@ CALENDAR = ROOT / "docs" / "data" / "calendar.json"
 AREAS = ["India"] + REGIONS + ["Bengaluru", "Pune"]
 PARENT = {"Bengaluru": "South", "Pune": "West"}
 MIN_TAGGED = 30      # flowering-tagged sightings needed to rely on tags alone
-MIN_PHOTOS = 40      # photos needed to read a season off all photos
+MIN_PHOTOS = 60      # photos needed to read a season off all photos
 WINDOW = 0.5         # a month is "in bloom" at half the peak rate or more
+SECOND_SEASON = 0.8  # a separate run of months only counts as a second season if it gets this high
+SMOOTH_BELOW = 400   # with fewer sightings than this, smooth month to month
 
 
 def smooth(values):
@@ -49,12 +51,39 @@ def bloom_index(signal, effort):
     if sum(signal) == 0:
         return None
     rate = [s / e if e > 0 else 0.0 for s, e in zip(signal, effort)]
-    if sum(signal) < 150:
+    if sum(signal) < SMOOTH_BELOW:
         rate = smooth(rate)
     top = max(rate)
     if top <= 0:
         return None
     return [round(r / top, 3) for r in rate]
+
+
+def bloom_window(index, second_season=True):
+    """The months in bloom: the run of months around the peak, plus any real second season.
+
+    A stray month far from the peak (people photograph seed pods too) is left out
+    unless it comes close to the peak itself, and a second season is only trusted
+    when it comes from sightings tagged as flowering.
+    """
+    n = len(index)
+    on = [v >= WINDOW for v in index]
+    if all(on):
+        return list(range(1, n + 1))
+    start = next(i for i in range(n) if on[i] and not on[i - 1])     # i - 1 wraps to December
+    runs, run = [], []
+    for k in range(n):
+        i = (start + k) % n
+        if on[i]:
+            run.append(i)
+        elif run:
+            runs.append(run)
+            run = []
+    if run:
+        runs.append(run)
+    peak = index.index(max(index))
+    keep = [r for r in runs if peak in r or (second_season and max(index[i] for i in r) >= SECOND_SEASON)]
+    return sorted(i + 1 for r in keep for i in r)
 
 
 def summarise(photos, flowering, effort, showy):
@@ -71,7 +100,7 @@ def summarise(photos, flowering, effort, showy):
         return {"n": n, "n_flowering": nf, "method": "not enough"}
     peak = index.index(max(index)) + 1
     return {"n": n, "n_flowering": nf, "method": method, "index": index, "peak": peak,
-            "window": [m + 1 for m, v in enumerate(index) if v >= WINDOW]}
+            "window": bloom_window(index, second_season=method == "flowering tags")}
 
 
 def areas_of(row):
