@@ -1,0 +1,25 @@
+common_name,scientific_name,other_names,colour,hex,showy,taxon_id,inat_name
+"Amaltas, golden shower",Cassia fistula,,yellow,#f2c218,1,68679,Cassia fistula
+Gulmohar,Delonix regia,,red-orange,#e8502a,1,62839,Delonix regia
+Jacaranda,Jacaranda mimosifolia,,purple,#8a6fd1,1,77541,Jacaranda mimosifolia
+Pink trumpet,Tabebuia rosea,Handroanthus roseus,pink,#ee7fb4,1,209270,Tabebuia rosea
+Silver trumpet,Tabebuia aurea,Handroanthus aureus,yellow,#f5d33d,1,169520,Tabebuia aurea
+"Palash, flame of the forest",Butea monosperma,,orange,#f0782a,1,68681,Butea monosperma
+"Semal, red silk cotton",Bombax ceiba,Bombax malabaricum,red,#d6332e,1,68313,Bombax ceiba
+Indian coral tree,Erythrina variegata,Erythrina indica,red,#e0402f,1,139168,Erythrina variegata
+"Jarul, pride of India",Lagerstroemia speciosa,,purple-pink,#b66cc4,1,133607,Lagerstroemia speciosa
+Copper pod,Peltophorum pterocarpum,Peltophorum ferrugineum,yellow,#e8b81c,1,332889,Peltophorum pterocarpum
+African tulip,Spathodea campanulata,,orange-red,#ec5a24,1,126566,Spathodea campanulata
+Kachnar,Bauhinia variegata,,pink,#e9a1c6,1,68225,Bauhinia variegata
+Ashoka,Saraca asoca,Saraca indica,orange,#f08c2e,0,181406,Saraca asoca
+Indian cork tree,Millingtonia hortensis,,white,#f4f1e6,0,334909,Millingtonia hortensis
+Kadamba,Neolamarckia cadamba,Anthocephalus cadamba,orange-yellow,#f2a93b,0,334914,Neolamarckia cadamba
+Rain tree,Samanea saman,Albizia saman,pink,#e48aa8,0,281371,Samanea saman
+"Honge, pongamia",Millettia pinnata,Pongamia pinnata,lilac,#c7a6e0,0,1609449,Pongamia pinnata
+Buttercup tree,Cochlospermum religiosum,,yellow,#f7cf2a,1,343832,Cochlospermum religiosum
+Champak,Magnolia champaca,Michelia champaca,yellow-orange,#f3b23a,0,344667,Magnolia champaca
+Java cassia,Cassia javanica,,pink,#f19cb8,1,68686,Cassia javanica
+"Frangipani, champa",Plumeria,,white,#f6efe0,0,48319,Plumeria
+Parijat,Nyctanthes arbor-tristis,,white,#f7f2e4,0,344151,Nyctanthes arbor-tristis
+Neem,Azadirachta indica,,white,#eef0e2,0,319135,Azadirachta indica
+Mango,Mangifera indica,,cream,#efe3b8,0,48872,Mangifera indica
