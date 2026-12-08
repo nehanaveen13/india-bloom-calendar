@@ -1,8 +1,2 @@
-pandas>=2.0
-numpy>=1.24
 requests>=2.31
-shapely>=2.0
-geopandas>=0.14
-osmnx>=1.9
-matplotlib>=3.7
 pytest>=7.0
