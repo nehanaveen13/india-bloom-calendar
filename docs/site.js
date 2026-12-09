@@ -87,6 +87,7 @@
   });
   const ready = new Promise(r => map.once('style.load', r));   // not 'load', which would wait on the basemap tiles
   map.touchZoomRotate.disableRotation();
+  ready.then(() => { const credit = document.querySelector('.maplibregl-ctrl-attrib'); if (credit && innerWidth <= 820) { credit.classList.remove('maplibregl-compact-show'); credit.removeAttribute('open'); } });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new maplibregl.AttributionControl({ compact: true,
     customAttribution: 'Sightings and photos: <a href="https://www.inaturalist.org" target="_blank">iNaturalist</a>. Imagery: Esri, Maxar' }));
