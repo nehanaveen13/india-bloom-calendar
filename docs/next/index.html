@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What's blooming? India's flowering trees, and where to see them</title>
+<meta name="description" content="Which trees are in flower this month where you live, and the streets, parks and cities where people have photographed them. 52 flowering trees, month by month, from iNaturalist sightings.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What's blooming?">
+<meta property="og:description" content="Which trees are in flower this month where you live, and where to go and see them.">
+<meta property="og:url" content="https://nehanaveen13.github.io/india-bloom-calendar/">
+<meta name="theme-color" content="#FFE9F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-17 -17 34 34'%3E%3Cg fill='%23D4186C' stroke='%231F1A4D' stroke-width='1.4'%3E%3Cellipse cy='-8' rx='5.4' ry='7.6'/%3E%3Cellipse cy='-8' rx='5.4' ry='7.6' transform='rotate(72)'/%3E%3Cellipse cy='-8' rx='5.4' ry='7.6' transform='rotate(144)'/%3E%3Cellipse cy='-8' rx='5.4' ry='7.6' transform='rotate(216)'/%3E%3Cellipse cy='-8' rx='5.4' ry='7.6' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='4.3' fill='%23FFB81C' stroke='%231F1A4D' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Shrikhand&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="next/site.css?v=8">
+</head>
+<body>
+<main id="stage">
+  <div id="map" role="region" aria-label="Map of flowering tree sightings"></div>
+  <p id="hint" aria-live="polite"></p>
+  <div id="base" class="seg" role="radiogroup" aria-label="Background">
+    <button role="radio" data-base="map" aria-checked="true">Map</button><button role="radio" data-base="sat" aria-checked="false">Satellite</button>
+  </div>
+</main>
+
+<aside id="panel">
+  <header>
+    <h1>What's blooming?</h1>
+    <p class="sub">Which trees are in flower this month, and where to go and see them.</p>
+    <div class="where">
+      <select id="area" aria-label="Place"></select>
+      <button id="locate" class="btn" title="Find flowering trees near me">Near me</button>
+    </div>
+  </header>
+
+  <section class="year" aria-label="The year in flowers">
+    <div class="yearhead">
+      <h2 id="yeartitle">The year in flowers</h2>
+      <button id="play" class="btn small" aria-pressed="false">&#9654; Play the year</button>
+    </div>
+    <div id="year" role="radiogroup" aria-label="Month"></div>
+    <p class="cap">Each bar is one tree in bloom, in the colour of its flowers. Tap a month.</p>
+  </section>
+
+  <div id="filters" class="filters" role="group" aria-label="Filter by flower colour"></div>
+
+  <nav id="tabs" class="tabs" role="tablist">
+    <button role="tab" data-tab="now" aria-selected="true">In bloom</button>
+    <button role="tab" data-tab="lately" aria-selected="false">Seen lately</button>
+    <button role="tab" data-tab="all" aria-selected="false">All trees</button>
+  </nav>
+
+  <section id="view"></section>
+
+  <footer>
+    <div id="remind" class="remind"></div>
+    <p><b>How to read it.</b> A tree counts as "in bloom" in the months when people photograph it most, after allowing for how many plant photos are taken that month. It is a typical year, not a forecast. Tap any flower on the map to see the photo.</p>
+    <p id="stats"></p>
+    <p>Made by Neha Naveen. Sightings and photos from <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> and its observers. Streets and place names &copy; OpenStreetMap contributors, map tiles by OpenFreeMap. Imagery from Esri, Maxar and Earthstar Geographics.
+    <a href="https://github.com/nehanaveen13/india-bloom-calendar#readme" target="_blank" rel="noopener">How it works</a></p>
+    <p>Missing a tree you love? <a href="https://github.com/nehanaveen13/india-bloom-calendar/issues/new?title=Please+add+this+tree" target="_blank" rel="noopener">Ask for it</a>.
+    More maps: <a href="https://nehanaveen13.github.io/india-shade-map/">How shady is your street?</a> and <a href="https://nehanaveen13.github.io/bengaluru-lost-lakes/">Bengaluru's lost lakes</a></p>
+  </footer>
+</aside>
+<div id="toast" role="status" hidden></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="next/site.js?v=8"></script>
+</body>
+</html>
