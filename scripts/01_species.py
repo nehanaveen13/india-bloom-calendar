@@ -2,8 +2,8 @@
 
     python scripts/01_species.py
 
-Writes data/clean/species.csv with a taxon_id column. Names iNaturalist
-doesn't know exactly are printed so they can be fixed by hand.
+Writes data/clean/species.csv with a taxon_id column. A name iNaturalist
+doesn't know is printed and left out, so the rest of the build carries on.
 """
 
 import csv
@@ -18,13 +18,18 @@ SRC = ROOT / "data" / "species.csv"
 OUT = ROOT / "data" / "clean" / "species.csv"
 
 
+def plain(name):
+    """Lower case, with the hybrid sign and stray spaces evened out."""
+    return " ".join((name or "").lower().replace("\u00d7", "x").split())
+
+
 def best_match(name, results):
-    """Pick the result whose name matches exactly, preferring species and genera."""
+    """Pick the result whose name matches exactly, preferring species, hybrids and genera."""
     for taxon in results:
-        if taxon.get("name", "").lower() == name.lower() and taxon.get("rank") in ("species", "genus"):
+        if plain(taxon.get("name")) == plain(name) and taxon.get("rank") in ("species", "hybrid", "genus"):
             return taxon
     for taxon in results:
-        if taxon.get("matched_term", "").lower() == name.lower():
+        if plain(taxon.get("matched_term")) == plain(name):
             return taxon
     return None
 
@@ -46,12 +51,11 @@ def main():
     with OUT.open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows(r for r in rows if r["taxon_id"])     # a tree iNaturalist can't place is left out
 
-    print(f"\nWrote {OUT.relative_to(ROOT)}")
+    print(f"\nWrote {OUT.relative_to(ROOT)}: {len(rows) - len(missing)} of {len(rows)} trees matched")
     if missing:
-        print("Fix these names in data/species.csv:", ", ".join(missing))
-        return 1
+        print("Left out, fix these names in data/species.csv:", ", ".join(missing))
     return 0
 
 

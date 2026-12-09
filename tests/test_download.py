@@ -109,9 +109,17 @@ def test_best_match_prefers_exact_name():
     assert species.best_match("Nothing here", results) is None
 
 
-def test_species_list_has_24_trees_with_colours():
+def test_hybrid_names_match():
+    results = [{"id": 5, "name": "Bauhinia \u00d7 blakeana", "rank": "hybrid"}]
+    assert species.best_match("Bauhinia \u00d7 blakeana", results)["id"] == 5
+    assert species.best_match("Bauhinia x blakeana", results)["id"] == 5
+    synonym = [{"id": 9, "name": "Melaleuca viminalis", "rank": "species", "matched_term": "Callistemon viminalis"}]
+    assert species.best_match("Callistemon viminalis", synonym)["id"] == 9
+
+
+def test_species_list_has_52_trees_with_colours():
     rows = list(csv.DictReader((ROOT / "data" / "species.csv").open()))
-    assert len(rows) == 24
+    assert len(rows) == 52
     assert all(r["hex"].startswith("#") and len(r["hex"]) == 7 for r in rows)
-    assert len({r["scientific_name"] for r in rows}) == 24
-    assert sum(r["showy"] == "1" for r in rows) == 14
+    assert len({r["scientific_name"] for r in rows}) == 52
+    assert sum(r["showy"] == "1" for r in rows) == 36
