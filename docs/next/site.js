@@ -64,7 +64,7 @@
     vec('lanes-edge', 'transportation', 'line', { minzoom: 12.5, filter: is('minor', 'service', 'tertiary'), layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: { 'line-color': '#F1DFCF', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 12.5, 1, 16, 7.5, 18, 20] } }),
     vec('roads-edge', 'transportation', 'line', { minzoom: 8, filter: is('motorway', 'trunk', 'primary', 'secondary'), layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: { 'line-color': '#EDD3C0', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 8, 0.9, 12, 3.4, 16, 12, 18, 28] } }),
+      paint: { 'line-color': '#E6C3AC', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 8, 1.1, 12, 3.6, 16, 12, 18, 28] } }),
     vec('lanes', 'transportation', 'line', { minzoom: 12.5, filter: is('minor', 'service', 'tertiary'), layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['exponential', 1.5], ['zoom'], 12.5, 0.5, 16, 5.5, 18, 17] } }),
     vec('roads', 'transportation', 'line', { minzoom: 8, filter: is('motorway', 'trunk', 'primary', 'secondary'), layout: { 'line-cap': 'round', 'line-join': 'round' },
@@ -72,7 +72,7 @@
     { id: 'sat', type: 'raster', source: 'sat', layout: { visibility: 'none' } },
     label('lake-names', 'water_name', ['all'], 11, 11.5, '#3A8C84', { font: 'Noto Sans Italic' }),
     label('road-names', 'transportation_name', ['all'], 14, 11, '#6F6788', { layout: { 'symbol-placement': 'line' } }),
-    label('areas', 'place', is('suburb', 'quarter', 'neighbourhood'), 11, ['interpolate', ['linear'], ['zoom'], 11, 10.5, 15, 13.5], '#4A4375', { font: 'Noto Sans Bold' }),
+    label('areas', 'place', is('suburb', 'quarter', 'neighbourhood'), 10.2, ['interpolate', ['linear'], ['zoom'], 10.2, 10.5, 15, 13.5], '#4A4375', { font: 'Noto Sans Bold' }),
     label('towns', 'place', is('town', 'village'), 8, 12, '#6F6788'),
     label('cities', 'place', is('city'), 3, ['interpolate', ['linear'], ['zoom'], 4, 11.5, 8, 14, 12, 18], INK, { font: 'Noto Sans Bold',
       layout: { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 20] } })
@@ -89,7 +89,7 @@
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new maplibregl.AttributionControl({ compact: true,
-    customAttribution: 'Sightings: <a href="https://www.inaturalist.org" target="_blank">iNaturalist</a>. <a href="https://openfreemap.org" target="_blank">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank">OpenMapTiles</a>. Data © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>. Imagery: Esri, Maxar' }));
+    customAttribution: 'Sightings and photos: <a href="https://www.inaturalist.org" target="_blank">iNaturalist</a>. Imagery: Esri, Maxar' }));
 
   let trees, calendar, points, recent = { areas: {} }, spots = {};
   const get = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
@@ -187,7 +187,7 @@
   /* The year: one column per month, one bar per tree in bloom. */
   function drawYear() {
     const cols = SHORT.map((_, i) => bloomers(i + 1).sort((a, b) => famOrder[T[a].fam] - famOrder[T[b].fam] || T[a].hex.localeCompare(T[b].hex)));
-    const max = Math.max(...cols.map(c => c.length), 1), unit = Math.max(3, Math.min(9, Math.floor(104 / max)));
+    const max = Math.max(...cols.map(c => c.length), 1), unit = Math.max(3, Math.min(9, Math.floor(126 / max)));
     $('year').innerHTML = cols.map((list, i) => `<button role="radio" class="col" data-m="${i + 1}" aria-checked="${i + 1 === state.month}" ` +
       `aria-label="${MONTHS[i]}: ${list.length} tree${list.length === 1 ? '' : 's'} in bloom"><span class="stack">` +
       list.map(t => `<i style="background:${T[t].hex};height:${unit - 1}px${state.tree != null && state.tree !== t ? ';opacity:.18' : ''}"></i>`).join('') +
