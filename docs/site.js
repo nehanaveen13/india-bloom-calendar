@@ -117,7 +117,7 @@
   }
 
   /* The wheel: one wedge per month, one flower per tree in bloom there that month. */
-  const ROWS = [[64, 1], [85, 2], [106, 2], [127, 3], [148, 3]];
+  const ROWS = [[60, 1], [75, 2], [90, 2], [105, 3], [120, 3], [135, 4], [150, 5]];  // room for 20; the strongest bloomers go in first
   const polar = (r, deg) => [r * Math.cos(deg * Math.PI / 180), r * Math.sin(deg * Math.PI / 180)];
   function drawWheel() {
     let wedges = '', rim = '';
@@ -128,7 +128,7 @@
       let k = 0, fl = '';
       for (const [r, n] of ROWS) for (let i = 0; i < n && k < out.length; i++, k++) {
         const [x, y] = polar(r, a0 + 30 * (i + 0.5) / n), o = out[k];
-        fl += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(k * 47) % 72}) scale(${(0.4 + 0.17 * o.v).toFixed(2)})">` +
+        fl += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(k * 47) % 72}) scale(${(0.2 + 0.22 * o.v).toFixed(2)})">` +
           `<use href="#fl" class="fl" fill="${o.t.hex}" color="${heart(o.t.hex)}" style="animation-delay:${m * 45 + k * 18}ms"/></g>`;
       }
       wedges += `<g class="wedge" role="radio" tabindex="${on ? 0 : -1}" aria-checked="${on}" data-m="${m + 1}" ` +
@@ -203,7 +203,8 @@
       html += `<p class="note">${e.borrowed_from ? `Only ${e.n} photos here so far, so this is the calendar for ${AREA_NAMES[e.borrowed_from]}.`
         : `Worked out from ${basis}, and adjusted for how many plant photos get taken each month.`}</p>`;
     } else {
-      html += `<p>Too few flowering sightings here to say when it blooms yet (${e.n || 0} photos so far).</p>`;
+      html += e.method === 'not seen here' ? `<p>Hardly anyone has photographed this tree ${place()} (${e.n || 0} photos), so it probably doesn't grow here. Try All India.</p>`
+        : `<p>Too few flowering sightings here to say when it blooms yet (${e.n || 0} photos so far).</p>`;
     }
     html += `<a class="cta" target="_blank" rel="noopener" href="https://www.inaturalist.org/observations?taxon_id=${t.taxon_id}&place_id=6681&month=${state.month}">See ${MONTHS[state.month - 1]} photos</a>` +
       `<p class="note">Spotted one? Post your photo on iNaturalist and it joins this map at the next weekly update.</p></div>`;

@@ -38,6 +38,7 @@ MIN_PHOTOS = 60      # photos needed to read a season off all photos
 WINDOW = 0.5         # a month is "in bloom" at half the peak rate or more
 SECOND_SEASON = 0.8  # a separate run of months only counts as a second season if it gets this high
 SMOOTH_BELOW = 400   # with fewer sightings than this, smooth month to month
+MIN_LOCAL = 5        # fewer photos than this in a place and we don't claim the tree grows there
 
 
 def smooth(values):
@@ -145,6 +146,10 @@ def build(sightings, effort, species):
         for area in AREAS[1:]:
             entry = calendar[name][area]
             if entry["method"] != "not enough":
+                continue
+            if entry["n"] < MIN_LOCAL:
+                # A rhododendron's Himalayan calendar says nothing about Bengaluru.
+                entry["method"] = "not seen here"
                 continue
             for parent in [PARENT.get(area), "India"]:
                 up = calendar[name].get(parent) if parent else None

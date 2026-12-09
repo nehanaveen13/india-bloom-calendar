@@ -94,12 +94,14 @@ def test_thin_city_borrows_its_region():
     rows = [{"scientific_name": "Delonix regia", "month": "4", "lat": "15.3", "lng": "75.1",
              "region": "South", "flowering": "0"} for _ in range(60)]
     rows += [{"scientific_name": "Delonix regia", "month": "5", "lat": "12.97", "lng": "77.59",
-              "region": "South", "flowering": "0"} for _ in range(3)]
+              "region": "South", "flowering": "0"} for _ in range(6)]
     effort = {a: [100] * 12 for a in table.AREAS}
     cal = table.build(rows, effort, sp)["Delonix regia"]
     assert cal["South"]["method"] == "all photos" and cal["South"]["peak"] == 4
     assert cal["Bengaluru"]["method"] == "not enough" and cal["Bengaluru"]["borrowed_from"] == "South"
     assert cal["Bengaluru"]["peak"] == 4
+    # No photos at all in Pune, so we don't claim it blooms there.
+    assert cal["Pune"]["method"] == "not seen here" and "index" not in cal["Pune"]
 
 
 def test_best_match_prefers_exact_name():

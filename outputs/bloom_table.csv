@@ -21,7 +21,7 @@ Jacaranda mimosifolia,India,503,29,all photos,,3,3,0.256,0.456,1.0,0.464,0.51,0.
 Jacaranda mimosifolia,South,262,18,all photos,,3,2 3 4,0.317,0.749,1.0,0.689,0.416,0.339,0.235,0.193,0.157,0.115,0.096,0.137
 Jacaranda mimosifolia,West,84,9,all photos,,4,2 3 4 5 6,0.331,0.728,0.981,1.0,0.793,0.522,0.375,0.245,0.491,0.769,0.436,0.144
 Jacaranda mimosifolia,North,116,1,all photos,,5,4 5 6,0.474,0.353,0.387,0.786,1.0,0.67,0.344,0.293,0.4,0.526,0.503,0.479
-Jacaranda mimosifolia,Central,3,0,not enough,India,3,3,0.256,0.456,1.0,0.464,0.51,0.343,0.185,0.171,0.157,0.324,0.119,0.138
+Jacaranda mimosifolia,Central,3,0,not seen here,,,,,,,,,,,,,,,
 Jacaranda mimosifolia,East,17,1,not enough,India,3,3,0.256,0.456,1.0,0.464,0.51,0.343,0.185,0.171,0.157,0.324,0.119,0.138
 Jacaranda mimosifolia,Northeast,21,0,not enough,India,3,3,0.256,0.456,1.0,0.464,0.51,0.343,0.185,0.171,0.157,0.324,0.119,0.138
 Jacaranda mimosifolia,Bengaluru,85,8,all photos,,3,2 3 4,0.454,0.812,1.0,0.776,0.463,0.358,0.255,0.163,0.129,0.086,0.099,0.206
@@ -29,10 +29,10 @@ Jacaranda mimosifolia,Pune,40,4,not enough,West,4,2 3 4 5 6,0.331,0.728,0.981,1.
 Tabebuia rosea,India,422,44,flowering tags,,3,1 2 3 4,0.574,0.949,1.0,0.555,0.208,0.079,0.0,0.012,0.025,0.032,0.065,0.245
 Tabebuia rosea,South,282,23,all photos,,2,1 2 3,0.544,1.0,0.919,0.466,0.262,0.186,0.115,0.091,0.107,0.153,0.186,0.237
 Tabebuia rosea,West,105,19,all photos,,3,1 2 3 4,0.574,0.895,1.0,0.644,0.227,0.098,0.096,0.1,0.084,0.103,0.15,0.29
-Tabebuia rosea,North,4,0,not enough,India,3,1 2 3 4,0.574,0.949,1.0,0.555,0.208,0.079,0.0,0.012,0.025,0.032,0.065,0.245
-Tabebuia rosea,Central,1,0,not enough,India,3,1 2 3 4,0.574,0.949,1.0,0.555,0.208,0.079,0.0,0.012,0.025,0.032,0.065,0.245
+Tabebuia rosea,North,4,0,not seen here,,,,,,,,,,,,,,,
+Tabebuia rosea,Central,1,0,not seen here,,,,,,,,,,,,,,,
 Tabebuia rosea,East,29,2,not enough,India,3,1 2 3 4,0.574,0.949,1.0,0.555,0.208,0.079,0.0,0.012,0.025,0.032,0.065,0.245
-Tabebuia rosea,Northeast,1,0,not enough,India,3,1 2 3 4,0.574,0.949,1.0,0.555,0.208,0.079,0.0,0.012,0.025,0.032,0.065,0.245
+Tabebuia rosea,Northeast,1,0,not seen here,,,,,,,,,,,,,,,
 Tabebuia rosea,Bengaluru,134,8,all photos,,2,1 2 3,0.635,1.0,0.861,0.393,0.163,0.103,0.071,0.063,0.078,0.117,0.198,0.329
 Tabebuia rosea,Pune,28,5,not enough,West,3,1 2 3 4,0.574,0.895,1.0,0.644,0.227,0.098,0.096,0.1,0.084,0.103,0.15,0.29
 Tabebuia aurea,India,333,15,all photos,,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
@@ -41,7 +41,7 @@ Tabebuia aurea,West,53,3,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.12
 Tabebuia aurea,North,24,0,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
 Tabebuia aurea,Central,5,0,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
 Tabebuia aurea,East,7,0,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
-Tabebuia aurea,Northeast,0,0,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
+Tabebuia aurea,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Tabebuia aurea,Bengaluru,86,6,all photos,,3,2 3 4,0.253,0.733,1.0,0.528,0.125,0.089,0.072,0.073,0.078,0.054,0.08,0.13
 Tabebuia aurea,Pune,15,1,not enough,India,3,2 3,0.389,0.867,1.0,0.493,0.148,0.126,0.108,0.127,0.141,0.14,0.133,0.166
 Butea monosperma,India,2257,223,flowering tags,,2,1 2 3,0.541,1.0,0.976,0.368,0.009,0.0,0.0,0.002,0.003,0.015,0.065,0.21
@@ -111,7 +111,7 @@ Saraca asoca,India,700,111,flowering tags,,2,1 2 3,0.688,1.0,0.885,0.402,0.167,0
 Saraca asoca,South,306,43,flowering tags,,2,1 2 3,0.639,1.0,0.902,0.391,0.145,0.165,0.121,0.051,0.037,0.054,0.115,0.3
 Saraca asoca,West,245,52,flowering tags,,2,1 2 3,0.683,1.0,0.935,0.488,0.227,0.188,0.127,0.054,0.022,0.023,0.11,0.352
 Saraca asoca,North,44,4,not enough,India,2,1 2 3,0.688,1.0,0.885,0.402,0.167,0.16,0.106,0.044,0.024,0.038,0.129,0.356
-Saraca asoca,Central,4,0,not enough,India,2,1 2 3,0.688,1.0,0.885,0.402,0.167,0.16,0.106,0.044,0.024,0.038,0.129,0.356
+Saraca asoca,Central,4,0,not seen here,,,,,,,,,,,,,,,
 Saraca asoca,East,75,8,not enough,India,2,1 2 3,0.688,1.0,0.885,0.402,0.167,0.16,0.106,0.044,0.024,0.038,0.129,0.356
 Saraca asoca,Northeast,26,4,not enough,India,2,1 2 3,0.688,1.0,0.885,0.402,0.167,0.16,0.106,0.044,0.024,0.038,0.129,0.356
 Saraca asoca,Bengaluru,78,16,not enough,South,2,1 2 3,0.639,1.0,0.902,0.391,0.145,0.165,0.121,0.051,0.037,0.054,0.115,0.3
@@ -120,9 +120,9 @@ Millingtonia hortensis,India,801,90,flowering tags,,10,9 10 11,0.164,0.122,0.121
 Millingtonia hortensis,South,601,68,flowering tags,,10,9 10 11,0.115,0.073,0.056,0.052,0.06,0.078,0.131,0.346,0.716,1.0,0.815,0.345
 Millingtonia hortensis,West,175,22,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
 Millingtonia hortensis,North,14,0,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
-Millingtonia hortensis,Central,2,0,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
+Millingtonia hortensis,Central,2,0,not seen here,,,,,,,,,,,,,,,
 Millingtonia hortensis,East,9,0,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
-Millingtonia hortensis,Northeast,0,0,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
+Millingtonia hortensis,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Millingtonia hortensis,Bengaluru,120,39,flowering tags,,10,9 10 11,0.098,0.049,0.0,0.0,0.026,0.079,0.106,0.312,0.768,1.0,0.71,0.267
 Millingtonia hortensis,Pune,57,5,not enough,India,10,9 10 11,0.164,0.122,0.121,0.077,0.043,0.057,0.104,0.29,0.648,1.0,0.892,0.425
 Neolamarckia cadamba,India,1203,88,flowering tags,,7,5 6 7 8,0.065,0.113,0.095,0.152,0.517,0.893,1.0,0.828,0.367,0.078,0.081,0.063
@@ -155,17 +155,17 @@ Millettia pinnata,Pune,776,9,not enough,West,4,3 4 5,0.146,0.426,0.87,1.0,0.758,
 Cochlospermum religiosum,India,156,17,all photos,,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
 Cochlospermum religiosum,South,101,6,all photos,,2,1 2 3,0.507,1.0,0.729,0.216,0.108,0.156,0.152,0.081,0.032,0.045,0.087,0.118
 Cochlospermum religiosum,West,46,9,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
-Cochlospermum religiosum,North,2,0,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
-Cochlospermum religiosum,Central,0,0,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
+Cochlospermum religiosum,North,2,0,not seen here,,,,,,,,,,,,,,,
+Cochlospermum religiosum,Central,0,0,not seen here,,,,,,,,,,,,,,,
 Cochlospermum religiosum,East,7,2,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
-Cochlospermum religiosum,Northeast,0,0,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
+Cochlospermum religiosum,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Cochlospermum religiosum,Bengaluru,10,0,not enough,South,2,1 2 3,0.507,1.0,0.729,0.216,0.108,0.156,0.152,0.081,0.032,0.045,0.087,0.118
 Cochlospermum religiosum,Pune,18,7,not enough,India,2,1 2 3,0.576,1.0,0.734,0.249,0.115,0.13,0.114,0.064,0.034,0.048,0.084,0.167
 Magnolia champaca,India,514,32,flowering tags,,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
 Magnolia champaca,South,276,17,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
 Magnolia champaca,West,154,11,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
 Magnolia champaca,North,14,0,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
-Magnolia champaca,Central,3,0,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
+Magnolia champaca,Central,3,0,not seen here,,,,,,,,,,,,,,,
 Magnolia champaca,East,33,3,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
 Magnolia champaca,Northeast,34,1,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
 Magnolia champaca,Bengaluru,88,9,not enough,India,6,5 6 7,0.774,0.427,0.32,0.473,0.862,1.0,0.657,0.373,0.142,0.05,0.288,0.72
@@ -174,7 +174,7 @@ Cassia javanica,India,162,6,all photos,,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.92
 Cassia javanica,South,88,5,all photos,,6,4 5 6 7,0.148,0.242,0.384,0.623,0.948,1.0,0.714,0.353,0.186,0.241,0.272,0.192
 Cassia javanica,West,16,1,not enough,India,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.922,0.466,0.222,0.195,0.203,0.198,0.183
 Cassia javanica,North,21,0,not enough,India,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.922,0.466,0.222,0.195,0.203,0.198,0.183
-Cassia javanica,Central,1,0,not enough,India,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.922,0.466,0.222,0.195,0.203,0.198,0.183
+Cassia javanica,Central,1,0,not seen here,,,,,,,,,,,,,,,
 Cassia javanica,East,8,0,not enough,India,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.922,0.466,0.222,0.195,0.203,0.198,0.183
 Cassia javanica,Northeast,28,0,not enough,India,5,4 5 6,0.154,0.155,0.235,0.564,1.0,0.922,0.466,0.222,0.195,0.203,0.198,0.183
 Cassia javanica,Bengaluru,39,4,not enough,South,6,4 5 6 7,0.148,0.242,0.384,0.623,0.948,1.0,0.714,0.353,0.186,0.241,0.272,0.192
@@ -218,21 +218,21 @@ Mangifera indica,Pune,227,0,not enough,India,2,1 2 3,0.863,1.0,0.578,0.218,0.132
 Handroanthus impetiginosus,India,72,4,all photos,,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
 Handroanthus impetiginosus,South,59,4,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
 Handroanthus impetiginosus,West,11,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
-Handroanthus impetiginosus,North,1,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
-Handroanthus impetiginosus,Central,0,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
-Handroanthus impetiginosus,East,0,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
-Handroanthus impetiginosus,Northeast,1,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
+Handroanthus impetiginosus,North,1,0,not seen here,,,,,,,,,,,,,,,
+Handroanthus impetiginosus,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Handroanthus impetiginosus,East,0,0,not seen here,,,,,,,,,,,,,,,
+Handroanthus impetiginosus,Northeast,1,0,not seen here,,,,,,,,,,,,,,,
 Handroanthus impetiginosus,Bengaluru,25,3,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
-Handroanthus impetiginosus,Pune,0,0,not enough,India,12,1 12,0.876,0.496,0.349,0.179,0.075,0.073,0.056,0.049,0.072,0.072,0.442,1.0
+Handroanthus impetiginosus,Pune,0,0,not seen here,,,,,,,,,,,,,,,
 Ceiba speciosa,India,231,13,all photos,,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
 Ceiba speciosa,South,85,8,all photos,,10,7 8 9 10 11,0.139,0.415,0.545,0.278,0.192,0.444,0.7,0.86,0.908,1.0,0.816,0.305
 Ceiba speciosa,West,8,1,not enough,India,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
 Ceiba speciosa,North,136,4,all photos,,11,10 11 12,0.262,0.178,0.09,0.054,0.061,0.067,0.034,0.011,0.256,0.844,1.0,0.55
-Ceiba speciosa,Central,0,0,not enough,India,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
-Ceiba speciosa,East,1,0,not enough,India,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
-Ceiba speciosa,Northeast,1,0,not enough,India,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
+Ceiba speciosa,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Ceiba speciosa,East,1,0,not seen here,,,,,,,,,,,,,,,
+Ceiba speciosa,Northeast,1,0,not seen here,,,,,,,,,,,,,,,
 Ceiba speciosa,Bengaluru,71,8,all photos,,10,8 9 10 11,0.179,0.433,0.551,0.349,0.188,0.277,0.48,0.7,0.872,1.0,0.802,0.314
-Ceiba speciosa,Pune,3,1,not enough,India,10,9 10 11,0.168,0.215,0.233,0.138,0.122,0.19,0.213,0.229,0.508,1.0,0.935,0.404
+Ceiba speciosa,Pune,3,1,not seen here,,,,,,,,,,,,,,,
 Bauhinia purpurea,India,1182,93,flowering tags,,11,1 10 11 12,0.543,0.368,0.197,0.057,0.044,0.057,0.055,0.121,0.21,0.54,1.0,0.905
 Bauhinia purpurea,South,523,26,all photos,,11,1 9 10 11 12,0.616,0.479,0.377,0.569,0.3,0.462,0.525,0.444,0.717,0.713,1.0,0.946
 Bauhinia purpurea,West,364,42,flowering tags,,11,10 11 12,0.372,0.323,0.172,0.024,0.0,0.0,0.011,0.06,0.156,0.567,1.0,0.737
@@ -246,9 +246,9 @@ Bauhinia × blakeana,India,132,39,flowering tags,,1,1 2 11 12,1.0,0.802,0.395,0.
 Bauhinia × blakeana,South,45,18,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
 Bauhinia × blakeana,West,66,16,all photos,,1,1 2 11 12,1.0,0.742,0.43,0.182,0.055,0.026,0.042,0.061,0.082,0.231,0.593,0.96
 Bauhinia × blakeana,North,8,2,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
-Bauhinia × blakeana,Central,4,1,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
+Bauhinia × blakeana,Central,4,1,not seen here,,,,,,,,,,,,,,,
 Bauhinia × blakeana,East,7,2,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
-Bauhinia × blakeana,Northeast,2,0,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
+Bauhinia × blakeana,Northeast,2,0,not seen here,,,,,,,,,,,,,,,
 Bauhinia × blakeana,Bengaluru,6,0,not enough,India,1,1 2 11 12,1.0,0.802,0.395,0.115,0.04,0.017,0.0,0.027,0.089,0.226,0.509,0.846
 Bauhinia × blakeana,Pune,8,2,not enough,West,1,1 2 11 12,1.0,0.742,0.43,0.182,0.055,0.026,0.042,0.061,0.082,0.231,0.593,0.96
 Gliricidia sepium,India,885,38,flowering tags,,2,1 2 3,0.782,1.0,0.623,0.169,0.035,0.04,0.015,0.0,0.0,0.0,0.016,0.263
@@ -264,17 +264,17 @@ Cassia grandis,India,78,5,all photos,,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.
 Cassia grandis,South,48,2,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
 Cassia grandis,West,17,3,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
 Cassia grandis,North,6,0,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
-Cassia grandis,Central,0,0,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
+Cassia grandis,Central,0,0,not seen here,,,,,,,,,,,,,,,
 Cassia grandis,East,5,0,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
-Cassia grandis,Northeast,2,0,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
+Cassia grandis,Northeast,2,0,not seen here,,,,,,,,,,,,,,,
 Cassia grandis,Bengaluru,24,2,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
 Cassia grandis,Pune,11,2,not enough,India,3,2 3 4,0.1,0.582,1.0,0.592,0.184,0.152,0.152,0.125,0.118,0.128,0.068,0.044
 Senna spectabilis,India,202,2,all photos,,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
 Senna spectabilis,South,179,2,all photos,,10,1 2 8 9 10 11 12,0.639,0.724,0.483,0.248,0.333,0.423,0.446,0.556,0.811,1.0,0.972,0.733
 Senna spectabilis,West,11,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
-Senna spectabilis,North,2,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
-Senna spectabilis,Central,0,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
-Senna spectabilis,East,4,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
+Senna spectabilis,North,2,0,not seen here,,,,,,,,,,,,,,,
+Senna spectabilis,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Senna spectabilis,East,4,0,not seen here,,,,,,,,,,,,,,,
 Senna spectabilis,Northeast,6,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
 Senna spectabilis,Bengaluru,82,1,all photos,,10,1 2 3 8 9 10 11 12,0.523,0.661,0.555,0.311,0.122,0.04,0.276,0.62,0.898,1.0,0.87,0.611
 Senna spectabilis,Pune,5,0,not enough,India,11,1 2 9 10 11 12,0.651,0.612,0.394,0.235,0.334,0.408,0.385,0.456,0.671,0.886,1.0,0.838
@@ -308,10 +308,10 @@ Melaleuca viminalis,Pune,12,3,not enough,West,3,1 2 3 4 11 12,0.584,0.894,1.0,0.
 Couroupita guianensis,India,1112,124,flowering tags,,11,1 2 3 4 5 6 7 8 9 10 11 12,0.776,0.828,0.828,0.724,0.812,0.968,0.814,0.541,0.585,0.925,1.0,0.829
 Couroupita guianensis,South,727,74,flowering tags,,11,1 2 3 5 6 7 8 9 10 11 12,0.632,0.666,0.538,0.454,0.546,0.728,0.837,0.689,0.643,0.95,1.0,0.709
 Couroupita guianensis,West,272,43,flowering tags,,6,2 3 4 5 6 7,0.423,0.569,0.765,0.764,0.932,1.0,0.525,0.162,0.217,0.347,0.34,0.36
-Couroupita guianensis,North,1,0,not enough,India,11,1 2 3 4 5 6 7 8 9 10 11 12,0.776,0.828,0.828,0.724,0.812,0.968,0.814,0.541,0.585,0.925,1.0,0.829
-Couroupita guianensis,Central,3,1,not enough,India,11,1 2 3 4 5 6 7 8 9 10 11 12,0.776,0.828,0.828,0.724,0.812,0.968,0.814,0.541,0.585,0.925,1.0,0.829
+Couroupita guianensis,North,1,0,not seen here,,,,,,,,,,,,,,,
+Couroupita guianensis,Central,3,1,not seen here,,,,,,,,,,,,,,,
 Couroupita guianensis,East,106,6,all photos,,5,1 2 3 4 5 6 7 8 9 10 11 12,0.682,0.698,0.798,0.924,1.0,0.875,0.853,0.941,0.891,0.822,0.685,0.65
-Couroupita guianensis,Northeast,3,0,not enough,India,11,1 2 3 4 5 6 7 8 9 10 11 12,0.776,0.828,0.828,0.724,0.812,0.968,0.814,0.541,0.585,0.925,1.0,0.829
+Couroupita guianensis,Northeast,3,0,not seen here,,,,,,,,,,,,,,,
 Couroupita guianensis,Bengaluru,173,12,all photos,,3,2 3 4 5 6,0.375,0.634,1.0,0.942,0.719,0.543,0.403,0.324,0.333,0.4,0.423,0.411
 Couroupita guianensis,Pune,47,8,not enough,West,6,2 3 4 5 6 7,0.423,0.569,0.765,0.764,0.932,1.0,0.525,0.162,0.217,0.347,0.34,0.36
 Alstonia scholaris,India,1634,31,flowering tags,,12,1 2 9 10 11 12,0.974,0.557,0.257,0.125,0.027,0.047,0.132,0.32,0.665,0.82,0.814,1.0
@@ -326,10 +326,10 @@ Alstonia scholaris,Pune,77,2,not enough,India,12,1 2 9 10 11 12,0.974,0.557,0.25
 Cordia sebestena,India,509,28,all photos,,3,3 4,0.607,0.404,1.0,0.589,0.41,0.639,0.816,0.65,0.625,0.265,0.378,0.348
 Cordia sebestena,South,267,9,all photos,,3,1 2 3 4 5 6 7 8 9 10,0.631,0.824,1.0,0.948,0.803,0.733,0.614,0.606,0.654,0.552,0.438,0.476
 Cordia sebestena,West,231,18,all photos,,7,6 7 8 9,0.42,0.51,0.715,0.605,0.476,0.755,1.0,0.84,0.523,0.343,0.364,0.445
-Cordia sebestena,North,1,0,not enough,India,3,3 4,0.607,0.404,1.0,0.589,0.41,0.639,0.816,0.65,0.625,0.265,0.378,0.348
-Cordia sebestena,Central,3,0,not enough,India,3,3 4,0.607,0.404,1.0,0.589,0.41,0.639,0.816,0.65,0.625,0.265,0.378,0.348
+Cordia sebestena,North,1,0,not seen here,,,,,,,,,,,,,,,
+Cordia sebestena,Central,3,0,not seen here,,,,,,,,,,,,,,,
 Cordia sebestena,East,7,1,not enough,India,3,3 4,0.607,0.404,1.0,0.589,0.41,0.639,0.816,0.65,0.625,0.265,0.378,0.348
-Cordia sebestena,Northeast,0,0,not enough,India,3,3 4,0.607,0.404,1.0,0.589,0.41,0.639,0.816,0.65,0.625,0.265,0.378,0.348
+Cordia sebestena,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Cordia sebestena,Bengaluru,19,1,not enough,South,3,1 2 3 4 5 6 7 8 9 10,0.631,0.824,1.0,0.948,0.803,0.733,0.614,0.606,0.654,0.552,0.438,0.476
 Cordia sebestena,Pune,64,1,all photos,,7,6 7 8,0.0,0.058,0.156,0.155,0.103,0.5,1.0,0.687,0.193,0.14,0.145,0.057
 Kigelia africana,India,678,31,flowering tags,,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
@@ -338,7 +338,7 @@ Kigelia africana,West,190,16,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.55
 Kigelia africana,North,106,1,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
 Kigelia africana,Central,13,2,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
 Kigelia africana,East,10,1,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
-Kigelia africana,Northeast,2,0,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
+Kigelia africana,Northeast,2,0,not seen here,,,,,,,,,,,,,,,
 Kigelia africana,Bengaluru,100,4,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
 Kigelia africana,Pune,44,4,not enough,India,2,1 2 3 4 5 6,0.508,1.0,0.854,0.552,0.551,0.526,0.376,0.208,0.089,0.049,0.025,0.066
 Melia azedarach,India,607,23,not enough,,,,,,,,,,,,,,,
@@ -352,74 +352,74 @@ Melia azedarach,Bengaluru,15,0,not enough,,,,,,,,,,,,,,,
 Melia azedarach,Pune,9,3,not enough,,,,,,,,,,,,,,,
 Rhododendron arboreum,India,712,66,flowering tags,,2,1 2 3,0.679,1.0,0.711,0.37,0.287,0.138,0.051,0.025,0.016,0.06,0.162,0.312
 Rhododendron arboreum,South,118,27,all photos,,1,1 2 3 12,1.0,0.994,0.663,0.347,0.282,0.215,0.118,0.073,0.076,0.16,0.394,0.745
-Rhododendron arboreum,West,0,0,not enough,India,2,1 2 3,0.679,1.0,0.711,0.37,0.287,0.138,0.051,0.025,0.016,0.06,0.162,0.312
+Rhododendron arboreum,West,0,0,not seen here,,,,,,,,,,,,,,,
 Rhododendron arboreum,North,366,22,all photos,,2,1 2 3,0.591,1.0,0.868,0.385,0.161,0.137,0.1,0.064,0.043,0.064,0.118,0.232
-Rhododendron arboreum,Central,0,0,not enough,India,2,1 2 3,0.679,1.0,0.711,0.37,0.287,0.138,0.051,0.025,0.016,0.06,0.162,0.312
+Rhododendron arboreum,Central,0,0,not seen here,,,,,,,,,,,,,,,
 Rhododendron arboreum,East,60,4,all photos,,3,2 3 4,0.176,0.697,1.0,0.691,0.419,0.198,0.034,0.042,0.021,0.017,0.058,0.064
 Rhododendron arboreum,Northeast,168,13,all photos,,3,2 3 4,0.492,0.832,1.0,0.715,0.385,0.173,0.066,0.03,0.023,0.029,0.128,0.314
-Rhododendron arboreum,Bengaluru,0,0,not enough,South,1,1 2 3 12,1.0,0.994,0.663,0.347,0.282,0.215,0.118,0.073,0.076,0.16,0.394,0.745
-Rhododendron arboreum,Pune,0,0,not enough,India,2,1 2 3,0.679,1.0,0.711,0.37,0.287,0.138,0.051,0.025,0.016,0.06,0.162,0.312
+Rhododendron arboreum,Bengaluru,0,0,not seen here,,,,,,,,,,,,,,,
+Rhododendron arboreum,Pune,0,0,not seen here,,,,,,,,,,,,,,,
 Prunus cerasoides,India,126,8,all photos,,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
 Prunus cerasoides,South,13,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
-Prunus cerasoides,West,1,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
+Prunus cerasoides,West,1,0,not seen here,,,,,,,,,,,,,,,
 Prunus cerasoides,North,48,5,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
-Prunus cerasoides,Central,0,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
+Prunus cerasoides,Central,0,0,not seen here,,,,,,,,,,,,,,,
 Prunus cerasoides,East,15,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
 Prunus cerasoides,Northeast,49,3,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
-Prunus cerasoides,Bengaluru,0,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
-Prunus cerasoides,Pune,1,0,not enough,India,11,1 11 12,0.535,0.369,0.257,0.168,0.19,0.198,0.156,0.127,0.118,0.466,1.0,0.931
+Prunus cerasoides,Bengaluru,0,0,not seen here,,,,,,,,,,,,,,,
+Prunus cerasoides,Pune,1,0,not seen here,,,,,,,,,,,,,,,
 Tecomella undulata,India,111,45,flowering tags,,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
 Tecomella undulata,South,11,3,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
 Tecomella undulata,West,88,41,flowering tags,,3,2 3,0.338,0.824,1.0,0.443,0.028,0.0,0.0,0.0,0.0,0.018,0.096,0.176
 Tecomella undulata,North,12,1,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
-Tecomella undulata,Central,0,0,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
-Tecomella undulata,East,0,0,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
-Tecomella undulata,Northeast,0,0,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
-Tecomella undulata,Bengaluru,0,0,not enough,India,3,2 3,0.34,0.851,1.0,0.422,0.02,0.0,0.009,0.018,0.009,0.013,0.074,0.148
-Tecomella undulata,Pune,1,0,not enough,West,3,2 3,0.338,0.824,1.0,0.443,0.028,0.0,0.0,0.0,0.0,0.018,0.096,0.176
+Tecomella undulata,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Tecomella undulata,East,0,0,not seen here,,,,,,,,,,,,,,,
+Tecomella undulata,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
+Tecomella undulata,Bengaluru,0,0,not seen here,,,,,,,,,,,,,,,
+Tecomella undulata,Pune,1,0,not seen here,,,,,,,,,,,,,,,
 Thespesia populnea,India,1091,37,flowering tags,,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
 Thespesia populnea,South,823,13,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
 Thespesia populnea,West,227,23,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
-Thespesia populnea,North,4,0,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
+Thespesia populnea,North,4,0,not seen here,,,,,,,,,,,,,,,
 Thespesia populnea,Central,7,0,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
 Thespesia populnea,East,30,1,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
-Thespesia populnea,Northeast,0,0,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
+Thespesia populnea,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Thespesia populnea,Bengaluru,138,5,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
 Thespesia populnea,Pune,21,2,not enough,India,11,1 9 10 11 12,0.679,0.345,0.268,0.293,0.376,0.647,0.527,0.455,0.699,0.884,1.0,0.925
 Markhamia lutea,India,182,4,all photos,,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
 Markhamia lutea,South,168,4,all photos,,9,5 6 7 8 9 10 11 12,0.467,0.337,0.378,0.438,0.567,0.685,0.678,0.737,1.0,0.993,0.774,0.673
 Markhamia lutea,West,9,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
-Markhamia lutea,North,2,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
-Markhamia lutea,Central,2,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
-Markhamia lutea,East,1,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
-Markhamia lutea,Northeast,0,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
+Markhamia lutea,North,2,0,not seen here,,,,,,,,,,,,,,,
+Markhamia lutea,Central,2,0,not seen here,,,,,,,,,,,,,,,
+Markhamia lutea,East,1,0,not seen here,,,,,,,,,,,,,,,
+Markhamia lutea,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Markhamia lutea,Bengaluru,108,3,all photos,,9,1 3 4 5 6 7 8 9 10 11 12,0.504,0.404,0.544,0.74,0.774,0.67,0.577,0.724,1.0,0.895,0.732,0.697
 Markhamia lutea,Pune,5,0,not enough,India,9,1 5 6 7 8 9 10 11 12,0.561,0.352,0.416,0.455,0.542,0.662,0.669,0.757,1.0,0.973,0.874,0.862
 Firmiana colorata,India,208,22,all photos,,3,2 3 4,0.065,0.511,1.0,0.716,0.298,0.211,0.128,0.082,0.063,0.051,0.061,0.046
 Firmiana colorata,South,94,6,all photos,,3,2 3 4,0.084,0.572,1.0,0.606,0.206,0.196,0.149,0.075,0.026,0.035,0.054,0.035
 Firmiana colorata,West,84,16,all photos,,4,3 4 5,0.022,0.32,0.919,1.0,0.635,0.347,0.132,0.089,0.122,0.093,0.103,0.084
 Firmiana colorata,North,16,0,not enough,India,3,2 3 4,0.065,0.511,1.0,0.716,0.298,0.211,0.128,0.082,0.063,0.051,0.061,0.046
-Firmiana colorata,Central,2,0,not enough,India,3,2 3 4,0.065,0.511,1.0,0.716,0.298,0.211,0.128,0.082,0.063,0.051,0.061,0.046
-Firmiana colorata,East,0,0,not enough,India,3,2 3 4,0.065,0.511,1.0,0.716,0.298,0.211,0.128,0.082,0.063,0.051,0.061,0.046
+Firmiana colorata,Central,2,0,not seen here,,,,,,,,,,,,,,,
+Firmiana colorata,East,0,0,not seen here,,,,,,,,,,,,,,,
 Firmiana colorata,Northeast,12,0,not enough,India,3,2 3 4,0.065,0.511,1.0,0.716,0.298,0.211,0.128,0.082,0.063,0.051,0.061,0.046
 Firmiana colorata,Bengaluru,15,1,not enough,South,3,2 3 4,0.084,0.572,1.0,0.606,0.206,0.196,0.149,0.075,0.026,0.035,0.054,0.035
-Firmiana colorata,Pune,3,0,not enough,West,4,3 4 5,0.022,0.32,0.919,1.0,0.635,0.347,0.132,0.089,0.122,0.093,0.103,0.084
+Firmiana colorata,Pune,3,0,not seen here,,,,,,,,,,,,,,,
 Millettia peguensis,India,62,5,all photos,,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
 Millettia peguensis,South,32,3,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
 Millettia peguensis,West,15,2,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
 Millettia peguensis,North,15,0,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
-Millettia peguensis,Central,0,0,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
-Millettia peguensis,East,0,0,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
-Millettia peguensis,Northeast,0,0,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
+Millettia peguensis,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Millettia peguensis,East,0,0,not seen here,,,,,,,,,,,,,,,
+Millettia peguensis,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Millettia peguensis,Bengaluru,14,2,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
-Millettia peguensis,Pune,2,1,not enough,India,2,2 3,0.446,1.0,0.994,0.4,0.064,0.052,0.066,0.041,0.063,0.114,0.103,0.128
+Millettia peguensis,Pune,2,1,not seen here,,,,,,,,,,,,,,,
 Tabebuia heterophylla,India,266,15,all photos,,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
 Tabebuia heterophylla,South,212,10,all photos,,3,2 3 4,0.35,0.754,1.0,0.726,0.454,0.39,0.447,0.544,0.528,0.47,0.323,0.217
 Tabebuia heterophylla,West,48,5,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
-Tabebuia heterophylla,North,1,0,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
-Tabebuia heterophylla,Central,3,0,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
-Tabebuia heterophylla,East,2,0,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
-Tabebuia heterophylla,Northeast,0,0,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
+Tabebuia heterophylla,North,1,0,not seen here,,,,,,,,,,,,,,,
+Tabebuia heterophylla,Central,3,0,not seen here,,,,,,,,,,,,,,,
+Tabebuia heterophylla,East,2,0,not seen here,,,,,,,,,,,,,,,
+Tabebuia heterophylla,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Tabebuia heterophylla,Bengaluru,29,3,not enough,South,3,2 3 4,0.35,0.754,1.0,0.726,0.454,0.39,0.447,0.544,0.528,0.47,0.323,0.217
 Tabebuia heterophylla,Pune,7,1,not enough,India,3,2 3 4,0.428,0.766,1.0,0.725,0.429,0.403,0.458,0.494,0.443,0.402,0.33,0.298
 Lagerstroemia indica,India,353,13,all photos,,6,5 6 7 8,0.096,0.107,0.156,0.368,0.721,1.0,0.998,0.758,0.481,0.297,0.197,0.119
@@ -435,27 +435,27 @@ Cassia roxburghii,India,116,10,all photos,,7,6 7 8 9,0.13,0.081,0.041,0.101,0.44
 Cassia roxburghii,South,81,8,all photos,,6,5 6 7 8 9,0.108,0.044,0.012,0.089,0.508,1.0,0.994,0.726,0.54,0.447,0.276,0.132
 Cassia roxburghii,West,27,2,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
 Cassia roxburghii,North,5,0,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
-Cassia roxburghii,Central,2,0,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
-Cassia roxburghii,East,1,0,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
-Cassia roxburghii,Northeast,0,0,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
+Cassia roxburghii,Central,2,0,not seen here,,,,,,,,,,,,,,,
+Cassia roxburghii,East,1,0,not seen here,,,,,,,,,,,,,,,
+Cassia roxburghii,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Cassia roxburghii,Bengaluru,17,1,not enough,South,6,5 6 7 8 9,0.108,0.044,0.012,0.089,0.508,1.0,0.994,0.726,0.54,0.447,0.276,0.132
-Cassia roxburghii,Pune,3,0,not enough,India,7,6 7 8 9,0.13,0.081,0.041,0.101,0.449,0.905,1.0,0.806,0.564,0.379,0.243,0.155
+Cassia roxburghii,Pune,3,0,not seen here,,,,,,,,,,,,,,,
 Erythrina crista-galli,India,59,6,not enough,,,,,,,,,,,,,,,
 Erythrina crista-galli,South,52,4,not enough,,,,,,,,,,,,,,,
-Erythrina crista-galli,West,1,0,not enough,,,,,,,,,,,,,,,
+Erythrina crista-galli,West,1,0,not seen here,,,,,,,,,,,,,,,
 Erythrina crista-galli,North,6,2,not enough,,,,,,,,,,,,,,,
-Erythrina crista-galli,Central,0,0,not enough,,,,,,,,,,,,,,,
-Erythrina crista-galli,East,0,0,not enough,,,,,,,,,,,,,,,
-Erythrina crista-galli,Northeast,0,0,not enough,,,,,,,,,,,,,,,
+Erythrina crista-galli,Central,0,0,not seen here,,,,,,,,,,,,,,,
+Erythrina crista-galli,East,0,0,not seen here,,,,,,,,,,,,,,,
+Erythrina crista-galli,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Erythrina crista-galli,Bengaluru,30,3,not enough,,,,,,,,,,,,,,,
-Erythrina crista-galli,Pune,0,0,not enough,,,,,,,,,,,,,,,
+Erythrina crista-galli,Pune,0,0,not seen here,,,,,,,,,,,,,,,
 Wrightia tinctoria,India,1252,79,flowering tags,,4,3 4 5 6,0.055,0.352,0.907,1.0,0.906,0.72,0.313,0.083,0.055,0.037,0.067,0.11
 Wrightia tinctoria,South,890,37,flowering tags,,4,3 4 5,0.104,0.317,0.849,1.0,0.773,0.402,0.141,0.074,0.087,0.085,0.131,0.207
 Wrightia tinctoria,West,254,38,flowering tags,,5,3 4 5 6,0.0,0.292,0.756,0.871,1.0,0.975,0.41,0.028,0.0,0.0,0.0,0.0
 Wrightia tinctoria,North,43,2,not enough,India,4,3 4 5 6,0.055,0.352,0.907,1.0,0.906,0.72,0.313,0.083,0.055,0.037,0.067,0.11
 Wrightia tinctoria,Central,52,2,not enough,India,4,3 4 5 6,0.055,0.352,0.907,1.0,0.906,0.72,0.313,0.083,0.055,0.037,0.067,0.11
 Wrightia tinctoria,East,13,0,not enough,India,4,3 4 5 6,0.055,0.352,0.907,1.0,0.906,0.72,0.313,0.083,0.055,0.037,0.067,0.11
-Wrightia tinctoria,Northeast,0,0,not enough,India,4,3 4 5 6,0.055,0.352,0.907,1.0,0.906,0.72,0.313,0.083,0.055,0.037,0.067,0.11
+Wrightia tinctoria,Northeast,0,0,not seen here,,,,,,,,,,,,,,,
 Wrightia tinctoria,Bengaluru,87,2,not enough,South,4,3 4 5,0.104,0.317,0.849,1.0,0.773,0.402,0.141,0.074,0.087,0.085,0.131,0.207
 Wrightia tinctoria,Pune,23,0,not enough,West,5,3 4 5 6,0.0,0.292,0.756,0.871,1.0,0.975,0.41,0.028,0.0,0.0,0.0,0.0
 Ceiba pentandra,India,673,15,not enough,,,,,,,,,,,,,,,
@@ -464,6 +464,6 @@ Ceiba pentandra,West,238,3,not enough,,,,,,,,,,,,,,,
 Ceiba pentandra,North,30,0,not enough,,,,,,,,,,,,,,,
 Ceiba pentandra,Central,12,0,not enough,,,,,,,,,,,,,,,
 Ceiba pentandra,East,46,4,not enough,,,,,,,,,,,,,,,
-Ceiba pentandra,Northeast,4,0,not enough,,,,,,,,,,,,,,,
+Ceiba pentandra,Northeast,4,0,not seen here,,,,,,,,,,,,,,,
 Ceiba pentandra,Bengaluru,120,5,not enough,,,,,,,,,,,,,,,
 Ceiba pentandra,Pune,41,0,not enough,,,,,,,,,,,,,,,
