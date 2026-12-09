@@ -2,9 +2,39 @@
 
 By Neha Naveen
 
-India's flowering trees come in waves: yellow, then pink and purple, then red, a few weeks apart from south to north. I wanted a map that tells me what's out this month where I live. So I pulled every photo sighting of 52 flowering trees in India from iNaturalist and worked out, region by region, when each one blooms.
+Every few weeks a different tree takes over an Indian city: yellow, then pink and purple, then red. People notice, take a photo, and have no way to find out what the tree is, how long it will last, or where the best ones are. This site answers three questions for wherever you live: **what's in flower this month, what does it look like, and where do I go to see it.**
 
-**[Open the live map](https://nehanaveen13.github.io/india-bloom-calendar/)**. Tap a month on the wheel, press play, choose your region or city, or tap "Seen lately" for what people photographed in the last 45 days.
+**[Open the live site](https://nehanaveen13.github.io/india-bloom-calendar/)**
+
+It is built from every photo sighting of 52 flowering trees in India on iNaturalist (58,845 of them), turned into a month-by-month calendar for India, six regions, Bengaluru and Pune.
+
+## What you can do with it
+
+| You want to | The site gives you |
+|---|---|
+| Know what's out right now | A list of trees in bloom this month where you live, each with a photo, and which are at their peak, just starting or fading |
+| See the whole year | A chart with one bar per tree in bloom, in the colour of its flowers. Tap a month or press play |
+| Find the pinks (or yellows, reds, purples, whites) | A colour filter |
+| Go and see one | "Where to see it": the parks and neighbourhoods (in Bengaluru) or cities (elsewhere) where it has been photographed most. Tap one and the map goes there |
+| Check it's real | Tap any flower on the map to see the actual photo someone took on that street, with the date and the photographer's credit |
+| Find what's close | "Near me" lists the nearest sighting of each tree in bloom, with the distance |
+| Know what's flowering this week, not in a typical year | "Seen lately": everything photographed in the last 45 days |
+| Keep track | Tick off each tree when you see one |
+| Be reminded | A calendar you add once, with a note on the 1st of every month listing what's in bloom |
+| Send it to a friend | Every view has its own link |
+
+## Decisions, and what I got wrong first
+
+1. **A tree list is only as good as the person checking it.** Version one had 24 trees. December in Bengaluru looked empty, which is wrong: the city turns pink in December. The winter pink trumpet, silk floss tree and 26 others were missing. The list is now 52 and the site has a link to ask for more.
+2. **Dots on a blank map answer nothing.** Early versions drew a flower per sighting on a plain outline of India. It looked busy and told you nothing about where to go. Now sightings bunch together when zoomed out and open into single flowers on a real street map, with parks, lakes and road names, when zoomed in.
+3. **"Where" needs names, not coordinates.** Each tree's sightings are grouped by the nearest park or neighbourhood, so the answer reads "Lalbagh, GKVK campus, Cubbon Park" and not a scatter of pins.
+4. **Show the evidence.** A calendar inferred from photo counts is easy to doubt. Every flower opens the original photo, so you can judge for yourself.
+5. **Typical year and this year are different questions.** The calendar pools all years. "Seen lately" is the answer for this year.
+6. **Cut for now:** street-by-street blooms from the Bengaluru and Pune tree censuses. The census files can't be downloaded by an automated job, and named spots from sightings answered the same question sooner.
+
+## How I'd know it's working
+
+The number to watch is **people who come back the next month**, because the content changes monthly and the calendar reminder exists to bring them back. Supporting signs: how many trees get ticked off, how often "where to see it" is tapped, and whether people add the calendar. None of this is measured yet. The site has no tracking, and adding a cookie-free counter is on the list below.
 
 ## What I found
 
@@ -51,9 +81,11 @@ Street trees are planted, and iNaturalist files planted trees as "casual" rather
 
 ## What's next
 
-- Bengaluru and Pune street by street, from the two cities' tree censuses.
 - Testing the calendar against years it hasn't seen, and against SeasonWatch.
-- A bloom calendar you can add to Google Calendar, and a bloom passport for ticking off the 52 trees.
+- A cookie-free visit counter, so "people who come back next month" can be measured.
+- Named spots for more cities (it needs a list of neighbourhoods for each).
+- Bengaluru and Pune street by street, from the two cities' tree censuses.
+- Kannada and Hindi names.
 
 ## Run it yourself
 
@@ -64,15 +96,16 @@ pip install -r requirements.txt
 python scripts/01_species.py          # match the 52 trees to iNaturalist
 python scripts/02_inat_download.py    # about 10 minutes, one request a second
 python scripts/03_effort.py           # plant photos per state per month
+python scripts/04_photos.py           # one openly licensed photo per tree, with its credit
 python scripts/05_bloom_table.py      # the calendar
-python scripts/10_build_site.py       # files for the map
+python scripts/10_build_site.py       # files for the map, the named spots and the calendar files
 ```
 
 The same steps run on GitHub every Monday ([workflow](.github/workflows/build-data.yml)).
 
 ## Data and licences
 
-Code is MIT. Sightings come from [iNaturalist](https://www.inaturalist.org) and are pulled only where the observer chose CC0, CC BY or CC BY-NC; this site is non-commercial, and photos are linked, never copied. Satellite imagery: Esri, Maxar, Earthstar Geographics.
+Code is MIT. Sightings come from [iNaturalist](https://www.inaturalist.org) and are pulled only where the observer chose CC0, CC BY or CC BY-NC; this site is non-commercial. Photos are shown straight from iNaturalist with the photographer's credit and licence, and are never copied into this repo. Streets and place names are © OpenStreetMap contributors, served by [OpenFreeMap](https://openfreemap.org). The map draws no borders. Satellite imagery: Esri, Maxar, Earthstar Geographics.
 
 Built with help from AI (Claude).
 

@@ -112,12 +112,17 @@
   const value = (i, m, area = state.area) => { const e = entry(i, area); return e.index ? e.index[(m + 11) % 12] : null; };
   const inPlace = () => state.area === 'India' ? 'across India' : 'in ' + AREA_NAMES[state.area];
   const cap = s => s[0].toUpperCase() + s.slice(1);
-  const runs = months => {            // [3,4,5,11] -> "Mar to May, Nov"
+  const runs = months => {            // [3,4,5,11] -> "Mar to May, Nov"; [1,2,12] -> "Dec to Feb"
     if (!months || !months.length) return '';
-    const out = []; let a = months[0], b = months[0];
-    for (const m of months.slice(1).concat([99])) {
+    let ms = [...months].sort((x, y) => x - y);
+    if (ms.length < 12 && ms[0] === 1 && ms[ms.length - 1] === 12) {      // the season runs over the new year
+      let k = 1; while (k < ms.length && ms[k] === ms[k - 1] + 1) k++;
+      ms = ms.slice(k).concat(ms.slice(0, k).map(m => m + 12));
+    }
+    const nm = m => SHORT[(m - 1) % 12], out = []; let a = ms[0], b = ms[0];
+    for (const m of ms.slice(1).concat([99])) {
       if (m === b + 1) { b = m; continue; }
-      out.push(a === b ? SHORT[a - 1] : `${SHORT[a - 1]} to ${SHORT[b - 1]}`); a = b = m;
+      out.push(a === b ? nm(a) : `${nm(a)} to ${nm(b)}`); a = b = m;
     }
     return out.join(', ');
   };
