@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in West India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:west-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this January: Hong Kong orchid tree, Yello
+ w bells, Saptaparni and 18 more
+DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Yellow bells\, S
+ aptaparni\, African tulip\, Winter pink trumpet\, Mango\, Gliricidia\, C
+ hampak\, Kassod\, Ashoka\, Portia tree\, Golden senna\, Frangipani\, Kac
+ hnar\, Bottlebrush\, Buttercup tree\, Pink trumpet\, Palash\, Nile tulip
+ \, Parijat\, Sausage tree.\n\nSee where: https://nehanaveen13.github.io/
+ india-bloom-calendar/#a=West&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this February: Semal, Sausage tree, Palash
+  and 25 more
+DESCRIPTION:In bloom this month: Semal\, Sausage tree\, Palash\, Moulmein
+  rosewood\, Mango\, Kachnar\, Gliricidia\, Buttercup tree\, Ashoka\, Afr
+ ican tulip\, Pink trumpet\, Bottlebrush\, Silver trumpet\, Rohida\, Indi
+ an coral tree\, Pink manjack\, Hong Kong orchid tree\, Jacaranda\, Yello
+ w bells\, Golden senna\, Pink shower\, Cannonball tree\, Saptaparni\, Ne
+ em\, Kassod\, Frangipani\, Scarlet cordia\, Rain tree.\n\nSee where: htt
+ ps://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this March: Silver trumpet, Rohida, Rain t
+ ree and 26 more
+DESCRIPTION:In bloom this month: Silver trumpet\, Rohida\, Rain tree\, Pi
+ nk trumpet\, Pink shower\, Pink manjack\, Neem\, Indian coral tree\, Bot
+ tlebrush\, African tulip\, Moulmein rosewood\, Palash\, Kachnar\, Jacara
+ nda\, Ashoka\, Bonfire tree\, Semal\, Yellow bells\, Honge\, Sausage tre
+ e\, Cannonball tree\, Pala indigo\, Buttercup tree\, Scarlet cordia\, Gl
+ iricidia\, Frangipani\, Kassod\, Mango\, Jarul.\n\nSee where: https://ne
+ hanaveen13.github.io/india-bloom-calendar/#a=West&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this April: Jacaranda, Honge, Copper pod a
+ nd 21 more
+DESCRIPTION:In bloom this month: Jacaranda\, Honge\, Copper pod\, Bonfire
+  tree\, Jarul\, Pala indigo\, African tulip\, Amaltas\, Cannonball tree\
+ , Frangipani\, Neem\, Pink manjack\, Kassod\, Pink trumpet\, Bottlebrush
+ \, Rain tree\, Yellow bells\, Gulmohar\, Scarlet cordia\, Pink shower\, 
+ Java cassia\, Sausage tree\, Indian coral tree\, Crape myrtle.\n\nSee wh
+ ere: https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this May: Pala indigo, Java cassia, Jarul 
+ and 14 more
+DESCRIPTION:In bloom this month: Pala indigo\, Java cassia\, Jarul\, Gulm
+ ohar\, Amaltas\, Cannonball tree\, Champak\, Crape myrtle\, Frangipani\,
+  Jacaranda\, Honge\, Kassod\, Bonfire tree\, Sausage tree\, Nile tulip\,
+  Copper pod\, Kadamba.\n\nSee where: https://nehanaveen13.github.io/indi
+ a-bloom-calendar/#a=West&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this June: Kadamba, Frangipani, Crape myrt
+ le and 15 more
+DESCRIPTION:In bloom this month: Kadamba\, Frangipani\, Crape myrtle\, Ch
+ ampak\, Cannonball tree\, Pala indigo\, Java cassia\, Red cassia\, Gulmo
+ har\, Scarlet cordia\, Jarul\, Amaltas\, Nile tulip\, Kassod\, Portia tr
+ ee\, Copper pod\, Sausage tree\, Jacaranda.\n\nSee where: https://nehana
+ veen13.github.io/india-bloom-calendar/#a=West&m=6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this July: Scarlet cordia, Red cassia, Kad
+ amba and 8 more
+DESCRIPTION:In bloom this month: Scarlet cordia\, Red cassia\, Kadamba\, 
+ Crape myrtle\, Copper pod\, Frangipani\, Nile tulip\, Champak\, Kassod\,
+  Portia tree\, Cannonball tree.\n\nSee where: https://nehanaveen13.githu
+ b.io/india-bloom-calendar/#a=West&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this August: Scarlet cordia, Red cassia, N
+ ile tulip and 4 more
+DESCRIPTION:In bloom this month: Scarlet cordia\, Red cassia\, Nile tulip
+ \, Kadamba\, Kassod\, Crape myrtle\, Copper pod.\n\nSee where: https://n
+ ehanaveen13.github.io/india-bloom-calendar/#a=West&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this September: Nile tulip, Portia tree, G
+ olden senna and 8 more
+DESCRIPTION:In bloom this month: Nile tulip\, Portia tree\, Golden senna\
+ , Saptaparni\, Indian cork tree\, Kassod\, Red cassia\, Parijat\, Scarle
+ t cordia\, Silk floss tree\, Copper pod.\n\nSee where: https://nehanavee
+ n13.github.io/india-bloom-calendar/#a=West&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this October: Silk floss tree, Indian cork
+  tree, Nile tulip and 8 more
+DESCRIPTION:In bloom this month: Silk floss tree\, Indian cork tree\, Nil
+ e tulip\, Golden senna\, Portia tree\, Saptaparni\, Jacaranda\, Kassod\,
+  African tulip\, Purple orchid tree\, Parijat.\n\nSee where: https://neh
+ anaveen13.github.io/india-bloom-calendar/#a=West&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this November: Yellow bells, Purple orchid
+  tree, Portia tree and 11 more
+DESCRIPTION:In bloom this month: Yellow bells\, Purple orchid tree\, Port
+ ia tree\, Golden senna\, Silk floss tree\, Kassod\, Indian cork tree\, P
+ arijat\, Nile tulip\, Bottlebrush\, Saptaparni\, African tulip\, Frangip
+ ani\, Hong Kong orchid tree.\n\nSee where: https://nehanaveen13.github.i
+ o/india-bloom-calendar/#a=West&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:west-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in West India this December: Winter pink trumpet, Saptap
+ arni, Parijat and 11 more
+DESCRIPTION:In bloom this month: Winter pink trumpet\, Saptaparni\, Parij
+ at\, Kassod\, Hong Kong orchid tree\, African tulip\, Portia tree\, Yell
+ ow bells\, Nile tulip\, Golden senna\, Frangipani\, Bottlebrush\, Purple
+  orchid tree\, Champak.\n\nSee where: https://nehanaveen13.github.io/ind
+ ia-bloom-calendar/#a=West&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=West&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

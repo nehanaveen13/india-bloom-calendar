@@ -33,12 +33,18 @@ jobs:
             python scripts/02_inat_download.py
             python scripts/03_effort.py
           fi
+      - name: Tree photos (skipped when they are already in the repo)
+        run: |
+          if [ ! -f data/clean/photos.json ] || [ data/clean/species.csv -nt data/clean/photos.json ] || [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/01_species.py
+            python scripts/04_photos.py
+          fi
       - run: python scripts/05_bloom_table.py
       - run: python scripts/10_build_site.py
       - name: Commit the data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/clean/species.csv data/clean/sightings.csv data/clean/states.csv data/clean/effort.csv outputs docs/data
+          git add -f data/clean/species.csv data/clean/sightings.csv data/clean/states.csv data/clean/effort.csv data/clean/photos.json outputs docs/data docs/cal
           git commit -q -m "Update bloom data" || echo "nothing new"
           git pull -q --rebase && git push -q

@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in Northeast India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:northeast-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this January: Saptaparni, African tul
+ ip, Yellow bells and 10 more
+DESCRIPTION:In bloom this month: Saptaparni\, African tulip\, Yellow bell
+ s\, Mango\, Frangipani\, Gliricidia\, Champak\, Semal\, Ashoka\, Golden 
+ senna\, Palash\, Wild Himalayan cherry\, Parijat.\n\nSee where: https://
+ nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this February: Yellow bells, Semal, P
+ alash and 16 more
+DESCRIPTION:In bloom this month: Yellow bells\, Semal\, Palash\, Mango\, 
+ Gliricidia\, Ashoka\, African tulip\, Frangipani\, Tree rhododendron\, I
+ ndian coral tree\, Bottlebrush\, Kachnar\, Golden senna\, Honge\, Copper
+  pod\, Saptaparni\, Neem\, Bonfire tree\, Rain tree.\n\nSee where: https
+ ://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this March: Tree rhododendron, Rain t
+ ree, Neem and 16 more
+DESCRIPTION:In bloom this month: Tree rhododendron\, Rain tree\, Neem\, K
+ achnar\, Jacaranda\, Indian coral tree\, Honge\, Bottlebrush\, Bonfire t
+ ree\, Palash\, Yellow bells\, Ashoka\, Frangipani\, African tulip\, Copp
+ er pod\, Semal\, Gliricidia\, Mango\, Kassod.\n\nSee where: https://neha
+ naveen13.github.io/india-bloom-calendar/#a=Northeast&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this April: Copper pod, Neem, Bonfire
+  tree and 10 more
+DESCRIPTION:In bloom this month: Copper pod\, Neem\, Bonfire tree\, Tree 
+ rhododendron\, Frangipani\, Honge\, Rain tree\, Jarul\, Gulmohar\, Java 
+ cassia\, Kachnar\, Kassod\, African tulip.\n\nSee where: https://nehanav
+ een13.github.io/india-bloom-calendar/#a=Northeast&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this May: Java cassia, Copper pod, Ja
+ rul and 7 more
+DESCRIPTION:In bloom this month: Java cassia\, Copper pod\, Jarul\, Amalt
+ as\, Gulmohar\, Champak\, Frangipani\, Crape myrtle\, Kadamba\, Jacarand
+ a.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=
+ Northeast&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this June: Jarul, Gulmohar, Frangipan
+ i and 6 more
+DESCRIPTION:In bloom this month: Jarul\, Gulmohar\, Frangipani\, Crape my
+ rtle\, Champak\, Amaltas\, Java cassia\, Copper pod\, Kadamba.\n\nSee wh
+ ere: https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=
+ 6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this July: Kadamba, Crape myrtle, Fra
+ ngipani and 4 more
+DESCRIPTION:In bloom this month: Kadamba\, Crape myrtle\, Frangipani\, Gu
+ lmohar\, Champak\, Jarul\, Kassod.\n\nSee where: https://nehanaveen13.gi
+ thub.io/india-bloom-calendar/#a=Northeast&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this August: Kadamba, Frangipani, Gul
+ mohar and 2 more
+DESCRIPTION:In bloom this month: Kadamba\, Frangipani\, Gulmohar\, Crape 
+ myrtle\, African tulip.\n\nSee where: https://nehanaveen13.github.io/ind
+ ia-bloom-calendar/#a=Northeast&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this September: African tulip, Golden
+  senna, Saptaparni and 3 more
+DESCRIPTION:In bloom this month: African tulip\, Golden senna\, Saptaparn
+ i\, Frangipani\, Kassod\, Parijat.\n\nSee where: https://nehanaveen13.gi
+ thub.io/india-bloom-calendar/#a=Northeast&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this October: Kassod, Golden senna, A
+ frican tulip and 5 more
+DESCRIPTION:In bloom this month: Kassod\, Golden senna\, African tulip\, 
+ Saptaparni\, Purple orchid tree\, Parijat\, Yellow bells\, Frangipani.\n
+ \nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Nort
+ heast&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this November: Wild Himalayan cherry,
+  Purple orchid tree, Kassod and 7 more
+DESCRIPTION:In bloom this month: Wild Himalayan cherry\, Purple orchid tr
+ ee\, Kassod\, Golden senna\, Parijat\, African tulip\, Saptaparni\, Yell
+ ow bells\, Frangipani\, Bottlebrush.\n\nSee where: https://nehanaveen13.
+ github.io/india-bloom-calendar/#a=Northeast&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northeast-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Northeast India this December: Saptaparni, Parijat, A
+ frican tulip and 8 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, African tulip\, W
+ ild Himalayan cherry\, Golden senna\, Yellow bells\, Purple orchid tree\
+ , Frangipani\, Champak\, Kassod\, Bottlebrush.\n\nSee where: https://neh
+ anaveen13.github.io/india-bloom-calendar/#a=Northeast&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

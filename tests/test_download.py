@@ -125,3 +125,23 @@ def test_species_list_has_52_trees_with_colours():
     assert all(r["hex"].startswith("#") and len(r["hex"]) == 7 for r in rows)
     assert len({r["scientific_name"] for r in rows}) == 52
     assert sum(r["showy"] == "1" for r in rows) == 36
+
+
+def test_spots_group_sightings_by_named_place():
+    import spots
+    places = [{"name": "Park", "lat": 12.97, "lng": 77.59}, {"name": "Lake", "lat": 13.05, "lng": 77.59}]
+    namer = lambda lat, lng: spots.nearest(lat, lng, places, 1500)
+    pts = [(12.971, 77.591), (12.969, 77.589), (12.972, 77.590), (13.051, 77.591), (12.5, 77.0)]   # the last is near nothing
+    out = spots.top_spots(pts, namer)
+    assert [s[0] for s in out] == ["Park"] and out[0][3] == 3          # the lake has one sighting, under the floor of two
+    assert spots.top_spots(pts[3:], namer) == [["Lake", 77.591, 13.051, 1]]   # with nothing over the floor, singles are kept
+    assert 1090 < spots.metres(12.97, 77.59, 12.98, 77.59) < 1130
+
+
+def test_calendar_lines_are_folded():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("site", Path(__file__).resolve().parents[1] / "scripts" / "10_build_site.py")
+    site = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(site)
+    folded = site.fold("SUMMARY:" + "Gulmohar, " * 20)
+    assert all(len(line.encode()) <= 75 for line in folded.split("\r\n")) and folded.replace("\r\n ", "") == "SUMMARY:" + "Gulmohar, " * 20

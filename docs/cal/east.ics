@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in East India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:east-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this January: Hong Kong orchid tree, Sapta
+ parni, Mango and 16 more
+DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Saptaparni\, Man
+ go\, Frangipani\, Gliricidia\, Champak\, Purple orchid tree\, African tu
+ lip\, Ashoka\, Cannonball tree\, Portia tree\, Scarlet cordia\, Buttercu
+ p tree\, Pink trumpet\, Yellow bells\, Wild Himalayan cherry\, Parijat\,
+  Sausage tree\, Kassod.\n\nSee where: https://nehanaveen13.github.io/ind
+ ia-bloom-calendar/#a=East&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this February: Semal, Sausage tree, Mango 
+ and 20 more
+DESCRIPTION:In bloom this month: Semal\, Sausage tree\, Mango\, Gliricidi
+ a\, Buttercup tree\, Ashoka\, African tulip\, Pink trumpet\, Silver trum
+ pet\, Frangipani\, Palash\, Indian coral tree\, Bottlebrush\, Hong Kong 
+ orchid tree\, Kachnar\, Cannonball tree\, Tree rhododendron\, Honge\, Ka
+ ssod\, Pink shower\, Saptaparni\, Neem\, Rain tree.\n\nSee where: https:
+ //nehanaveen13.github.io/india-bloom-calendar/#a=East&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this March: Tree rhododendron, Silver trum
+ pet, Scarlet cordia and 21 more
+DESCRIPTION:In bloom this month: Tree rhododendron\, Silver trumpet\, Sca
+ rlet cordia\, Rain tree\, Pink trumpet\, Pink shower\, Palash\, Neem\, K
+ achnar\, Jacaranda\, Indian coral tree\, Honge\, Bottlebrush\, Pala indi
+ go\, African tulip\, Ashoka\, Frangipani\, Sausage tree\, Semal\, Cannon
+ ball tree\, Buttercup tree\, Gliricidia\, Mango\, Kassod.\n\nSee where: 
+ https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this April: Pala indigo, Cannonball tree, 
+ Jarul and 15 more
+DESCRIPTION:In bloom this month: Pala indigo\, Cannonball tree\, Jarul\, 
+ Copper pod\, Gulmohar\, Amaltas\, Neem\, Frangipani\, Tree rhododendron\
+ , Honge\, Rain tree\, Pink shower\, Scarlet cordia\, Java cassia\, Pink 
+ trumpet\, Sausage tree\, Kachnar\, Palash.\n\nSee where: https://nehanav
+ een13.github.io/india-bloom-calendar/#a=East&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this May: Java cassia, Jarul, Gulmohar and
+  10 more
+DESCRIPTION:In bloom this month: Java cassia\, Jarul\, Gulmohar\, Copper 
+ pod\, Cannonball tree\, Amaltas\, Pala indigo\, Champak\, Frangipani\, C
+ rape myrtle\, Sausage tree\, Kadamba\, Jacaranda.\n\nSee where: https://
+ nehanaveen13.github.io/india-bloom-calendar/#a=East&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this June: Frangipani, Crape myrtle, Champ
+ ak and 11 more
+DESCRIPTION:In bloom this month: Frangipani\, Crape myrtle\, Champak\, Ja
+ va cassia\, Kadamba\, Cannonball tree\, Jarul\, Pala indigo\, Portia tre
+ e\, Scarlet cordia\, Copper pod\, Gulmohar\, Amaltas\, Sausage tree.\n\n
+ See where: https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m
+ =6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this July: Kadamba, Crape myrtle, Frangipa
+ ni and 5 more
+DESCRIPTION:In bloom this month: Kadamba\, Crape myrtle\, Frangipani\, Ca
+ nnonball tree\, Jarul\, Scarlet cordia\, Champak\, Portia tree.\n\nSee w
+ here: https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this August: Cannonball tree, Jarul, Kadam
+ ba and 3 more
+DESCRIPTION:In bloom this month: Cannonball tree\, Jarul\, Kadamba\, Fran
+ gipani\, Crape myrtle\, Scarlet cordia.\n\nSee where: https://nehanaveen
+ 13.github.io/india-bloom-calendar/#a=East&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this September: Cannonball tree, Jarul, Po
+ rtia tree and 6 more
+DESCRIPTION:In bloom this month: Cannonball tree\, Jarul\, Portia tree\, 
+ Saptaparni\, Indian cork tree\, Scarlet cordia\, Frangipani\, Copper pod
+ \, Parijat.\n\nSee where: https://nehanaveen13.github.io/india-bloom-cal
+ endar/#a=East&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this October: Indian cork tree, Kassod, Po
+ rtia tree and 8 more
+DESCRIPTION:In bloom this month: Indian cork tree\, Kassod\, Portia tree\
+ , Cannonball tree\, Saptaparni\, Purple orchid tree\, Yellow bells\, Jar
+ ul\, Parijat\, Copper pod\, Frangipani.\n\nSee where: https://nehanaveen
+ 13.github.io/india-bloom-calendar/#a=East&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this November: Yellow bells, Wild Himalaya
+ n cherry, Purple orchid tree and 9 more
+DESCRIPTION:In bloom this month: Yellow bells\, Wild Himalayan cherry\, P
+ urple orchid tree\, Portia tree\, Kassod\, Indian cork tree\, Parijat\, 
+ Saptaparni\, Cannonball tree\, Frangipani\, Bottlebrush\, Hong Kong orch
+ id tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calend
+ ar/#a=East&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:east-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in East India this December: Saptaparni, Parijat, Wild H
+ imalayan cherry and 9 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, Wild Himalayan ch
+ erry\, Portia tree\, Purple orchid tree\, Yellow bells\, Hong Kong orchi
+ d tree\, Frangipani\, Champak\, Cannonball tree\, Kassod\, Bottlebrush.\
+ n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Eas
+ t&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=East&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

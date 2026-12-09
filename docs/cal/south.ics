@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in South India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:south-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this January: Tree rhododendron, Hong Kon
+ g orchid tree, Saptaparni and 22 more
+DESCRIPTION:In bloom this month: Tree rhododendron\, Hong Kong orchid tre
+ e\, Saptaparni\, Kachnar\, Winter pink trumpet\, Mango\, African tulip\,
+  Champak\, Portia tree\, Semal\, Frangipani\, Golden senna\, Ashoka\, Ca
+ nnonball tree\, Scarlet cordia\, Purple orchid tree\, Palash\, Bottlebru
+ sh\, Indian coral tree\, Copper pod\, Pink trumpet\, Wild Himalayan cher
+ ry\, Parijat\, Sausage tree\, Buttercup tree.\n\nSee where: https://neha
+ naveen13.github.io/india-bloom-calendar/#a=South&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this February: Yellow bells, Semal, Sausa
+ ge tree and 29 more
+DESCRIPTION:In bloom this month: Yellow bells\, Semal\, Sausage tree\, Pi
+ nk trumpet\, Palash\, Moulmein rosewood\, Mango\, Kachnar\, Indian coral
+  tree\, Gliricidia\, Frangipani\, Buttercup tree\, Ashoka\, Tree rhodode
+ ndron\, Bottlebrush\, Silver trumpet\, Rohida\, Scarlet cordia\, Hong Ko
+ ng orchid tree\, Pink manjack\, Jacaranda\, Golden senna\, African tulip
+ \, Amaltas\, Cannonball tree\, Copper pod\, Honge\, Pink shower\, Bonfir
+ e tree\, Saptaparni\, Neem\, Rain tree.\n\nSee where: https://nehanaveen
+ 13.github.io/india-bloom-calendar/#a=South&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this March: Silver trumpet, Scarlet cordi
+ a, Rohida and 29 more
+DESCRIPTION:In bloom this month: Silver trumpet\, Scarlet cordia\, Rohida
+ \, Rain tree\, Pink shower\, Pink manjack\, Neem\, Jacaranda\, Honge\, B
+ ottlebrush\, Bonfire tree\, Amaltas\, Moulmein rosewood\, Frangipani\, I
+ ndian coral tree\, Pink trumpet\, Ashoka\, Yellow bells\, Sausage tree\,
+  Pala indigo\, Semal\, Palash\, Kachnar\, Copper pod\, Buttercup tree\, 
+ Jarul\, Tree rhododendron\, Mango\, African tulip\, Kassod\, Silk floss 
+ tree\, Cannonball tree.\n\nSee where: https://nehanaveen13.github.io/ind
+ ia-bloom-calendar/#a=South&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this April: Pala indigo, Amaltas, Scarlet
+  cordia and 16 more
+DESCRIPTION:In bloom this month: Pala indigo\, Amaltas\, Scarlet cordia\,
+  Jarul\, Copper pod\, Neem\, Pink manjack\, Frangipani\, Jacaranda\, Bot
+ tlebrush\, Rain tree\, Gulmohar\, Java cassia\, Bonfire tree\, Pink show
+ er\, Purple orchid tree\, Kassod\, Sausage tree\, Honge.\n\nSee where: h
+ ttps://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this May: Jarul, Gulmohar, Copper pod and
+  13 more
+DESCRIPTION:In bloom this month: Jarul\, Gulmohar\, Copper pod\, Java cas
+ sia\, Champak\, Scarlet cordia\, Pala indigo\, Amaltas\, Frangipani\, Cr
+ ape myrtle\, Kassod\, Nile tulip\, Sausage tree\, Cannonball tree\, Kada
+ mba\, Red cassia.\n\nSee where: https://nehanaveen13.github.io/india-blo
+ om-calendar/#a=South&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this June: Red cassia, Java cassia, Crape
+  myrtle and 13 more
+DESCRIPTION:In bloom this month: Red cassia\, Java cassia\, Crape myrtle\
+ , Copper pod\, Champak\, Kadamba\, Gulmohar\, Jarul\, Scarlet cordia\, C
+ annonball tree\, Nile tulip\, Frangipani\, Portia tree\, Kassod\, Sausag
+ e tree\, Kachnar.\n\nSee where: https://nehanaveen13.github.io/india-blo
+ om-calendar/#a=South&m=6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this July: Kadamba, Red cassia, Crape myr
+ tle and 13 more
+DESCRIPTION:In bloom this month: Kadamba\, Red cassia\, Crape myrtle\, Ca
+ nnonball tree\, Frangipani\, Java cassia\, Silk floss tree\, Nile tulip\
+ , Kassod\, Champak\, Scarlet cordia\, Copper pod\, Portia tree\, Gulmoha
+ r\, Purple orchid tree\, Kachnar.\n\nSee where: https://nehanaveen13.git
+ hub.io/india-bloom-calendar/#a=South&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this August: Silk floss tree, Kadamba, Af
+ rican tulip and 10 more
+DESCRIPTION:In bloom this month: Silk floss tree\, Kadamba\, African tuli
+ p\, Nile tulip\, Frangipani\, Red cassia\, Cannonball tree\, Kassod\, Sc
+ arlet cordia\, Bottlebrush\, Golden senna\, Pink manjack\, Crape myrtle.
+ \n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=So
+ uth&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this September: Nile tulip, African tulip
+ , Silk floss tree and 13 more
+DESCRIPTION:In bloom this month: Nile tulip\, African tulip\, Silk floss 
+ tree\, Kassod\, Golden senna\, Purple orchid tree\, Indian cork tree\, P
+ ortia tree\, Saptaparni\, Bottlebrush\, Scarlet cordia\, Cannonball tree
+ \, Parijat\, Red cassia\, Pink manjack\, Frangipani.\n\nSee where: https
+ ://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this October: Silk floss tree, Indian cor
+ k tree, Golden senna and 12 more
+DESCRIPTION:In bloom this month: Silk floss tree\, Indian cork tree\, Gol
+ den senna\, Nile tulip\, Kassod\, Cannonball tree\, African tulip\, Port
+ ia tree\, Saptaparni\, Purple orchid tree\, Kachnar\, Yellow bells\, Bot
+ tlebrush\, Parijat\, Scarlet cordia.\n\nSee where: https://nehanaveen13.
+ github.io/india-bloom-calendar/#a=South&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this November: Wild Himalayan cherry, Pur
+ ple orchid tree, Portia tree and 12 more
+DESCRIPTION:In bloom this month: Wild Himalayan cherry\, Purple orchid tr
+ ee\, Portia tree\, Kassod\, Cannonball tree\, Golden senna\, Parijat\, S
+ ilk floss tree\, Indian cork tree\, Saptaparni\, African tulip\, Nile tu
+ lip\, Kachnar\, Yellow bells\, Hong Kong orchid tree.\n\nSee where: http
+ s://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:south-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in South India this December: Winter pink trumpet, Sapta
+ parni, Parijat and 11 more
+DESCRIPTION:In bloom this month: Winter pink trumpet\, Saptaparni\, Parij
+ at\, Purple orchid tree\, Wild Himalayan cherry\, Portia tree\, Hong Kon
+ g orchid tree\, African tulip\, Kachnar\, Tree rhododendron\, Golden sen
+ na\, Champak\, Cannonball tree\, Nile tulip.\n\nSee where: https://nehan
+ aveen13.github.io/india-bloom-calendar/#a=South&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

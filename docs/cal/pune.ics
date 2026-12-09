@@ -1,0 +1,198 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in Pune
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:pune-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this January: Hong Kong orchid tree, Gliricidia,
+  Yellow bells and 18 more
+DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Gliricidia\, Yel
+ low bells\, Saptaparni\, Mango\, Champak\, African tulip\, Ashoka\, Gulm
+ ohar\, Portia tree\, Golden senna\, Frangipani\, Semal\, Kachnar\, Bottl
+ ebrush\, Buttercup tree\, Pink trumpet\, Palash\, Nile tulip\, Parijat\,
+  Sausage tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom-
+ calendar/#a=Pune&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this February: Semal, Sausage tree, Purple orchi
+ d tree and 22 more
+DESCRIPTION:In bloom this month: Semal\, Sausage tree\, Purple orchid tre
+ e\, Palash\, Mango\, Kachnar\, Buttercup tree\, Ashoka\, Gliricidia\, Pi
+ nk trumpet\, Bottlebrush\, Silver trumpet\, Indian coral tree\, Pink man
+ jack\, Hong Kong orchid tree\, Jacaranda\, Yellow bells\, Golden senna\,
+  Gulmohar\, Pink shower\, Cannonball tree\, Saptaparni\, Neem\, Frangipa
+ ni\, Rain tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom
+ -calendar/#a=Pune&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this March: Silver trumpet, Rain tree, Pink trum
+ pet and 21 more
+DESCRIPTION:In bloom this month: Silver trumpet\, Rain tree\, Pink trumpe
+ t\, Pink shower\, Pink manjack\, Neem\, Indian coral tree\, Bottlebrush\
+ , Palash\, Purple orchid tree\, Kachnar\, Jacaranda\, Ashoka\, Yellow be
+ lls\, Semal\, Honge\, Sausage tree\, Cannonball tree\, Pala indigo\, But
+ tercup tree\, Frangipani\, Jarul\, Amaltas\, Mango.\n\nSee where: https:
+ //nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this April: Jarul, Jacaranda, Honge and 20 more
+DESCRIPTION:In bloom this month: Jarul\, Jacaranda\, Honge\, Amaltas\, Pa
+ la indigo\, Cannonball tree\, Frangipani\, Neem\, Pink manjack\, Gulmoha
+ r\, Copper pod\, Kassod\, Pink trumpet\, Bottlebrush\, Rain tree\, Yello
+ w bells\, Pink shower\, Java cassia\, Sausage tree\, Indian coral tree\,
+  Semal\, Crape myrtle\, Purple orchid tree.\n\nSee where: https://nehana
+ veen13.github.io/india-bloom-calendar/#a=Pune&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this May: Pala indigo, Java cassia, Gulmohar and
+  13 more
+DESCRIPTION:In bloom this month: Pala indigo\, Java cassia\, Gulmohar\, A
+ maltas\, Cannonball tree\, Kassod\, Jarul\, Champak\, Crape myrtle\, Fra
+ ngipani\, Jacaranda\, Honge\, Copper pod\, Sausage tree\, Nile tulip\, K
+ adamba.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calenda
+ r/#a=Pune&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this June: Kadamba, Gulmohar, Frangipani and 14 
+ more
+DESCRIPTION:In bloom this month: Kadamba\, Gulmohar\, Frangipani\, Crape 
+ myrtle\, Champak\, Cannonball tree\, Pala indigo\, Kassod\, Java cassia\
+ , Copper pod\, Nile tulip\, Portia tree\, Jarul\, Amaltas\, Sausage tree
+ \, Jacaranda\, Scarlet cordia.\n\nSee where: https://nehanaveen13.github
+ .io/india-bloom-calendar/#a=Pune&m=6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this July: Scarlet cordia, Kassod, Copper pod an
+ d 9 more
+DESCRIPTION:In bloom this month: Scarlet cordia\, Kassod\, Copper pod\, K
+ adamba\, Gulmohar\, Crape myrtle\, Frangipani\, Nile tulip\, Champak\, J
+ arul\, Portia tree\, Cannonball tree.\n\nSee where: https://nehanaveen13
+ .github.io/india-bloom-calendar/#a=Pune&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this August: Copper pod, Nile tulip, Kassod and 
+ 5 more
+DESCRIPTION:In bloom this month: Copper pod\, Nile tulip\, Kassod\, Scarl
+ et cordia\, Kadamba\, Jarul\, Crape myrtle\, Gulmohar.\n\nSee where: htt
+ ps://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this September: Nile tulip, Portia tree, Golden 
+ senna and 4 more
+DESCRIPTION:In bloom this month: Nile tulip\, Portia tree\, Golden senna\
+ , Saptaparni\, Indian cork tree\, Purple orchid tree\, Parijat.\n\nSee w
+ here: https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this October: Indian cork tree, Nile tulip, Gold
+ en senna and 6 more
+DESCRIPTION:In bloom this month: Indian cork tree\, Nile tulip\, Golden s
+ enna\, Portia tree\, Purple orchid tree\, Saptaparni\, Jacaranda\, Parij
+ at\, African tulip.\n\nSee where: https://nehanaveen13.github.io/india-b
+ loom-calendar/#a=Pune&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this November: Yellow bells, Portia tree, Golden
+  senna and 9 more
+DESCRIPTION:In bloom this month: Yellow bells\, Portia tree\, Golden senn
+ a\, Indian cork tree\, Parijat\, Nile tulip\, Purple orchid tree\, Bottl
+ ebrush\, Saptaparni\, African tulip\, Frangipani\, Hong Kong orchid tree
+ .\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=P
+ une&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pune-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Pune this December: Saptaparni, Parijat, African tuli
+ p and 10 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, African tulip\, H
+ ong Kong orchid tree\, Portia tree\, Yellow bells\, Nile tulip\, Golden 
+ senna\, Frangipani\, Bottlebrush\, Champak\, Kassod\, Purple orchid tree
+ .\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=P
+ une&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

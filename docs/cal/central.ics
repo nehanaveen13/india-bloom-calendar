@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in Central India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:central-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this January: Saptaparni, African tulip
+ , Yellow bells and 8 more
+DESCRIPTION:In bloom this month: Saptaparni\, African tulip\, Yellow bell
+ s\, Mango\, Frangipani\, Gliricidia\, Portia tree\, Palash\, Purple orch
+ id tree\, Parijat\, Sausage tree.\n\nSee where: https://nehanaveen13.git
+ hub.io/india-bloom-calendar/#a=Central&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this February: Yellow bells, Sausage tr
+ ee, Mango and 14 more
+DESCRIPTION:In bloom this month: Yellow bells\, Sausage tree\, Mango\, Gl
+ iricidia\, African tulip\, Palash\, Silver trumpet\, Frangipani\, Indian
+  coral tree\, Bottlebrush\, Kachnar\, Semal\, Honge\, Copper pod\, Sapta
+ parni\, Neem\, Rain tree.\n\nSee where: https://nehanaveen13.github.io/i
+ ndia-bloom-calendar/#a=Central&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this March: Silver trumpet, Semal, Rain
+  tree and 16 more
+DESCRIPTION:In bloom this month: Silver trumpet\, Semal\, Rain tree\, Pal
+ ash\, Neem\, Kachnar\, Indian coral tree\, Honge\, Bottlebrush\, Pala in
+ digo\, Yellow bells\, Frangipani\, Sausage tree\, African tulip\, Copper
+  pod\, Gliricidia\, Mango\, Kassod\, Jarul.\n\nSee where: https://nehana
+ veen13.github.io/india-bloom-calendar/#a=Central&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this April: Pala indigo, Copper pod, Am
+ altas and 12 more
+DESCRIPTION:In bloom this month: Pala indigo\, Copper pod\, Amaltas\, Jar
+ ul\, Neem\, Frangipani\, Gulmohar\, Honge\, Rain tree\, Semal\, Sausage 
+ tree\, Palash\, Kachnar\, Kassod\, African tulip.\n\nSee where: https://
+ nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this May: Jarul, Copper pod, Amaltas an
+ d 6 more
+DESCRIPTION:In bloom this month: Jarul\, Copper pod\, Amaltas\, Gulmohar\
+ , Pala indigo\, Frangipani\, Crape myrtle\, Sausage tree\, Kadamba.\n\nS
+ ee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Central
+ &m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this June: Gulmohar, Frangipani, Crape 
+ myrtle and 7 more
+DESCRIPTION:In bloom this month: Gulmohar\, Frangipani\, Crape myrtle\, C
+ opper pod\, Kadamba\, Jarul\, Pala indigo\, Portia tree\, Amaltas\, Saus
+ age tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calen
+ dar/#a=Central&m=6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this July: Kadamba, Crape myrtle, Frang
+ ipani and 4 more
+DESCRIPTION:In bloom this month: Kadamba\, Crape myrtle\, Frangipani\, Gu
+ lmohar\, Jarul\, Portia tree\, Kassod.\n\nSee where: https://nehanaveen1
+ 3.github.io/india-bloom-calendar/#a=Central&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this August: Kadamba, Frangipani, Crape
+  myrtle and 1 more
+DESCRIPTION:In bloom this month: Kadamba\, Frangipani\, Crape myrtle\, Af
+ rican tulip.\n\nSee where: https://nehanaveen13.github.io/india-bloom-ca
+ lendar/#a=Central&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this September: African tulip, Portia t
+ ree, Saptaparni and 3 more
+DESCRIPTION:In bloom this month: African tulip\, Portia tree\, Saptaparni
+ \, Frangipani\, Kassod\, Parijat.\n\nSee where: https://nehanaveen13.git
+ hub.io/india-bloom-calendar/#a=Central&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this October: Kassod, Portia tree, Afri
+ can tulip and 5 more
+DESCRIPTION:In bloom this month: Kassod\, Portia tree\, African tulip\, S
+ aptaparni\, Parijat\, Yellow bells\, Purple orchid tree\, Frangipani.\n\
+ nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Centr
+ al&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this November: Purple orchid tree, Port
+ ia tree, Kassod and 6 more
+DESCRIPTION:In bloom this month: Purple orchid tree\, Portia tree\, Kasso
+ d\, Parijat\, African tulip\, Saptaparni\, Yellow bells\, Frangipani\, B
+ ottlebrush.\n\nSee where: https://nehanaveen13.github.io/india-bloom-cal
+ endar/#a=Central&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:central-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in Central India this December: Saptaparni, Parijat, Afr
+ ican tulip and 6 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, African tulip\, P
+ ortia tree\, Purple orchid tree\, Yellow bells\, Frangipani\, Kassod\, B
+ ottlebrush.\n\nSee where: https://nehanaveen13.github.io/india-bloom-cal
+ endar/#a=Central&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Central&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

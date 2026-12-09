@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//india-bloom-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:What's blooming in North India
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:north-01@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this January: Hong Kong orchid tree, Sapt
+ aparni, African tulip and 14 more
+DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Saptaparni\, Afr
+ ican tulip\, Mango\, Kachnar\, Gliricidia\, Champak\, Yellow bells\, Ash
+ oka\, Indian coral tree\, Tree rhododendron\, Kassod\, Bottlebrush\, Wil
+ d Himalayan cherry\, Parijat\, Purple orchid tree\, Sausage tree.\n\nSee
+  where: https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=1
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-02@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this February: Tree rhododendron, Sausage
+  tree, Moulmein rosewood and 22 more
+DESCRIPTION:In bloom this month: Tree rhododendron\, Sausage tree\, Moulm
+ ein rosewood\, Mango\, Gliricidia\, Ashoka\, Indian coral tree\, African
+  tulip\, Yellow bells\, Silver trumpet\, Rohida\, Kachnar\, Hong Kong or
+ chid tree\, Bottlebrush\, Semal\, Palash\, Honge\, Amaltas\, Pink shower
+ \, Copper pod\, Saptaparni\, Kassod\, Neem\, Bonfire tree\, Rain tree.\n
+ \nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Nort
+ h&m=2
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-03@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this March: Yellow bells, Silver trumpet,
+  Semal and 20 more
+DESCRIPTION:In bloom this month: Yellow bells\, Silver trumpet\, Semal\, 
+ Rohida\, Rain tree\, Pink shower\, Palash\, Neem\, Kachnar\, Indian cora
+ l tree\, Honge\, Bottlebrush\, Bonfire tree\, Moulmein rosewood\, Pala i
+ ndigo\, Ashoka\, Tree rhododendron\, Sausage tree\, African tulip\, Copp
+ er pod\, Gliricidia\, Mango\, Kassod.\n\nSee where: https://nehanaveen13
+ .github.io/india-bloom-calendar/#a=North&m=3
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-04@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this April: Pala indigo, Gulmohar, Copper
+  pod and 15 more
+DESCRIPTION:In bloom this month: Pala indigo\, Gulmohar\, Copper pod\, Ja
+ caranda\, Neem\, Bottlebrush\, Bonfire tree\, Palash\, Kachnar\, Honge\,
+  Indian coral tree\, Rain tree\, Pink shower\, Yellow bells\, Java cassi
+ a\, Sausage tree\, Semal\, African tulip.\n\nSee where: https://nehanave
+ en13.github.io/india-bloom-calendar/#a=North&m=4
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-05@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this May: Java cassia, Jacaranda, Gulmoha
+ r and 9 more
+DESCRIPTION:In bloom this month: Java cassia\, Jacaranda\, Gulmohar\, Cop
+ per pod\, Amaltas\, Jarul\, Pala indigo\, Champak\, Frangipani\, Sausage
+  tree\, Kadamba\, Bottlebrush.\n\nSee where: https://nehanaveen13.github
+ .io/india-bloom-calendar/#a=North&m=5
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-06@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this June: Jarul, Frangipani, Champak and
+  10 more
+DESCRIPTION:In bloom this month: Jarul\, Frangipani\, Champak\, Java cass
+ ia\, Red cassia\, Copper pod\, Kadamba\, Amaltas\, Crape myrtle\, Pala i
+ ndigo\, Jacaranda\, Gulmohar\, Sausage tree.\n\nSee where: https://nehan
+ aveen13.github.io/india-bloom-calendar/#a=North&m=6
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-07@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this July: Red cassia, Kadamba, Crape myr
+ tle and 3 more
+DESCRIPTION:In bloom this month: Red cassia\, Kadamba\, Crape myrtle\, Fr
+ angipani\, Jarul\, Champak.\n\nSee where: https://nehanaveen13.github.io
+ /india-bloom-calendar/#a=North&m=7
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-08@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this August: Crape myrtle, Kadamba, Frang
+ ipani and 3 more
+DESCRIPTION:In bloom this month: Crape myrtle\, Kadamba\, Frangipani\, Re
+ d cassia\, Jarul\, African tulip.\n\nSee where: https://nehanaveen13.git
+ hub.io/india-bloom-calendar/#a=North&m=8
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-09@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this September: African tulip, Crape myrt
+ le, Saptaparni and 6 more
+DESCRIPTION:In bloom this month: African tulip\, Crape myrtle\, Saptaparn
+ i\, Indian cork tree\, Jarul\, Frangipani\, Red cassia\, Parijat\, Bottl
+ ebrush.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calenda
+ r/#a=North&m=9
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-10@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this October: Indian cork tree, Amaltas, 
+ Kassod and 9 more
+DESCRIPTION:In bloom this month: Indian cork tree\, Amaltas\, Kassod\, Si
+ lk floss tree\, African tulip\, Saptaparni\, Bottlebrush\, Yellow bells\
+ , Frangipani\, Parijat\, Purple orchid tree\, Jacaranda.\n\nSee where: h
+ ttps://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=10
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-11@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this November: Wild Himalayan cherry, Sil
+ k floss tree, Purple orchid tree and 11 more
+DESCRIPTION:In bloom this month: Wild Himalayan cherry\, Silk floss tree\
+ , Purple orchid tree\, Kassod\, Indian cork tree\, Bottlebrush\, Parijat
+ \, Yellow bells\, African tulip\, Saptaparni\, Frangipani\, Amaltas\, Ho
+ ng Kong orchid tree\, Jacaranda.\n\nSee where: https://nehanaveen13.gith
+ ub.io/india-bloom-calendar/#a=North&m=11
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:north-12@india-bloom-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Blooming in North India this December: Saptaparni, Parijat, Afric
+ an tulip and 10 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, African tulip\, W
+ ild Himalayan cherry\, Purple orchid tree\, Hong Kong orchid tree\, Yell
+ ow bells\, Kachnar\, Kassod\, Bottlebrush\, Champak\, Frangipani\, Silk 
+ floss tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom-cal
+ endar/#a=North&m=12
+URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=North&m=12
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
