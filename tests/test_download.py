@@ -145,3 +145,19 @@ def test_calendar_lines_are_folded():
     spec.loader.exec_module(site)
     folded = site.fold("SUMMARY:" + "Gulmohar, " * 20)
     assert all(len(line.encode()) <= 75 for line in folded.split("\r\n")) and folded.replace("\r\n ", "") == "SUMMARY:" + "Gulmohar, " * 20
+
+
+def test_photo_choice_beats_the_default_and_needs_an_open_licence():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("photos", Path(__file__).resolve().parents[1] / "scripts" / "04_photos.py")
+    photos = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(photos)
+    pods = {"id": 1, "license_code": "cc-by", "medium_url": "https://x/1/medium.jpg", "attribution": "(c) A"}
+    flowers = {"id": 2, "license_code": "CC-BY-NC", "medium_url": "https://x/2/medium.jpg", "attribution": "(c) B"}
+    closed = {"id": 3, "license_code": None, "medium_url": "https://x/3/medium.jpg"}
+    taxon = {"default_photo": pods, "taxon_photos": [{"photo": pods}, {"photo": flowers}, {"photo": closed}]}
+    assert photos.pick(taxon)["medium"].endswith("/1/medium.jpg")
+    assert photos.chosen_photo({"source": "taxon", "ref": "2"}, taxon) == {
+        "square": "https://x/2/square.jpg", "medium": "https://x/2/medium.jpg", "credit": "(c) B", "licence": "cc-by-nc"}
+    assert photos.chosen_photo({"source": "taxon", "ref": "3"}, taxon) is None      # all rights reserved
+    assert photos.chosen_photo({"source": "taxon", "ref": "9"}, taxon) is None      # no longer among the tree's photos

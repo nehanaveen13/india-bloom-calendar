@@ -9,7 +9,7 @@ on:
   schedule:
     - cron: "30 21 * * 0"   # Mondays 3 am IST
   push:
-    paths: ["scripts/**", "data/species.csv", ".github/workflows/build-data.yml"]
+    paths: ["scripts/**", "data/species.csv", "data/photo_choices.csv", ".github/workflows/build-data.yml"]
 permissions:
   contents: write
 concurrency:
@@ -33,12 +33,8 @@ jobs:
             python scripts/02_inat_download.py
             python scripts/03_effort.py
           fi
-      - name: Tree photos (skipped when they are already in the repo)
-        run: |
-          if [ ! -f data/clean/photos.json ] || [ data/clean/species.csv -nt data/clean/photos.json ] || [ "${{ github.event_name }}" = "schedule" ]; then
-            python scripts/01_species.py
-            python scripts/04_photos.py
-          fi
+      - name: Tree photos (if iNaturalist is down, the photos already in the repo are kept)
+        run: python scripts/04_photos.py || echo "Keeping the photos already in the repo"
       - run: python scripts/05_bloom_table.py
       - run: python scripts/10_build_site.py
       - name: Commit the data

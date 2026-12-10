@@ -74,8 +74,10 @@
     label('road-names', 'transportation_name', ['all'], 14, 11, '#6F6788', { layout: { 'symbol-placement': 'line' } }),
     label('areas', 'place', is('suburb', 'quarter', 'neighbourhood'), 10.2, ['interpolate', ['linear'], ['zoom'], 10.2, 10.5, 15, 13.5], '#4A4375', { font: 'Noto Sans Bold' }),
     label('towns', 'place', is('town', 'village'), 8, 12, '#6F6788'),
+    // City names step aside for a bunch of flowers sitting on the city, so Delhi or Mumbai is never hidden under one.
     label('cities', 'place', is('city'), 3, ['interpolate', ['linear'], ['zoom'], 4, 11.5, 8, 14, 12, 18], INK, { font: 'Noto Sans Bold',
-      layout: { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 20] } })
+      layout: { 'symbol-sort-key': ['coalesce', ['get', 'rank'], 20], 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'],
+        'text-radial-offset': 2.5, 'text-justify': 'auto', 'text-padding': 3 } })
   ];
   const map = new maplibregl.Map({
     container: 'map', attributionControl: false, minZoom: 3, maxZoom: 18, dragRotate: false,
