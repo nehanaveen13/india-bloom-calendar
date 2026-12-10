@@ -167,10 +167,11 @@
   function openSighting(p, lngLat) {
     const t = T[p.t];
     if (popup) popup.remove();
-    popup = new maplibregl.Popup({ maxWidth: '260px', offset: 12 }).setLngLat(lngLat).setHTML(
+    popup = new maplibregl.Popup({ maxWidth: '290px', offset: 12 }).setLngLat(lngLat).setHTML(
       `<div class="pop"><div class="ph" id="ph"></div><b>${esc(t.short)}</b><span id="phmeta">Photographed in ${MONTHS[p.m - 1]}${p.f ? ', tagged as flowering' : ''}</span>` +
       `<small id="phby"></small><div class="popacts"><button data-tree="${p.t}">About this tree</button>` +
-      `<a href="https://www.inaturalist.org/observations/${p.id}" target="_blank" rel="noopener">Open on iNaturalist</a></div></div>`).addTo(map);
+      `<a href="https://www.inaturalist.org/observations/${p.id}" target="_blank" rel="noopener">On iNaturalist</a></div></div>`).addTo(map);
+    $('hint').hidden = true; popup.on('close', () => { $('hint').hidden = false; });
     popup.getElement().querySelector('[data-tree]').onclick = () => { popup.remove(); pickTree(+p.t); };
     fetch(`https://api.inaturalist.org/v1/observations/${p.id}`).then(r => r.json()).then(d => {
       const o = d.results && d.results[0]; if (!o || !document.getElementById('ph')) return;
