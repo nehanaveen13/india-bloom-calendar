@@ -161,3 +161,12 @@ def test_photo_choice_beats_the_default_and_needs_an_open_licence():
         "square": "https://x/2/square.jpg", "medium": "https://x/2/medium.jpg", "credit": "(c) B", "licence": "cc-by-nc"}
     assert photos.chosen_photo({"source": "taxon", "ref": "3"}, taxon) is None      # all rights reserved
     assert photos.chosen_photo({"source": "taxon", "ref": "9"}, taxon) is None      # no longer among the tree's photos
+
+
+def test_every_photo_choice_names_a_tree_on_the_list():
+    import csv
+    root = Path(__file__).resolve().parents[1]
+    trees = {r["scientific_name"] for r in csv.DictReader((root / "data" / "species.csv").open())}
+    for choice in csv.DictReader((root / "data" / "photo_choices.csv").open()):
+        assert choice["scientific_name"] in trees, choice["scientific_name"]
+        assert choice["source"] in ("taxon", "observation") and choice["ref"].isdigit()
