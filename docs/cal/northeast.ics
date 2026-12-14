@@ -12,9 +12,9 @@ DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Northeast India this January: Saptaparni, African tul
- ip, Yellow bells and 10 more
-DESCRIPTION:In bloom this month: Saptaparni\, African tulip\, Yellow bell
- s\, Mango\, Frangipani\, Gliricidia\, Champak\, Semal\, Ashoka\, Golden 
+ ip, Mango and 10 more
+DESCRIPTION:In bloom this month: Saptaparni\, African tulip\, Mango\, Yel
+ low bells\, Frangipani\, Gliricidia\, Champak\, Semal\, Ashoka\, Golden 
  senna\, Palash\, Wild Himalayan cherry\, Parijat.\n\nSee where: https://
  nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=1
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=1
@@ -30,8 +30,8 @@ SUMMARY:Blooming in Northeast India this February: Yellow bells, Semal, P
  alash and 16 more
 DESCRIPTION:In bloom this month: Yellow bells\, Semal\, Palash\, Mango\, 
  Gliricidia\, Ashoka\, African tulip\, Frangipani\, Tree rhododendron\, I
- ndian coral tree\, Bottlebrush\, Kachnar\, Golden senna\, Honge\, Copper
-  pod\, Saptaparni\, Neem\, Bonfire tree\, Rain tree.\n\nSee where: https
+ ndian coral tree\, Bottlebrush\, Kachnar\, Golden senna\, Honge\, Saptap
+ arni\, Copper pod\, Neem\, Bonfire tree\, Rain tree.\n\nSee where: https
  ://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=2
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=2
 TRANSP:TRANSPARENT
@@ -74,11 +74,11 @@ DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Northeast India this May: Java cassia, Copper pod, Ja
- rul and 7 more
+ rul and 8 more
 DESCRIPTION:In bloom this month: Java cassia\, Copper pod\, Jarul\, Amalt
  as\, Gulmohar\, Champak\, Frangipani\, Crape myrtle\, Kadamba\, Jacarand
- a.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=
- Northeast&m=5
+ a\, Kassod.\n\nSee where: https://nehanaveen13.github.io/india-bloom-cal
+ endar/#a=Northeast&m=5
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=5
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -131,10 +131,10 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Northeast India this September: African tulip, Golden
-  senna, Saptaparni and 3 more
-DESCRIPTION:In bloom this month: African tulip\, Golden senna\, Saptaparn
- i\, Frangipani\, Kassod\, Parijat.\n\nSee where: https://nehanaveen13.gi
+SUMMARY:Blooming in Northeast India this September: African tulip, Saptap
+ arni, Golden senna and 3 more
+DESCRIPTION:In bloom this month: African tulip\, Saptaparni\, Golden senn
+ a\, Frangipani\, Parijat\, Kassod.\n\nSee where: https://nehanaveen13.gi
  thub.io/india-bloom-calendar/#a=Northeast&m=9
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=9
 TRANSP:TRANSPARENT
@@ -145,10 +145,10 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Northeast India this October: Kassod, Golden senna, A
- frican tulip and 5 more
-DESCRIPTION:In bloom this month: Kassod\, Golden senna\, African tulip\, 
- Saptaparni\, Purple orchid tree\, Parijat\, Yellow bells\, Frangipani.\n
+SUMMARY:Blooming in Northeast India this October: Kassod, Golden senna, S
+ aptaparni and 5 more
+DESCRIPTION:In bloom this month: Kassod\, Golden senna\, Saptaparni\, Afr
+ ican tulip\, Purple orchid tree\, Parijat\, Yellow bells\, Frangipani.\n
  \nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Nort
  heast&m=10
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=10
@@ -163,7 +163,7 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Northeast India this November: Wild Himalayan cherry,
   Purple orchid tree, Kassod and 7 more
 DESCRIPTION:In bloom this month: Wild Himalayan cherry\, Purple orchid tr
- ee\, Kassod\, Golden senna\, Parijat\, African tulip\, Saptaparni\, Yell
+ ee\, Kassod\, Golden senna\, Parijat\, Saptaparni\, African tulip\, Yell
  ow bells\, Frangipani\, Bottlebrush.\n\nSee where: https://nehanaveen13.
  github.io/india-bloom-calendar/#a=Northeast&m=11
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Northeast&m=11
