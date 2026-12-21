@@ -9,48 +9,48 @@ state,Andaman and Nicobar,South,7,132
 state,Andaman and Nicobar,South,8,187
 state,Andaman and Nicobar,South,9,52
 state,Andaman and Nicobar,South,10,141
-state,Andaman and Nicobar,South,11,339
-state,Andaman and Nicobar,South,12,520
-state,Andhra Pradesh,South,1,1410
-state,Andhra Pradesh,South,2,997
-state,Andhra Pradesh,South,3,2477
-state,Andhra Pradesh,South,4,49841
-state,Andhra Pradesh,South,5,3154
-state,Andhra Pradesh,South,6,1062
-state,Andhra Pradesh,South,7,2428
-state,Andhra Pradesh,South,8,3822
-state,Andhra Pradesh,South,9,6138
-state,Andhra Pradesh,South,10,6548
-state,Andhra Pradesh,South,11,3740
-state,Andhra Pradesh,South,12,4492
-state,Arunachal Pradesh,Northeast,1,295
-state,Arunachal Pradesh,Northeast,2,229
-state,Arunachal Pradesh,Northeast,3,610
-state,Arunachal Pradesh,Northeast,4,2306
-state,Arunachal Pradesh,Northeast,5,1611
+state,Andaman and Nicobar,South,11,342
+state,Andaman and Nicobar,South,12,522
+state,Andhra Pradesh,South,1,1411
+state,Andhra Pradesh,South,2,1003
+state,Andhra Pradesh,South,3,2482
+state,Andhra Pradesh,South,4,49917
+state,Andhra Pradesh,South,5,3155
+state,Andhra Pradesh,South,6,1064
+state,Andhra Pradesh,South,7,2429
+state,Andhra Pradesh,South,8,3826
+state,Andhra Pradesh,South,9,6143
+state,Andhra Pradesh,South,10,6552
+state,Andhra Pradesh,South,11,3747
+state,Andhra Pradesh,South,12,4578
+state,Arunachal Pradesh,Northeast,1,298
+state,Arunachal Pradesh,Northeast,2,233
+state,Arunachal Pradesh,Northeast,3,609
+state,Arunachal Pradesh,Northeast,4,2309
+state,Arunachal Pradesh,Northeast,5,1617
 state,Arunachal Pradesh,Northeast,6,479
 state,Arunachal Pradesh,Northeast,7,1692
-state,Arunachal Pradesh,Northeast,8,581
+state,Arunachal Pradesh,Northeast,8,582
 state,Arunachal Pradesh,Northeast,9,559
-state,Arunachal Pradesh,Northeast,10,1046
-state,Arunachal Pradesh,Northeast,11,810
-state,Arunachal Pradesh,Northeast,12,216
+state,Arunachal Pradesh,Northeast,10,1048
+state,Arunachal Pradesh,Northeast,11,858
+state,Arunachal Pradesh,Northeast,12,239
 state,Assam,Northeast,1,526
 state,Assam,Northeast,2,854
 state,Assam,Northeast,3,1724
-state,Assam,Northeast,4,8485
-state,Assam,Northeast,5,6306
-state,Assam,Northeast,6,2123
+state,Assam,Northeast,4,8489
+state,Assam,Northeast,5,6307
+state,Assam,Northeast,6,2124
 state,Assam,Northeast,7,992
-state,Assam,Northeast,8,734
+state,Assam,Northeast,8,735
 state,Assam,Northeast,9,930
-state,Assam,Northeast,10,739
-state,Assam,Northeast,11,1131
-state,Assam,Northeast,12,629
+state,Assam,Northeast,10,741
+state,Assam,Northeast,11,1134
+state,Assam,Northeast,12,650
 state,Bihar,East,1,294
 state,Bihar,East,2,217
 state,Bihar,East,3,327
-state,Bihar,East,4,1732
+state,Bihar,East,4,1733
 state,Bihar,East,5,456
 state,Bihar,East,6,188
 state,Bihar,East,7,184
@@ -58,31 +58,31 @@ state,Bihar,East,8,234
 state,Bihar,East,9,759
 state,Bihar,East,10,831
 state,Bihar,East,11,613
-state,Bihar,East,12,632
+state,Bihar,East,12,639
 state,Chandigarh,North,1,75
 state,Chandigarh,North,2,263
 state,Chandigarh,North,3,198
 state,Chandigarh,North,4,355
 state,Chandigarh,North,5,159
 state,Chandigarh,North,6,208
-state,Chandigarh,North,7,103
+state,Chandigarh,North,7,104
 state,Chandigarh,North,8,43
 state,Chandigarh,North,9,417
-state,Chandigarh,North,10,120
-state,Chandigarh,North,11,284
-state,Chandigarh,North,12,135
-state,Chhattisgarh,Central,1,479
-state,Chhattisgarh,Central,2,333
-state,Chhattisgarh,Central,3,443
+state,Chandigarh,North,10,122
+state,Chandigarh,North,11,289
+state,Chandigarh,North,12,181
+state,Chhattisgarh,Central,1,480
+state,Chhattisgarh,Central,2,336
+state,Chhattisgarh,Central,3,465
 state,Chhattisgarh,Central,4,564
 state,Chhattisgarh,Central,5,838
-state,Chhattisgarh,Central,6,493
-state,Chhattisgarh,Central,7,1659
-state,Chhattisgarh,Central,8,1878
-state,Chhattisgarh,Central,9,1552
-state,Chhattisgarh,Central,10,2851
-state,Chhattisgarh,Central,11,1949
-state,Chhattisgarh,Central,12,715
+state,Chhattisgarh,Central,6,494
+state,Chhattisgarh,Central,7,1671
+state,Chhattisgarh,Central,8,1880
+state,Chhattisgarh,Central,9,1553
+state,Chhattisgarh,Central,10,2855
+state,Chhattisgarh,Central,11,1990
+state,Chhattisgarh,Central,12,761
 state,Dadra and Nagar Haveli,West,1,12
 state,Dadra and Nagar Haveli,West,2,7
 state,Dadra and Nagar Haveli,West,3,1
@@ -94,7 +94,7 @@ state,Dadra and Nagar Haveli,West,8,24
 state,Dadra and Nagar Haveli,West,9,28
 state,Dadra and Nagar Haveli,West,10,15
 state,Dadra and Nagar Haveli,West,11,6
-state,Dadra and Nagar Haveli,West,12,6
+state,Dadra and Nagar Haveli,West,12,7
 state,Daman and Diu,West,1,23
 state,Daman and Diu,West,2,7
 state,Daman and Diu,West,3,19
@@ -108,53 +108,53 @@ state,Daman and Diu,West,10,23
 state,Daman and Diu,West,11,15
 state,Daman and Diu,West,12,51
 state,Goa,West,1,629
-state,Goa,West,2,1039
+state,Goa,West,2,1038
 state,Goa,West,3,576
-state,Goa,West,4,13690
-state,Goa,West,5,603
+state,Goa,West,4,13706
+state,Goa,West,5,604
 state,Goa,West,6,550
-state,Goa,West,7,705
+state,Goa,West,7,707
 state,Goa,West,8,1008
 state,Goa,West,9,1679
-state,Goa,West,10,3264
-state,Goa,West,11,728
-state,Goa,West,12,937
-state,Gujarat,West,1,1422
-state,Gujarat,West,2,2348
-state,Gujarat,West,3,2236
-state,Gujarat,West,4,2505
+state,Goa,West,10,3268
+state,Goa,West,11,732
+state,Goa,West,12,974
+state,Gujarat,West,1,1421
+state,Gujarat,West,2,2349
+state,Gujarat,West,3,2237
+state,Gujarat,West,4,2506
 state,Gujarat,West,5,1270
 state,Gujarat,West,6,723
 state,Gujarat,West,7,1635
-state,Gujarat,West,8,3869
+state,Gujarat,West,8,3870
 state,Gujarat,West,9,4632
-state,Gujarat,West,10,1716
+state,Gujarat,West,10,1726
 state,Gujarat,West,11,1149
-state,Gujarat,West,12,1264
+state,Gujarat,West,12,1432
 state,Haryana,North,1,392
 state,Haryana,North,2,221
 state,Haryana,North,3,544
-state,Haryana,North,4,1937
+state,Haryana,North,4,1940
 state,Haryana,North,5,442
 state,Haryana,North,6,338
-state,Haryana,North,7,557
+state,Haryana,North,7,565
 state,Haryana,North,8,991
 state,Haryana,North,9,564
 state,Haryana,North,10,1619
-state,Haryana,North,11,568
-state,Haryana,North,12,249
-state,Himachal Pradesh,North,1,284
+state,Haryana,North,11,570
+state,Haryana,North,12,257
+state,Himachal Pradesh,North,1,285
 state,Himachal Pradesh,North,2,272
 state,Himachal Pradesh,North,3,653
-state,Himachal Pradesh,North,4,3885
-state,Himachal Pradesh,North,5,2028
+state,Himachal Pradesh,North,4,3888
+state,Himachal Pradesh,North,5,2029
 state,Himachal Pradesh,North,6,2568
-state,Himachal Pradesh,North,7,1960
+state,Himachal Pradesh,North,7,1962
 state,Himachal Pradesh,North,8,1947
 state,Himachal Pradesh,North,9,700
-state,Himachal Pradesh,North,10,613
+state,Himachal Pradesh,North,10,615
 state,Himachal Pradesh,North,11,437
-state,Himachal Pradesh,North,12,1763
+state,Himachal Pradesh,North,12,1765
 state,Jammu and Kashmir,North,1,54
 state,Jammu and Kashmir,North,2,197
 state,Jammu and Kashmir,North,3,149
@@ -163,46 +163,46 @@ state,Jammu and Kashmir,North,5,903
 state,Jammu and Kashmir,North,6,1623
 state,Jammu and Kashmir,North,7,2045
 state,Jammu and Kashmir,North,8,1501
-state,Jammu and Kashmir,North,9,2108
-state,Jammu and Kashmir,North,10,1322
-state,Jammu and Kashmir,North,11,147
-state,Jammu and Kashmir,North,12,55
-state,Jharkhand,East,1,67
+state,Jammu and Kashmir,North,9,2107
+state,Jammu and Kashmir,North,10,1323
+state,Jammu and Kashmir,North,11,146
+state,Jammu and Kashmir,North,12,53
+state,Jharkhand,East,1,68
 state,Jharkhand,East,2,124
 state,Jharkhand,East,3,110
-state,Jharkhand,East,4,143
+state,Jharkhand,East,4,144
 state,Jharkhand,East,5,284
 state,Jharkhand,East,6,100
 state,Jharkhand,East,7,252
 state,Jharkhand,East,8,210
 state,Jharkhand,East,9,237
 state,Jharkhand,East,10,367
-state,Jharkhand,East,11,311
-state,Jharkhand,East,12,254
-state,Karnataka,South,1,5859
+state,Jharkhand,East,11,312
+state,Jharkhand,East,12,311
+state,Karnataka,South,1,5860
 state,Karnataka,South,2,5034
-state,Karnataka,South,3,5765
-state,Karnataka,South,4,9380
-state,Karnataka,South,5,6774
-state,Karnataka,South,6,8654
-state,Karnataka,South,7,8660
-state,Karnataka,South,8,10147
-state,Karnataka,South,9,10061
-state,Karnataka,South,10,12964
-state,Karnataka,South,11,7684
-state,Karnataka,South,12,6723
-state,Kerala,South,1,6919
+state,Karnataka,South,3,5778
+state,Karnataka,South,4,9390
+state,Karnataka,South,5,6776
+state,Karnataka,South,6,8658
+state,Karnataka,South,7,8671
+state,Karnataka,South,8,10154
+state,Karnataka,South,9,10076
+state,Karnataka,South,10,12968
+state,Karnataka,South,11,7699
+state,Karnataka,South,12,7250
+state,Kerala,South,1,6921
 state,Kerala,South,2,4808
-state,Kerala,South,3,5264
-state,Kerala,South,4,23023
-state,Kerala,South,5,10063
-state,Kerala,South,6,7673
-state,Kerala,South,7,10923
-state,Kerala,South,8,10427
-state,Kerala,South,9,14327
-state,Kerala,South,10,13948
-state,Kerala,South,11,11782
-state,Kerala,South,12,10014
+state,Kerala,South,3,5266
+state,Kerala,South,4,23035
+state,Kerala,South,5,10079
+state,Kerala,South,6,7676
+state,Kerala,South,7,10929
+state,Kerala,South,8,10429
+state,Kerala,South,9,14335
+state,Kerala,South,10,13953
+state,Kerala,South,11,11838
+state,Kerala,South,12,10396
 state,Lakshadweep,South,1,26
 state,Lakshadweep,South,2,19
 state,Lakshadweep,South,3,240
@@ -218,27 +218,27 @@ state,Lakshadweep,South,12,4
 state,Madhya Pradesh,Central,1,970
 state,Madhya Pradesh,Central,2,638
 state,Madhya Pradesh,Central,3,740
-state,Madhya Pradesh,Central,4,5347
-state,Madhya Pradesh,Central,5,419
+state,Madhya Pradesh,Central,4,5353
+state,Madhya Pradesh,Central,5,420
 state,Madhya Pradesh,Central,6,450
 state,Madhya Pradesh,Central,7,1030
 state,Madhya Pradesh,Central,8,1226
-state,Madhya Pradesh,Central,9,1339
-state,Madhya Pradesh,Central,10,1843
+state,Madhya Pradesh,Central,9,1340
+state,Madhya Pradesh,Central,10,1851
 state,Madhya Pradesh,Central,11,1031
-state,Madhya Pradesh,Central,12,633
-state,Maharashtra,West,1,7776
-state,Maharashtra,West,2,5596
-state,Maharashtra,West,3,7201
-state,Maharashtra,West,4,21573
-state,Maharashtra,West,5,9404
-state,Maharashtra,West,6,9405
-state,Maharashtra,West,7,13802
-state,Maharashtra,West,8,19914
-state,Maharashtra,West,9,20548
-state,Maharashtra,West,10,18989
-state,Maharashtra,West,11,8948
-state,Maharashtra,West,12,9023
+state,Madhya Pradesh,Central,12,677
+state,Maharashtra,West,1,7778
+state,Maharashtra,West,2,5599
+state,Maharashtra,West,3,7199
+state,Maharashtra,West,4,21581
+state,Maharashtra,West,5,9405
+state,Maharashtra,West,6,9384
+state,Maharashtra,West,7,13788
+state,Maharashtra,West,8,19921
+state,Maharashtra,West,9,20558
+state,Maharashtra,West,10,18997
+state,Maharashtra,West,11,8977
+state,Maharashtra,West,12,11017
 state,Manipur,Northeast,1,44
 state,Manipur,Northeast,2,10
 state,Manipur,Northeast,3,82
@@ -247,7 +247,7 @@ state,Manipur,Northeast,5,58
 state,Manipur,Northeast,6,73
 state,Manipur,Northeast,7,131
 state,Manipur,Northeast,8,64
-state,Manipur,Northeast,9,58
+state,Manipur,Northeast,9,59
 state,Manipur,Northeast,10,224
 state,Manipur,Northeast,11,46
 state,Manipur,Northeast,12,121
@@ -255,14 +255,14 @@ state,Meghalaya,Northeast,1,98
 state,Meghalaya,Northeast,2,347
 state,Meghalaya,Northeast,3,201
 state,Meghalaya,Northeast,4,466
-state,Meghalaya,Northeast,5,287
+state,Meghalaya,Northeast,5,288
 state,Meghalaya,Northeast,6,224
 state,Meghalaya,Northeast,7,86
 state,Meghalaya,Northeast,8,517
 state,Meghalaya,Northeast,9,356
-state,Meghalaya,Northeast,10,351
-state,Meghalaya,Northeast,11,920
-state,Meghalaya,Northeast,12,222
+state,Meghalaya,Northeast,10,350
+state,Meghalaya,Northeast,11,921
+state,Meghalaya,Northeast,12,255
 state,Mizoram,Northeast,1,16
 state,Mizoram,Northeast,2,108
 state,Mizoram,Northeast,3,275
@@ -271,22 +271,22 @@ state,Mizoram,Northeast,5,1160
 state,Mizoram,Northeast,6,126
 state,Mizoram,Northeast,7,177
 state,Mizoram,Northeast,8,354
-state,Mizoram,Northeast,9,1009
+state,Mizoram,Northeast,9,1011
 state,Mizoram,Northeast,10,2128
-state,Mizoram,Northeast,11,1365
-state,Mizoram,Northeast,12,158
+state,Mizoram,Northeast,11,1378
+state,Mizoram,Northeast,12,182
 state,NCT of Delhi,North,1,544
-state,NCT of Delhi,North,2,787
-state,NCT of Delhi,North,3,789
-state,NCT of Delhi,North,4,7689
+state,NCT of Delhi,North,2,788
+state,NCT of Delhi,North,3,790
+state,NCT of Delhi,North,4,7693
 state,NCT of Delhi,North,5,1735
 state,NCT of Delhi,North,6,958
-state,NCT of Delhi,North,7,638
-state,NCT of Delhi,North,8,1313
-state,NCT of Delhi,North,9,2362
-state,NCT of Delhi,North,10,14670
-state,NCT of Delhi,North,11,2633
-state,NCT of Delhi,North,12,581
+state,NCT of Delhi,North,7,645
+state,NCT of Delhi,North,8,1314
+state,NCT of Delhi,North,9,2366
+state,NCT of Delhi,North,10,14829
+state,NCT of Delhi,North,11,2637
+state,NCT of Delhi,North,12,610
 state,Nagaland,Northeast,1,21
 state,Nagaland,Northeast,2,15
 state,Nagaland,Northeast,3,70
@@ -297,24 +297,24 @@ state,Nagaland,Northeast,7,19
 state,Nagaland,Northeast,8,59
 state,Nagaland,Northeast,9,106
 state,Nagaland,Northeast,10,179
-state,Nagaland,Northeast,11,142
-state,Nagaland,Northeast,12,142
+state,Nagaland,Northeast,11,143
+state,Nagaland,Northeast,12,144
 state,Odisha,East,1,766
 state,Odisha,East,2,433
 state,Odisha,East,3,669
-state,Odisha,East,4,6043
-state,Odisha,East,5,1317
+state,Odisha,East,4,6044
+state,Odisha,East,5,1318
 state,Odisha,East,6,397
 state,Odisha,East,7,732
 state,Odisha,East,8,462
-state,Odisha,East,9,786
+state,Odisha,East,9,787
 state,Odisha,East,10,2220
 state,Odisha,East,11,821
-state,Odisha,East,12,811
+state,Odisha,East,12,827
 state,Puducherry,South,1,455
 state,Puducherry,South,2,160
 state,Puducherry,South,3,95
-state,Puducherry,South,4,671
+state,Puducherry,South,4,672
 state,Puducherry,South,5,159
 state,Puducherry,South,6,174
 state,Puducherry,South,7,292
@@ -322,7 +322,7 @@ state,Puducherry,South,8,414
 state,Puducherry,South,9,578
 state,Puducherry,South,10,676
 state,Puducherry,South,11,193
-state,Puducherry,South,12,121
+state,Puducherry,South,12,122
 state,Punjab,North,1,224
 state,Punjab,North,2,134
 state,Punjab,North,3,166
@@ -332,9 +332,9 @@ state,Punjab,North,6,209
 state,Punjab,North,7,215
 state,Punjab,North,8,271
 state,Punjab,North,9,222
-state,Punjab,North,10,322
-state,Punjab,North,11,227
-state,Punjab,North,12,126
+state,Punjab,North,10,323
+state,Punjab,North,11,228
+state,Punjab,North,12,127
 state,Rajasthan,West,1,1787
 state,Rajasthan,West,2,2911
 state,Rajasthan,West,3,2190
@@ -344,45 +344,45 @@ state,Rajasthan,West,6,808
 state,Rajasthan,West,7,2373
 state,Rajasthan,West,8,3205
 state,Rajasthan,West,9,3270
-state,Rajasthan,West,10,2396
+state,Rajasthan,West,10,2398
 state,Rajasthan,West,11,2030
-state,Rajasthan,West,12,2084
+state,Rajasthan,West,12,2138
 state,Sikkim,Northeast,1,218
 state,Sikkim,Northeast,2,94
 state,Sikkim,Northeast,3,155
-state,Sikkim,Northeast,4,2412
+state,Sikkim,Northeast,4,2413
 state,Sikkim,Northeast,5,1066
 state,Sikkim,Northeast,6,854
 state,Sikkim,Northeast,7,862
 state,Sikkim,Northeast,8,367
-state,Sikkim,Northeast,9,1187
-state,Sikkim,Northeast,10,740
+state,Sikkim,Northeast,9,1188
+state,Sikkim,Northeast,10,742
 state,Sikkim,Northeast,11,516
-state,Sikkim,Northeast,12,270
+state,Sikkim,Northeast,12,278
 state,Tamil Nadu,South,1,8732
 state,Tamil Nadu,South,2,5259
-state,Tamil Nadu,South,3,5754
-state,Tamil Nadu,South,4,20438
-state,Tamil Nadu,South,5,8981
-state,Tamil Nadu,South,6,6708
-state,Tamil Nadu,South,7,7871
-state,Tamil Nadu,South,8,10741
-state,Tamil Nadu,South,9,12215
-state,Tamil Nadu,South,10,13669
-state,Tamil Nadu,South,11,8927
-state,Tamil Nadu,South,12,7316
+state,Tamil Nadu,South,3,5753
+state,Tamil Nadu,South,4,20469
+state,Tamil Nadu,South,5,8987
+state,Tamil Nadu,South,6,6713
+state,Tamil Nadu,South,7,7879
+state,Tamil Nadu,South,8,10744
+state,Tamil Nadu,South,9,12228
+state,Tamil Nadu,South,10,13690
+state,Tamil Nadu,South,11,8954
+state,Tamil Nadu,South,12,8256
 state,Telangana,South,1,2488
-state,Telangana,South,2,2046
+state,Telangana,South,2,2047
 state,Telangana,South,3,3901
-state,Telangana,South,4,36773
-state,Telangana,South,5,6702
+state,Telangana,South,4,36784
+state,Telangana,South,5,6710
 state,Telangana,South,6,4129
-state,Telangana,South,7,4092
-state,Telangana,South,8,6326
-state,Telangana,South,9,7735
-state,Telangana,South,10,6921
-state,Telangana,South,11,3509
-state,Telangana,South,12,3272
+state,Telangana,South,7,4093
+state,Telangana,South,8,6327
+state,Telangana,South,9,7738
+state,Telangana,South,10,6922
+state,Telangana,South,11,3531
+state,Telangana,South,12,3597
 state,Tripura,Northeast,1,32
 state,Tripura,Northeast,2,67
 state,Tripura,Northeast,3,94
@@ -394,76 +394,76 @@ state,Tripura,Northeast,8,119
 state,Tripura,Northeast,9,1849
 state,Tripura,Northeast,10,422
 state,Tripura,Northeast,11,133
-state,Tripura,Northeast,12,110
+state,Tripura,Northeast,12,119
 state,Uttar Pradesh,North,1,1075
-state,Uttar Pradesh,North,2,1124
+state,Uttar Pradesh,North,2,1125
 state,Uttar Pradesh,North,3,2445
-state,Uttar Pradesh,North,4,4966
+state,Uttar Pradesh,North,4,4967
 state,Uttar Pradesh,North,5,1185
 state,Uttar Pradesh,North,6,511
-state,Uttar Pradesh,North,7,2434
+state,Uttar Pradesh,North,7,2442
 state,Uttar Pradesh,North,8,2228
-state,Uttar Pradesh,North,9,4075
-state,Uttar Pradesh,North,10,2410
-state,Uttar Pradesh,North,11,1581
-state,Uttar Pradesh,North,12,1619
+state,Uttar Pradesh,North,9,4077
+state,Uttar Pradesh,North,10,2411
+state,Uttar Pradesh,North,11,1594
+state,Uttar Pradesh,North,12,1714
 state,Uttarakhand,North,1,985
 state,Uttarakhand,North,2,1335
 state,Uttarakhand,North,3,1544
-state,Uttarakhand,North,4,19549
-state,Uttarakhand,North,5,8596
+state,Uttarakhand,North,4,19557
+state,Uttarakhand,North,5,8568
 state,Uttarakhand,North,6,3406
 state,Uttarakhand,North,7,5677
 state,Uttarakhand,North,8,7985
-state,Uttarakhand,North,9,4260
-state,Uttarakhand,North,10,3277
-state,Uttarakhand,North,11,1406
-state,Uttarakhand,North,12,2255
-state,West Bengal,East,1,1137
-state,West Bengal,East,2,2324
-state,West Bengal,East,3,2511
-state,West Bengal,East,4,16607
-state,West Bengal,East,5,3473
+state,Uttarakhand,North,9,4262
+state,Uttarakhand,North,10,3279
+state,Uttarakhand,North,11,1500
+state,Uttarakhand,North,12,2341
+state,West Bengal,East,1,1136
+state,West Bengal,East,2,2325
+state,West Bengal,East,3,2509
+state,West Bengal,East,4,16623
+state,West Bengal,East,5,3472
 state,West Bengal,East,6,5164
-state,West Bengal,East,7,1988
+state,West Bengal,East,7,1982
 state,West Bengal,East,8,2881
 state,West Bengal,East,9,2607
-state,West Bengal,East,10,5049
-state,West Bengal,East,11,2838
-state,West Bengal,East,12,1854
+state,West Bengal,East,10,5052
+state,West Bengal,East,11,2836
+state,West Bengal,East,12,2096
 city,Bengaluru,,1,2468
 city,Bengaluru,,2,2078
-city,Bengaluru,,3,2572
-city,Bengaluru,,4,5070
+city,Bengaluru,,3,2584
+city,Bengaluru,,4,5076
 city,Bengaluru,,5,3169
-city,Bengaluru,,6,4703
-city,Bengaluru,,7,4387
-city,Bengaluru,,8,4940
-city,Bengaluru,,9,5163
-city,Bengaluru,,10,7535
-city,Bengaluru,,11,4445
-city,Bengaluru,,12,2810
-city,Pune,,1,1258
-city,Pune,,2,1241
-city,Pune,,3,1658
-city,Pune,,4,3310
+city,Bengaluru,,6,4707
+city,Bengaluru,,7,4397
+city,Bengaluru,,8,4945
+city,Bengaluru,,9,5169
+city,Bengaluru,,10,7537
+city,Bengaluru,,11,4455
+city,Bengaluru,,12,3112
+city,Pune,,1,1259
+city,Pune,,2,1243
+city,Pune,,3,1659
+city,Pune,,4,3311
 city,Pune,,5,1726
 city,Pune,,6,2381
-city,Pune,,7,2418
-city,Pune,,8,3786
-city,Pune,,9,4468
+city,Pune,,7,2419
+city,Pune,,8,3787
+city,Pune,,9,4475
 city,Pune,,10,3151
-city,Pune,,11,1135
-city,Pune,,12,1126
-country,India,,1,46626
-country,India,,2,40869
-country,India,,3,50669
-country,India,,4,270011
-country,India,,5,86165
-country,India,,6,60815
-country,India,,7,76526
-country,India,,8,96067
-country,India,,9,109337
-country,India,,10,124547
-country,India,,11,68947
-country,India,,12,59441
+city,Pune,,11,1149
+city,Pune,,12,1217
+country,India,,1,46636
+country,India,,2,40889
+country,India,,3,50707
+country,India,,4,270229
+country,India,,5,86182
+country,India,,6,60810
+country,India,,7,76573
+country,India,,8,96097
+country,India,,9,109405
+country,India,,10,124792
+country,India,,11,69334
+country,India,,12,64755

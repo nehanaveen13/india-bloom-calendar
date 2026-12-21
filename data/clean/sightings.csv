@@ -742,7 +742,6 @@ Cassia fistula,186952726,2016-05-13,2016,5,18.4009,73.8559,Maharashtra,West,rese
 Cassia fistula,186964223,2016-05-18,2016,5,18.4819,73.5005,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Cassia fistula,187234721,2023-10-12,2023,10,13.7186,79.5883,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,187383424,2023-10-13,2023,10,13.0192,80.2647,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Cassia fistula,187442103,2023-04-29,2023,4,21.1902,77.2364,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Cassia fistula,187467958,2023-10-14,2023,10,13.0674,80.2501,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,187518245,2023-10-14,2023,10,13.0987,80.2422,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,187602019,2023-10-15,2023,10,13.0856,80.2258,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
@@ -1603,6 +1602,7 @@ Cassia fistula,275550381,2025-04-25,2025,4,17.5442,78.4515,Telangana,South,resea
 Cassia fistula,275550548,2024-06-06,2024,6,17.7542,83.2955,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,275553135,2025-04-28,2025,4,22.5096,88.355,West Bengal,East,research,0,0,0,0,cc-by-nc
 Cassia fistula,275559134,2025-04-28,2025,4,17.546,78.458,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,275561012,2025-04-28,2025,4,17.545,78.4552,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,275562209,2025-04-28,2025,4,17.7207,78.6294,Telangana,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,275563884,2025-04-28,2025,4,17.5426,78.4633,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,275571234,2025-04-28,2025,4,12.3146,76.5954,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -1894,7 +1894,7 @@ Cassia fistula,311823396,2025-09-06,2025,9,13.7485,79.6015,Andhra Pradesh,South,
 Cassia fistula,311974161,2025-08-03,2025,8,11.3339,77.7198,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,312393773,2025-04-04,2025,4,23.2994,77.27,Madhya Pradesh,Central,research,0,0,0,0,cc-by-nc
 Cassia fistula,312607077,2025-09-09,2025,9,18.7787,79.4337,Telangana,South,needs_id,0,0,0,0,cc-by-nc
-Cassia fistula,312652279,2025-09-09,2025,9,28.9274,77.0572,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,312652279,2025-09-09,2025,9,28.9274,77.0572,Haryana,North,casual,1,0,0,0,cc-by-nc
 Cassia fistula,312680053,2025-09-09,2025,9,18.6884,79.8411,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,312902393,2025-09-07,2025,9,21.041,75.5708,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,313486261,2025-09-13,2025,9,28.5343,77.1817,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
@@ -2119,6 +2119,7 @@ Cassia fistula,333001702,2016-10-08,2016,10,25.4133,81.8465,Uttar Pradesh,North,
 Cassia fistula,333134701,2025-12-30,2025,12,12.9684,80.2032,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Cassia fistula,333140720,2010-03-09,2010,3,11.9486,76.0542,Kerala,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,333238477,2018-05-20,2018,5,25.4208,81.8523,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
+Cassia fistula,333262981,2025-12-30,2025,12,22.0422,81.1477,Chhattisgarh,Central,research,0,0,0,0,cc-by
 Cassia fistula,333412993,2019-05-05,2019,5,25.4126,81.8933,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
 Cassia fistula,334167045,2026-01-10,2026,1,10.1856,76.3272,Kerala,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,334284625,2026-01-10,2026,1,12.075,75.2879,Puducherry,South,research,0,0,0,0,cc-by-nc
@@ -2735,7 +2736,6 @@ Cassia fistula,369369302,2026-04-29,2026,4,22.4839,78.3842,Madhya Pradesh,Centra
 Cassia fistula,369427770,2026-05-23,2026,5,28.8417,77.1992,Haryana,North,casual,1,0,0,1,cc-by-nc
 Cassia fistula,369612994,2026-06-01,2026,6,24.8424,72.3551,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,369632533,2026-06-06,2026,6,24.8135,72.3823,Rajasthan,West,research,0,0,0,0,cc-by-nc
-Cassia fistula,369660771,2026-06-08,2026,6,19.215,72.968,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Cassia fistula,369957313,2026-06-09,2026,6,25.452,78.5695,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
 Cassia fistula,369996115,2026-06-09,2026,6,30.5257,77.8504,Uttarakhand,North,research,0,0,0,0,cc-by-nc
 Cassia fistula,370067061,2026-05-21,2026,5,29.056,79.5154,Uttarakhand,North,research,0,0,0,0,cc-by-nc
@@ -2801,6 +2801,7 @@ Cassia fistula,376788423,2026-06-30,2026,6,28.5399,77.1924,NCT of Delhi,North,re
 Cassia fistula,376789006,2026-06-30,2026,6,28.5407,77.1919,NCT of Delhi,North,research,0,1,1,0,cc-by-nc
 Cassia fistula,376797876,2026-06-29,2026,6,8.5747,76.8896,Kerala,South,research,0,0,0,0,cc-by
 Cassia fistula,376847902,2026-06-30,2026,6,22.3125,87.9836,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,377222309,2026-07-01,2026,7,22.0108,81.2204,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Cassia fistula,377394345,2026-07-02,2026,7,28.5318,77.1844,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,377741634,2024-04-02,2024,4,11.0197,76.9522,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,377788198,2026-07-03,2026,7,27.1638,88.6758,West Bengal,East,needs_id,0,0,0,0,cc-by
@@ -2833,7 +2834,7 @@ Cassia fistula,385217233,2026-07-26,2026,7,20.1122,73.7623,Maharashtra,West,need
 Cassia fistula,385563793,2026-07-27,2026,7,25.4123,81.8465,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,385580852,2026-07-27,2026,7,12.8163,74.9213,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,385593452,2021-05-02,2021,5,23.9138,91.3203,Tripura,Northeast,needs_id,0,0,0,0,cc-by
-Cassia fistula,385600405,2019-03-10,2019,3,13.2231,77.1921,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,385600405,2019-03-10,2019,3,13.2231,77.1921,Karnataka,South,research,0,0,0,0,cc-by-nc
 Cassia fistula,385838020,2026-07-27,2026,7,25.4133,81.8465,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,386193501,2026-07-29,2026,7,9.6136,76.4323,Kerala,South,research,0,0,0,0,cc-by
 Cassia fistula,386490945,2026-04-09,2026,4,23.0366,72.5517,Gujarat,West,research,0,0,0,0,cc-by-nc
@@ -3165,12 +3166,25 @@ Cassia fistula,419188708,2025-04-11,2025,4,11.67,76.63,Karnataka,South,needs_id,
 Cassia fistula,419295574,2026-11-17,2026,11,22.4651,78.3981,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,419383830,2026-12-05,2026,12,19.0509,72.8215,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,419541460,2026-12-10,2026,12,17.4749,77.843,Telangana,South,needs_id,0,0,0,0,cc-by-nc
-Cassia fistula,419725418,2026-12-10,2026,12,14.5191,79.1966,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by
+Cassia fistula,419725418,2026-12-10,2026,12,14.5191,79.1966,Andhra Pradesh,South,research,0,0,0,0,cc-by
 Cassia fistula,419792741,2026-12-12,2026,12,18.5344,73.7853,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Cassia fistula,419847463,2026-12-12,2026,12,22.588,88.4153,West Bengal,East,casual,1,0,0,0,cc-by-nc
 Cassia fistula,419968446,2026-12-12,2026,12,10.7711,76.3376,Kerala,South,needs_id,0,0,0,0,cc-by
 Cassia fistula,419969571,2026-12-13,2026,12,30.4155,79.3191,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Cassia fistula,420002227,2026-12-04,2026,12,13.0732,77.7247,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,420211382,2026-12-13,2026,12,13.1474,77.6946,Karnataka,South,research,0,0,0,0,cc-by-nc
+Cassia fistula,420211390,2026-12-13,2026,12,13.1474,77.6946,Karnataka,South,research,0,0,0,0,cc-by-nc
+Cassia fistula,420564927,2026-12-17,2026,12,22.5096,84.5066,Jharkhand,East,needs_id,0,0,0,0,cc-by
+Cassia fistula,420567417,2026-12-17,2026,12,22.5098,84.5066,Jharkhand,East,needs_id,0,0,0,0,cc-by
+Cassia fistula,420567450,2026-12-17,2026,12,22.5098,84.5065,Jharkhand,East,needs_id,0,0,0,0,cc-by
+Cassia fistula,420570739,2026-12-17,2026,12,15.3391,76.4753,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,420578218,2026-12-17,2026,12,11.9543,79.7594,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,420594268,2026-12-17,2026,12,11.5803,78.0509,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Cassia fistula,420603980,2026-12-17,2026,12,25.1292,75.8265,Rajasthan,West,research,0,0,0,0,cc-by-nc
+Cassia fistula,420607122,2026-12-17,2026,12,30.3446,77.9999,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,420615263,2026-12-17,2026,12,17.3639,78.3627,Telangana,South,research,0,0,0,0,cc-by-nc
+Cassia fistula,421006274,2026-12-20,2026,12,19.0784,79.2324,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Cassia fistula,421039690,2026-12-20,2026,12,16.7515,78.1341,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,643547,2013-05-10,2013,5,23.4804,87.3049,West Bengal,East,research,0,1,1,0,cc-by
 Delonix regia,1506923,2015-05-17,2015,5,18.5196,73.8554,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Delonix regia,1571848,2015-05-29,2015,5,26.3254,89.4451,West Bengal,East,research,0,0,0,0,cc-by-nc
@@ -3269,6 +3283,7 @@ Delonix regia,61440968,2020-06-03,2020,6,11.7754,78.4297,Tamil Nadu,South,resear
 Delonix regia,62273232,2017-04-30,2017,4,8.5582,76.9033,Kerala,South,casual,1,1,1,0,cc-by
 Delonix regia,62995815,2020-05-01,2020,5,13.0774,77.5785,Karnataka,South,research,0,0,0,0,cc-by-nc
 Delonix regia,63742550,2015-05-29,2015,5,8.8749,76.596,Kerala,South,research,0,0,0,0,cc-by
+Delonix regia,64574269,2020-11-10,2020,11,22.0134,81.2207,Chhattisgarh,Central,research,0,0,0,0,cc-by
 Delonix regia,64916824,2020-09-16,2020,9,8.164,77.6315,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Delonix regia,65467479,2018-11-27,2018,11,15.3008,73.9202,Goa,West,research,0,1,1,0,cc-by-nc
 Delonix regia,65517334,2017-04-16,2017,4,13.2129,75.9926,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -5596,7 +5611,6 @@ Delonix regia,369034655,2026-06-03,2026,6,17.374,78.5143,Telangana,South,casual,
 Delonix regia,369212948,2026-06-07,2026,6,11.6841,78.177,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Delonix regia,369369303,2026-04-29,2026,4,22.4839,78.3842,Madhya Pradesh,Central,research,0,0,0,0,cc-by-nc
 Delonix regia,369575530,2026-06-08,2026,6,21.1047,81.773,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
-Delonix regia,369660922,2026-06-08,2026,6,19.2166,72.9688,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Delonix regia,369940604,2026-06-09,2026,6,11.0394,76.8825,Tamil Nadu,South,research,0,1,1,0,cc-by-nc
 Delonix regia,369953826,2026-06-05,2026,6,13.0144,77.5832,Karnataka,South,research,0,0,0,0,cc-by-nc
 Delonix regia,370201420,2026-06-09,2026,6,11.6696,78.1694,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
@@ -6086,12 +6100,19 @@ Delonix regia,417618193,2026-11-29,2026,11,18.666,73.7608,Maharashtra,West,needs
 Delonix regia,417618254,2026-11-29,2026,11,18.6661,73.7607,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417619061,2026-11-29,2026,11,18.6661,73.7605,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417619247,2026-11-29,2026,11,18.6661,73.7605,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Delonix regia,417619267,2026-11-29,2026,11,18.6661,73.7605,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,417619504,2026-11-29,2026,11,18.666,73.7604,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,417619570,2026-11-29,2026,11,18.666,73.7605,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,417620617,2026-11-29,2026,11,18.666,73.7604,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,417620791,2026-11-29,2026,11,18.666,73.7604,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Delonix regia,417621022,2026-11-29,2026,11,18.6659,73.7604,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,417621368,2026-11-29,2026,11,18.6658,73.7604,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,417621797,2026-11-29,2026,11,18.6657,73.7603,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417621817,2026-11-29,2026,11,18.6658,73.7606,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,417622895,2026-11-29,2026,11,18.6659,73.7603,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417623065,2026-11-29,2026,11,18.6659,73.7606,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Delonix regia,417623192,2026-11-29,2026,11,18.6659,73.7603,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,417623192,2026-11-29,2026,11,18.6659,73.7603,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Delonix regia,417623316,2026-11-29,2026,11,18.6658,73.7605,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,417798846,2026-11-30,2026,11,18.6703,73.7577,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417799197,2026-11-30,2026,11,18.6702,73.7577,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Delonix regia,417799404,2026-11-30,2026,11,18.6703,73.7576,Maharashtra,West,casual,1,0,0,0,cc-by-nc
@@ -6099,7 +6120,6 @@ Delonix regia,417799625,2026-11-30,2026,11,18.6703,73.7577,Maharashtra,West,casu
 Delonix regia,417813433,2026-11-16,2026,11,18.429,76.5793,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,417843520,2026-11-30,2026,11,11.0597,76.9487,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,418082716,2026-12-01,2026,12,15.4383,74.9837,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Delonix regia,418190802,2026-11-25,2026,11,21.6688,79.3804,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,418319920,2026-11-27,2026,11,21.1217,79.0261,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,418323947,2026-11-27,2026,11,21.1226,79.0268,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,418415144,2026-11-22,2026,11,17.2079,80.1528,Telangana,South,needs_id,0,0,0,0,cc-by-nc
@@ -6115,6 +6135,12 @@ Delonix regia,419102993,2026-12-07,2026,12,17.757,73.1835,Maharashtra,West,needs
 Delonix regia,419842239,2026-12-12,2026,12,13.0474,80.2535,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Delonix regia,419963656,2026-12-13,2026,12,13.0559,77.6257,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Delonix regia,419975409,2026-12-13,2026,12,11.72,78.0784,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Delonix regia,420317858,2026-12-13,2026,12,23.7289,92.741,Mizoram,Northeast,needs_id,0,0,0,0,cc-by-nc
+Delonix regia,420710890,2026-12-18,2026,12,11.0351,76.075,Kerala,South,casual,1,0,0,0,cc-by-nc
+Delonix regia,420840273,2026-12-19,2026,12,12.8626,77.4369,Karnataka,South,research,0,0,0,0,cc-by-nc
+Delonix regia,420864363,2026-12-19,2026,12,19.6148,72.7363,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Delonix regia,420871369,2026-12-19,2026,12,20.6774,81.6192,Chhattisgarh,Central,needs_id,0,1,0,0,cc-by-nc
+Delonix regia,421001373,2026-12-20,2026,12,19.2877,72.8417,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,6582953,2017-04-15,2017,4,10.39,77.6422,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,21227202,2019-03-14,2019,3,10.2603,77.1676,Kerala,South,research,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,21307195,2019-03-17,2019,3,18.5528,73.8242,Maharashtra,West,research,0,1,1,0,cc-by-nc
@@ -6431,8 +6457,8 @@ Jacaranda mimosifolia,335818964,2026-01-23,2026,1,17.4251,78.544,Telangana,South
 Jacaranda mimosifolia,336372671,2025-12-28,2025,12,12.8168,77.736,Karnataka,South,needs_id,0,0,0,1,cc-by-nc
 Jacaranda mimosifolia,338298557,2026-02-12,2026,2,12.9494,77.5847,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,338525643,2026-02-14,2026,2,12.8947,77.6015,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Jacaranda mimosifolia,339593781,2026-02-21,2026,2,28.9252,77.0551,Haryana,North,needs_id,0,0,0,0,cc-by-nc
-Jacaranda mimosifolia,339595917,2026-02-21,2026,2,28.925,77.0552,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Jacaranda mimosifolia,339593781,2026-02-21,2026,2,28.9252,77.0551,Haryana,North,casual,1,0,0,0,cc-by-nc
+Jacaranda mimosifolia,339595917,2026-02-21,2026,2,28.925,77.0552,Haryana,North,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,339724666,2026-02-21,2026,2,18.619,79.3903,Telangana,South,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,340125075,2026-02-25,2026,2,16.7034,74.2398,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,340716928,2026-03-01,2026,3,13.1006,77.5717,Karnataka,South,needs_id,0,0,0,0,cc-by
@@ -6470,7 +6496,7 @@ Jacaranda mimosifolia,347245467,2026-04-03,2026,4,30.7418,76.8125,Chandigarh,Nor
 Jacaranda mimosifolia,347460458,2026-04-04,2026,4,29.95,76.5686,Haryana,North,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,347489536,2026-04-04,2026,4,12.9725,77.69,Karnataka,South,research,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,347496259,2026-04-05,2026,4,30.6044,76.7951,Punjab,North,research,0,0,0,0,cc-by-nc
-Jacaranda mimosifolia,347508098,2026-04-05,2026,4,28.9241,77.0558,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Jacaranda mimosifolia,347508098,2026-04-05,2026,4,28.9241,77.0558,Haryana,North,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,347766287,2026-04-05,2026,4,10.0376,77.1633,Kerala,South,needs_id,0,0,0,0,cc-by
 Jacaranda mimosifolia,347766398,2026-04-05,2026,4,10.0375,77.1522,Kerala,South,needs_id,0,0,0,0,cc-by
 Jacaranda mimosifolia,348018664,2026-03-05,2026,3,12.993,77.5885,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -6563,7 +6589,7 @@ Jacaranda mimosifolia,394093050,2026-08-24,2026,8,11.4121,76.7086,Tamil Nadu,Sou
 Jacaranda mimosifolia,394096643,2026-08-24,2026,8,18.5456,73.7315,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,395186290,2026-08-28,2026,8,11.3546,76.8097,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,395233813,2026-08-27,2026,8,12.1276,75.5167,Kerala,South,needs_id,0,0,0,0,cc-by-nc
-Jacaranda mimosifolia,396081232,2026-08-31,2026,8,28.9271,77.0571,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Jacaranda mimosifolia,396081232,2026-08-31,2026,8,28.9271,77.0571,Haryana,North,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,396866305,2026-09-03,2026,9,13.1099,77.5983,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,396956579,2026-05-07,2026,5,26.0358,91.8596,Meghalaya,Northeast,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,397363312,2026-09-05,2026,9,12.7956,78.3072,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
@@ -6625,6 +6651,8 @@ Jacaranda mimosifolia,419968494,2026-12-13,2026,12,30.4156,79.3187,Uttarakhand,N
 Jacaranda mimosifolia,419968545,2026-12-13,2026,12,30.4156,79.3188,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Jacaranda mimosifolia,419971825,2026-12-13,2026,12,11.719,78.0758,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Jacaranda mimosifolia,420002469,2026-12-05,2026,12,13.0564,77.7527,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Jacaranda mimosifolia,420709947,2026-12-18,2026,12,12.8626,77.4366,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Jacaranda mimosifolia,420756148,2026-11-16,2026,11,29.634,79.6015,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Tabebuia rosea,20826251,2019-02-28,2019,2,8.5241,76.9366,Kerala,South,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,25008948,2019-05-12,2019,5,12.9676,77.7134,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,26229684,2019-06-01,2019,6,12.9647,77.7486,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -6908,7 +6936,7 @@ Tabebuia rosea,335710586,2026-01-20,2026,1,12.909,77.6154,Karnataka,South,casual
 Tabebuia rosea,335899341,2026-01-24,2026,1,17.4199,78.5407,Telangana,South,casual,1,0,0,0,cc-by
 Tabebuia rosea,336359113,2026-01-25,2026,1,12.9779,77.5952,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,336439623,2025-12-28,2025,12,12.8967,77.4837,Karnataka,South,casual,1,0,0,1,cc-by-nc
-Tabebuia rosea,336540509,2026-01-29,2026,1,19.0732,72.9001,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Tabebuia rosea,336540509,2026-01-29,2026,1,19.0732,72.9001,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,336569273,2026-01-29,2026,1,18.4599,73.8564,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Tabebuia rosea,336795753,2026-01-31,2026,1,19.0759,73.0588,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Tabebuia rosea,337430914,2026-02-04,2026,2,10.0545,76.3254,Kerala,South,needs_id,0,0,0,0,cc-by
@@ -7020,7 +7048,7 @@ Tabebuia rosea,397482193,2026-09-05,2026,9,9.4529,76.5166,Kerala,South,needs_id,
 Tabebuia rosea,397980759,2026-09-07,2026,9,18.572,73.7816,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Tabebuia rosea,398505827,2025-02-20,2025,2,19.2928,72.8426,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Tabebuia rosea,398957638,2023-12-10,2023,12,13.0189,77.5673,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Tabebuia rosea,400152304,2026-09-14,2026,9,23.0379,72.5536,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Tabebuia rosea,400152304,2026-09-14,2026,9,23.0379,72.5536,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,405414142,2026-10-03,2026,10,18.5216,73.8384,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Tabebuia rosea,406718870,2026-10-08,2026,10,23.6797,87.6716,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Tabebuia rosea,407429541,2026-10-11,2026,10,12.9487,77.5817,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -7049,6 +7077,10 @@ Tabebuia rosea,418228495,2026-12-02,2026,12,17.4977,78.3929,Telangana,South,casu
 Tabebuia rosea,419236365,2026-12-08,2026,12,12.9795,77.5962,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,419664609,2026-12-11,2026,12,22.5844,88.4218,West Bengal,East,casual,1,0,0,0,cc-by-nc
 Tabebuia rosea,419665996,2026-12-11,2026,12,13.1017,77.5731,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Tabebuia rosea,420211266,2026-12-13,2026,12,13.1494,77.692,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Tabebuia rosea,420274480,2026-12-15,2026,12,19.0737,72.8993,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Tabebuia rosea,420724907,2026-12-18,2026,12,13.0637,77.6202,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Tabebuia rosea,420859515,2026-12-06,2026,12,12.2694,76.612,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Tabebuia aurea,19726902,2019-01-17,2019,1,18.5231,73.7317,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Tabebuia aurea,44438689,2015-02-28,2015,2,18.5575,73.8079,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Tabebuia aurea,54939182,2008-04-20,2008,4,19.2986,72.907,Maharashtra,West,casual,1,0,0,0,cc-by-nc
@@ -7383,6 +7415,8 @@ Tabebuia aurea,417011073,2026-11-26,2026,11,17.4267,78.5447,Telangana,South,casu
 Tabebuia aurea,417452398,2026-02-16,2026,2,13.0833,77.6086,Karnataka,South,casual,1,0,0,0,cc-by
 Tabebuia aurea,419096147,2026-12-07,2026,12,12.8629,77.437,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Tabebuia aurea,420109823,2026-12-13,2026,12,17.513,78.3938,Telangana,South,casual,1,0,0,0,cc-by-nc
+Tabebuia aurea,420172390,2026-12-14,2026,12,17.7484,73.18,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Tabebuia aurea,420838862,2026-12-19,2026,12,12.8619,77.4376,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Butea monosperma,228508,2013-03-30,2013,3,22.9786,77.6019,Madhya Pradesh,Central,research,0,1,1,0,cc-by-nc
 Butea monosperma,229478,2013-03-24,2013,3,22.9331,77.6624,Madhya Pradesh,Central,research,0,1,1,0,cc-by-nc
 Butea monosperma,642490,2013-03-09,2013,3,23.4804,87.305,West Bengal,East,research,0,1,1,0,cc-by
@@ -7519,6 +7553,7 @@ Butea monosperma,63901925,2020-03-05,2020,3,15.7457,78.3626,Andhra Pradesh,South
 Butea monosperma,64419205,2020-11-08,2020,11,23.3414,77.7798,Madhya Pradesh,Central,research,0,0,0,0,cc-by-nc
 Butea monosperma,64438953,2020-03-11,2020,3,21.1624,82.2642,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
 Butea monosperma,64527374,2020-11-09,2020,11,23.6449,79.2146,Madhya Pradesh,Central,research,0,0,0,0,cc-by-nc
+Butea monosperma,64574296,2020-11-10,2020,11,22.0134,81.2207,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Butea monosperma,64945311,2006-01-29,2006,1,12.5726,78.6382,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Butea monosperma,64952782,2018-02-13,2018,2,15.7397,78.3271,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Butea monosperma,64952783,2018-02-13,2018,2,15.7395,78.3266,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
@@ -7725,6 +7760,7 @@ Butea monosperma,111438496,2022-04-14,2022,4,19.0724,73.0671,Maharashtra,West,ne
 Butea monosperma,111438933,2022-04-14,2022,4,19.0724,73.0671,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Butea monosperma,112032599,2022-04-19,2022,4,19.0724,73.0671,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Butea monosperma,112032648,2022-04-19,2022,4,19.0724,73.0671,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Butea monosperma,113099196,2022-04-10,2022,4,13.7527,79.4677,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by
 Butea monosperma,113742375,2009-12-28,2009,12,9.9645,76.2416,Kerala,South,needs_id,0,0,0,0,cc-by
 Butea monosperma,114153451,2008-11-30,2008,11,25.3588,78.6475,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by
 Butea monosperma,115027279,2022-05-03,2022,5,19.9539,73.7733,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -8330,7 +8366,7 @@ Butea monosperma,252480745,2024-01-31,2024,1,19.155,72.905,Maharashtra,West,rese
 Butea monosperma,252849551,2024-10-13,2024,10,20.0135,75.3197,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Butea monosperma,253361305,2024-10-18,2024,10,21.0286,75.5587,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Butea monosperma,253549131,2024-11-24,2024,11,11.9123,76.2994,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Butea monosperma,253601832,2024-11-30,2024,11,19.1132,79.098,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Butea monosperma,253601832,2024-11-30,2024,11,19.1132,79.098,Telangana,South,research,0,0,0,0,cc-by-nc
 Butea monosperma,254169900,2024-12-03,2024,12,25.5555,75.8322,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Butea monosperma,254170570,2024-12-03,2024,12,25.6003,75.8979,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Butea monosperma,254263384,2024-12-06,2024,12,22.3632,80.444,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by-nc
@@ -9648,6 +9684,13 @@ Butea monosperma,419541436,2026-12-10,2026,12,17.475,77.843,Telangana,South,need
 Butea monosperma,419666735,2026-12-10,2026,12,21.17,70.5969,Gujarat,West,research,0,0,0,0,cc-by-nc
 Butea monosperma,419689325,2026-12-11,2026,12,28.5313,77.3817,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Butea monosperma,420002205,2026-12-03,2026,12,13.1487,77.6935,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Butea monosperma,420211364,2026-12-13,2026,12,13.1487,77.6935,Karnataka,South,research,0,0,0,0,cc-by-nc
+Butea monosperma,420337240,2026-12-12,2026,12,22.5893,88.4157,West Bengal,East,casual,1,0,0,0,cc-by-nc
+Butea monosperma,420454774,2026-12-16,2026,12,12.4423,75.9366,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Butea monosperma,420734051,2026-12-18,2026,12,15.4396,74.9848,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Butea monosperma,420829918,2026-12-19,2026,12,12.8872,77.6967,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Butea monosperma,421005595,2026-12-20,2026,12,19.0806,79.2293,Telangana,South,research,0,0,0,0,cc-by-nc
+Butea monosperma,421032318,2026-12-20,2026,12,16.7498,78.1361,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,642489,2013-02-21,2013,2,23.4997,87.3053,West Bengal,East,research,0,1,1,0,cc-by
 Bombax ceiba,1534782,2014-02-11,2014,2,16.8167,74.1167,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Bombax ceiba,3368975,2015-03-10,2015,3,19.4127,80.1093,Maharashtra,West,research,0,1,1,0,cc0
@@ -9657,7 +9700,7 @@ Bombax ceiba,11581988,2018-04-28,2018,4,19.1485,72.9628,Maharashtra,West,researc
 Bombax ceiba,13448861,2018-03-09,2018,3,22.455,78.3688,Madhya Pradesh,Central,research,0,0,0,0,cc-by
 Bombax ceiba,18595816,2015-02-07,2015,2,27.5439,91.7283,Arunachal Pradesh,Northeast,research,0,1,1,0,cc-by-nc
 Bombax ceiba,19590318,2019-01-12,2019,1,12.8804,77.5294,Karnataka,South,research,0,0,0,0,cc-by-nc
-Bombax ceiba,20415349,2019-02-17,2019,2,19.2338,72.9446,Maharashtra,West,research,0,1,1,0,cc-by-nc
+Bombax ceiba,20415349,2019-02-17,2019,2,19.2373,72.9581,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Bombax ceiba,20912621,2019-03-03,2019,3,23.2849,86.9912,West Bengal,East,research,0,0,0,0,cc-by-nc
 Bombax ceiba,20963813,2019-03-05,2019,3,19.1405,73.0452,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Bombax ceiba,21149650,2019-03-11,2019,3,28.5425,77.2535,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
@@ -10041,7 +10084,7 @@ Bombax ceiba,175263370,2023-06-18,2023,6,30.3789,78.111,Uttarakhand,North,resear
 Bombax ceiba,175774954,2023-06-19,2023,6,30.3874,78.1311,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,177236976,2023-06-21,2023,6,30.3904,78.1119,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,177575083,2023-06-21,2023,6,30.3912,78.1108,Uttarakhand,North,research,0,0,0,0,cc-by-nc
-Bombax ceiba,178341892,2023-08-14,2023,8,23.038,72.5534,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Bombax ceiba,178341892,2023-08-14,2023,8,23.038,72.5534,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Bombax ceiba,178646009,2023-08-03,2023,8,19.2224,72.8687,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Bombax ceiba,179236238,2023-06-22,2023,6,30.396,78.1054,Uttarakhand,North,research,0,0,0,0,cc-by-nc
 Bombax ceiba,180214829,2023-04-02,2023,4,26.3481,92.7577,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
@@ -11222,7 +11265,7 @@ Bombax ceiba,410824030,2026-10-11,2026,10,18.5186,73.7802,Maharashtra,West,needs
 Bombax ceiba,410946645,2026-10-21,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,410964629,2011-03-13,2011,3,14.8074,74.1299,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,410998683,2026-10-26,2026,10,28.5907,77.2319,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Bombax ceiba,411148797,2026-10-27,2026,10,12.8461,77.777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Bombax ceiba,411148797,2026-10-27,2026,10,12.8461,77.777,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Bombax ceiba,411731261,2026-10-30,2026,10,18.6703,73.4079,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,412587742,2026-11-03,2026,11,12.8461,77.777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,412901957,2025-03-18,2025,3,26.5092,80.2373,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
@@ -11254,6 +11297,17 @@ Bombax ceiba,419170371,2024-03-08,2024,3,26.8443,80.9708,Uttar Pradesh,North,res
 Bombax ceiba,419240414,2026-12-08,2026,12,23.0452,72.5187,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,419241714,2026-12-06,2026,12,19.9919,73.4693,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bombax ceiba,419547346,2026-12-10,2026,12,17.749,73.1789,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Bombax ceiba,420200216,2026-11-07,2026,11,18.3763,73.77,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Bombax ceiba,420280820,2026-12-15,2026,12,19.0722,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420280824,2026-12-15,2026,12,19.0723,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420280955,2026-12-15,2026,12,19.0723,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420280965,2026-12-15,2026,12,19.0723,72.8981,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420280995,2026-12-15,2026,12,19.0723,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420281033,2026-12-15,2026,12,19.0723,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420285479,2026-12-15,2026,12,19.0723,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420288347,2026-12-15,2026,12,19.0723,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420329758,2026-12-15,2026,12,19.0722,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bombax ceiba,420662917,2026-12-18,2026,12,13.1989,77.7185,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina variegata,3923312,2016-03-14,2016,3,18.4976,73.8621,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Erythrina variegata,15911685,2018-08-14,2018,8,10.2403,77.4816,Tamil Nadu,South,research,0,0,0,0,cc-by
 Erythrina variegata,21279171,2019-03-13,2019,3,23.0647,86.6629,West Bengal,East,research,0,0,0,0,cc-by
@@ -11291,7 +11345,7 @@ Erythrina variegata,66826415,2020-01-29,2020,1,10.0926,77.0534,Kerala,South,need
 Erythrina variegata,68217246,2019-01-02,2019,1,10.0899,77.0376,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Erythrina variegata,68455640,2007-12-26,2007,12,9.5853,77.18,Kerala,South,needs_id,0,0,0,0,cc-by
 Erythrina variegata,70237589,2018-03-30,2018,3,11.7748,78.2097,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Erythrina variegata,70245087,2021-02-27,2021,2,19.2338,72.9446,Maharashtra,West,needs_id,0,1,0,0,cc-by-nc
+Erythrina variegata,70245087,2021-02-27,2021,2,19.2372,72.958,Maharashtra,West,needs_id,0,1,0,0,cc-by-nc
 Erythrina variegata,70743676,2021-03-07,2021,3,12.8572,77.5089,Karnataka,South,research,0,0,0,0,cc-by-nc
 Erythrina variegata,71812954,2021-03-21,2021,3,18.4427,73.4297,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Erythrina variegata,72632449,2021-03-19,2021,3,24.5926,72.7156,Rajasthan,West,research,0,0,0,0,cc0
@@ -11560,7 +11614,7 @@ Erythrina variegata,271151426,2025-04-18,2025,4,29.3415,79.5575,Uttarakhand,Nort
 Erythrina variegata,271436440,2025-04-12,2025,4,25.7,91.9024,Meghalaya,Northeast,research,0,0,0,0,cc-by-nc
 Erythrina variegata,272141473,2025-03-26,2025,3,13.7486,79.602,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
 Erythrina variegata,272227883,2025-03-08,2025,3,22.5121,88.3637,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
-Erythrina variegata,272668668,2025-04-24,2025,4,28.9276,77.0567,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Erythrina variegata,272668668,2025-04-24,2025,4,28.9276,77.0567,Haryana,North,casual,1,0,0,0,cc-by-nc
 Erythrina variegata,272856527,2025-04-11,2025,4,30.3338,78.1712,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Erythrina variegata,273627567,2025-04-26,2025,4,27.5911,95.5628,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
 Erythrina variegata,274323291,2025-04-27,2025,4,30.3433,78.1321,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
@@ -11757,6 +11811,7 @@ Erythrina variegata,392022282,2026-08-17,2026,8,20.0278,73.4585,Maharashtra,West
 Erythrina variegata,392035513,2024-03-18,2024,3,17.3962,78.3983,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Erythrina variegata,392309235,2010-02-27,2010,2,26.1826,91.7068,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
 Erythrina variegata,392408766,2026-08-17,2026,8,10.1241,77.1558,Kerala,South,needs_id,0,0,0,0,cc-by-nc
+Erythrina variegata,392978160,2026-08-04,2026,8,15.9677,73.9898,Maharashtra,West,needs_id,0,0,0,0,cc-by
 Erythrina variegata,393907059,2026-08-13,2026,8,24.6304,72.7566,Rajasthan,West,research,0,0,0,0,cc-by
 Erythrina variegata,394070090,2026-08-24,2026,8,23.7366,92.6631,Mizoram,Northeast,research,0,0,0,0,cc-by-nc
 Erythrina variegata,394070281,2026-08-24,2026,8,23.7372,92.6617,Mizoram,Northeast,needs_id,0,0,0,0,cc-by-nc
@@ -13134,7 +13189,7 @@ Lagerstroemia speciosa,402125502,2026-08-30,2026,8,29.9867,76.8932,Haryana,North
 Lagerstroemia speciosa,402138370,2026-09-21,2026,9,30.3289,78.0119,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia speciosa,402151955,2026-05-22,2026,5,26.3272,91.0013,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia speciosa,402154712,2026-09-21,2026,9,21.1784,79.0626,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Lagerstroemia speciosa,402440645,2026-09-11,2026,9,12.8447,77.7769,Karnataka,South,research,0,0,0,0,cc-by-nc
+Lagerstroemia speciosa,402440645,2026-09-11,2026,9,12.8447,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Lagerstroemia speciosa,402472726,2026-09-18,2026,9,13.0459,80.2533,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia speciosa,402946300,2026-09-24,2026,9,28.3029,79.4266,Uttar Pradesh,North,needs_id,0,0,0,1,cc-by-nc
 Lagerstroemia speciosa,403019833,2026-04-30,2026,4,15.442,74.9835,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -13207,6 +13262,9 @@ Lagerstroemia speciosa,419405656,2026-12-09,2026,12,13.024,77.5848,Karnataka,Sou
 Lagerstroemia speciosa,419418824,2026-12-07,2026,12,9.45,76.538,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia speciosa,419545941,2026-12-10,2026,12,17.7488,73.1789,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Lagerstroemia speciosa,419992699,2026-12-13,2026,12,10.5505,76.2796,Kerala,South,research,0,0,0,0,cc-by
+Lagerstroemia speciosa,420496698,2026-12-16,2026,12,22.5865,88.418,West Bengal,East,casual,1,0,0,0,cc-by-nc
+Lagerstroemia speciosa,420596496,2026-12-17,2026,12,11.5773,78.0499,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Lagerstroemia speciosa,420863895,2026-12-19,2026,12,19.6109,72.73,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,1555418,2015-05-28,2015,5,13.0878,80.2785,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,11475401,2018-04-27,2018,4,18.9244,72.8331,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,11475934,2018-04-27,2018,4,18.9231,72.8338,Maharashtra,West,research,0,0,0,0,cc-by-nc
@@ -15066,7 +15124,6 @@ Peltophorum pterocarpum,369241927,2026-06-07,2026,6,17.343,78.1668,Telangana,Sou
 Peltophorum pterocarpum,369575703,2026-06-08,2026,6,17.4256,78.542,Telangana,South,casual,1,0,0,0,cc-by
 Peltophorum pterocarpum,369585840,2026-05-27,2026,5,12.991,80.2498,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,369585841,2026-05-27,2026,5,12.991,80.2498,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
-Peltophorum pterocarpum,369661015,2026-06-08,2026,6,19.2166,72.9688,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,370245085,2026-06-10,2026,6,17.4341,78.4773,Telangana,South,research,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,370662329,2026-06-11,2026,6,11.6843,78.1779,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,370896186,2026-06-12,2026,6,25.5964,85.1124,Bihar,East,casual,1,1,1,0,cc-by-nc
@@ -15403,6 +15460,9 @@ Peltophorum pterocarpum,419840376,2026-12-12,2026,12,13.0474,80.2535,Tamil Nadu,
 Peltophorum pterocarpum,419974374,2026-12-12,2026,12,10.7636,76.6575,Kerala,South,needs_id,0,0,0,0,cc-by
 Peltophorum pterocarpum,420047322,2026-11-13,2026,11,12.894,77.5956,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Peltophorum pterocarpum,420130038,2026-12-13,2026,12,19.768,72.8527,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Peltophorum pterocarpum,420288373,2026-12-15,2026,12,19.0726,72.8981,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Peltophorum pterocarpum,420442848,2026-12-13,2026,12,17.4158,78.5278,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Peltophorum pterocarpum,421000839,2026-12-20,2026,12,11.2455,75.799,Kerala,South,research,0,0,0,0,cc0
 Spathodea campanulata,2830882,2016-02-22,2016,2,12.9442,77.5812,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,9480124,2018-01-15,2018,1,18.512,73.897,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,10518567,2017-11-11,2017,11,10.5319,76.6216,Kerala,South,research,0,0,0,0,cc-by
@@ -15947,7 +16007,7 @@ Spathodea campanulata,247085032,2024-10-13,2024,10,12.875,77.63,Karnataka,South,
 Spathodea campanulata,247566630,2009-09-20,2009,9,10.5354,76.6936,Kerala,South,research,0,0,0,0,cc-by
 Spathodea campanulata,248041300,2024-10-19,2024,10,12.7516,77.6588,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,248054304,2024-10-19,2024,10,17.423,78.5469,Telangana,South,casual,1,0,0,0,cc-by
-Spathodea campanulata,248136096,2024-10-07,2024,10,12.8464,77.7761,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,248136096,2024-10-07,2024,10,12.8464,77.7761,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,248248328,2024-10-20,2024,10,11.3337,76.7897,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,248261133,2024-10-20,2024,10,13.0843,80.2705,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,248393608,2024-10-21,2024,10,17.4231,78.4124,Telangana,South,casual,1,0,0,0,cc-by
@@ -16623,7 +16683,7 @@ Spathodea campanulata,402355766,2026-09-22,2026,9,12.9964,77.5672,Karnataka,Sout
 Spathodea campanulata,402360126,2026-09-22,2026,9,12.928,77.6278,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,402372572,2026-09-22,2026,9,12.9957,77.6827,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,402420323,2026-09-19,2026,9,13.0115,77.5687,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,402440770,2026-09-07,2026,9,12.8455,77.7753,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,402440770,2026-09-07,2026,9,12.8455,77.7753,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,402441038,2026-09-22,2026,9,12.929,77.618,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,402672844,2026-09-23,2026,9,18.5034,73.7064,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,402740679,2026-09-23,2026,9,14.4734,78.7146,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by
@@ -16668,11 +16728,11 @@ Spathodea campanulata,407532970,2026-10-11,2026,10,15.4394,74.9872,Karnataka,Sou
 Spathodea campanulata,407989836,2026-10-13,2026,10,12.9082,77.6672,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,408195754,2026-10-13,2026,10,18.546,73.806,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,408211103,2026-10-12,2026,10,23.7335,92.6679,Mizoram,Northeast,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,408255185,2026-10-14,2026,10,12.8464,77.7761,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,408255185,2026-10-14,2026,10,12.8464,77.7761,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,408465028,2026-10-15,2026,10,18.7391,73.8112,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,408538851,2026-10-15,2026,10,12.8462,77.7757,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,408623588,2026-10-15,2026,10,12.9939,77.6821,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,408636178,2026-10-16,2026,10,12.8464,77.776,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,408636178,2026-10-16,2026,10,12.8464,77.776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,408928359,2026-10-17,2026,10,11.0802,76.7113,Kerala,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,409072089,2026-10-18,2026,10,13.0696,77.5754,Karnataka,South,research,0,0,0,0,cc-by
 Spathodea campanulata,409347582,2026-10-19,2026,10,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -16696,7 +16756,7 @@ Spathodea campanulata,411112872,2026-10-27,2026,10,12.8465,77.7764,Karnataka,Sou
 Spathodea campanulata,411160404,2026-10-27,2026,10,12.9862,77.7576,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Spathodea campanulata,411187667,2026-10-26,2026,10,23.7336,92.668,Mizoram,Northeast,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,411354904,2026-10-28,2026,10,12.8462,77.7753,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,411484707,2026-10-29,2026,10,12.8455,77.7791,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,411484707,2026-10-29,2026,10,12.8455,77.7791,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,411703678,2026-09-30,2026,9,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,411864886,2026-10-30,2026,10,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,411985637,2026-10-22,2026,10,10.3905,79.4717,Tamil Nadu,South,research,0,1,1,0,cc-by-nc
@@ -16707,12 +16767,12 @@ Spathodea campanulata,412146142,2026-10-31,2026,10,12.93,77.4653,Karnataka,South
 Spathodea campanulata,412150207,2026-11-01,2026,11,10.5344,76.692,Kerala,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412153895,2026-11-01,2026,11,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412153952,2026-11-01,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Spathodea campanulata,412318044,2026-11-02,2026,11,12.8461,77.7758,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,412328894,2026-10-25,2026,10,12.8442,77.7754,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,412318044,2026-11-02,2026,11,12.8461,77.7758,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Spathodea campanulata,412328894,2026-10-25,2026,10,12.8442,77.7754,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,412346753,2026-11-02,2026,11,23.7336,92.6678,Mizoram,Northeast,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412377202,2026-11-02,2026,11,12.8442,77.7752,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Spathodea campanulata,412380725,2026-11-02,2026,11,12.8455,77.7787,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,412380806,2026-11-02,2026,11,12.8455,77.7789,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,412380725,2026-11-02,2026,11,12.8455,77.7787,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Spathodea campanulata,412380806,2026-11-02,2026,11,12.8455,77.7789,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,412527463,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412527799,2026-10-18,2026,10,11.4134,76.7025,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,412543824,2026-11-03,2026,11,12.8448,77.7778,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -16724,7 +16784,7 @@ Spathodea campanulata,412661478,2026-11-04,2026,11,12.8461,77.7757,Karnataka,Sou
 Spathodea campanulata,412761269,2025-12-18,2025,12,27.2863,88.228,Sikkim,Northeast,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412762233,2026-11-02,2026,11,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412768809,2026-11-04,2026,11,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
-Spathodea campanulata,412772543,2026-11-03,2026,11,12.8416,77.7748,Karnataka,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,412772543,2026-11-03,2026,11,12.8416,77.7748,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Spathodea campanulata,412774467,2026-10-28,2026,10,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412776674,2026-10-19,2026,10,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
 Spathodea campanulata,412778689,2026-11-03,2026,11,12.8432,77.777,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -16769,6 +16829,15 @@ Spathodea campanulata,419965319,2026-12-13,2026,12,13.063,77.6282,Karnataka,Sout
 Spathodea campanulata,419967246,2026-12-13,2026,12,11.7183,78.0764,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Spathodea campanulata,420003491,2026-12-13,2026,12,12.0942,76.4072,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Spathodea campanulata,420109742,2026-12-13,2026,12,17.5129,78.3941,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Spathodea campanulata,420309692,2026-12-08,2026,12,11.7374,76.6465,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Spathodea campanulata,420462317,2026-11-06,2026,11,10.9992,76.8785,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
+Spathodea campanulata,420463566,2026-12-16,2026,12,23.0394,72.4871,Gujarat,West,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,420563083,2026-12-17,2026,12,22.575,88.4617,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
+Spathodea campanulata,420577742,2026-12-17,2026,12,12.3383,76.6303,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Spathodea campanulata,420613872,2026-12-17,2026,12,11.556,76.0944,Kerala,South,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,420835862,2026-12-19,2026,12,18.5438,73.7861,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Spathodea campanulata,420840106,2026-12-19,2026,12,12.862,77.4375,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Spathodea campanulata,420976142,2026-12-20,2026,12,12.7959,78.3047,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,611555,2013-02-21,2013,2,23.4971,87.3062,West Bengal,East,research,0,1,1,0,cc-by
 Bauhinia variegata,1808840,2015-07-28,2015,7,13.0044,77.5667,Karnataka,South,needs_id,0,0,0,0,cc-by
 Bauhinia variegata,19669378,2019-01-16,2019,1,26.8925,75.8157,Rajasthan,West,casual,1,0,0,0,cc-by-nc
@@ -17159,7 +17228,7 @@ Bauhinia variegata,410932932,2026-10-25,2026,10,19.3219,73.7066,Maharashtra,West
 Bauhinia variegata,411577118,2026-10-29,2026,10,19.2262,72.9738,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,412405453,2026-11-01,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,412558975,2026-11-02,2026,11,12.8456,77.7779,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Bauhinia variegata,412606777,2026-11-03,2026,11,12.8459,77.776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia variegata,412606777,2026-11-03,2026,11,12.8459,77.776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Bauhinia variegata,412747118,2026-11-04,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,412774783,2026-10-28,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,412787920,2026-11-04,2026,11,22.1254,82.1427,Chhattisgarh,Central,casual,1,0,0,0,cc-by-nc
@@ -17175,9 +17244,13 @@ Bauhinia variegata,418391743,2026-12-03,2026,12,32.4463,75.2949,Jammu and Kashmi
 Bauhinia variegata,418880807,2026-12-06,2026,12,18.6704,73.7575,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Bauhinia variegata,418958960,2026-12-06,2026,12,18.6702,73.7574,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Bauhinia variegata,418973247,2026-12-05,2026,12,28.6976,77.4296,Uttar Pradesh,North,casual,1,0,0,0,cc-by-nc
-Bauhinia variegata,419240382,2026-12-08,2026,12,27.5452,76.5863,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
+Bauhinia variegata,419240382,2026-12-08,2026,12,27.5452,76.5863,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Bauhinia variegata,419818214,2026-12-12,2026,12,23.6413,85.15,Jharkhand,East,needs_id,0,0,0,0,cc-by-nc
 Bauhinia variegata,420037933,2021-12-05,2021,12,16.9917,73.3571,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Bauhinia variegata,420169005,2026-12-14,2026,12,17.4151,78.3401,Telangana,South,research,0,0,0,0,cc-by-nc
+Bauhinia variegata,420295700,2026-12-15,2026,12,12.8105,78.3056,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia variegata,420868850,2026-12-18,2026,12,13.0114,80.1816,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia variegata,421007842,2026-12-11,2026,12,29.408,79.0099,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Saraca asoca,1141037,2014-12-20,2014,12,22.9103,88.5765,West Bengal,East,research,0,1,1,1,cc-by
 Saraca asoca,1583116,2015-04-05,2015,4,24.4996,92.3576,Assam,Northeast,research,0,0,0,1,cc-by-nc
 Saraca asoca,1618978,2014-09-21,2014,9,13.1161,77.4359,Karnataka,South,casual,1,0,0,1,cc0
@@ -17881,6 +17954,7 @@ Saraca asoca,419251525,2026-12-08,2026,12,17.7695,73.1188,Maharashtra,West,needs
 Saraca asoca,419697994,2026-12-11,2026,12,13.023,80.2746,Tamil Nadu,South,needs_id,0,0,0,1,cc-by-nc
 Saraca asoca,419982420,2026-12-13,2026,12,10.5498,76.3984,Kerala,South,needs_id,0,0,0,1,cc-by-nc
 Saraca asoca,420005176,2026-12-13,2026,12,18.5074,73.4254,Maharashtra,West,research,0,0,0,1,cc-by-nc
+Saraca asoca,420459802,2026-12-16,2026,12,19.3,73.1822,Maharashtra,West,needs_id,0,0,0,1,cc-by-nc
 Millingtonia hortensis,21305307,2019-03-17,2019,3,18.5515,73.8217,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millingtonia hortensis,32324354,2019-09-08,2019,9,12.9585,77.7357,Karnataka,South,research,0,1,1,0,cc-by-nc
 Millingtonia hortensis,33015389,2019-09-15,2019,9,10.5503,76.2873,Kerala,South,research,0,0,0,0,cc-by
@@ -18573,6 +18647,7 @@ Millingtonia hortensis,401797852,2026-09-20,2026,9,12.9296,77.6378,Karnataka,Sou
 Millingtonia hortensis,402097177,2026-09-21,2026,9,12.9385,77.6093,Karnataka,South,research,0,1,1,0,cc-by-nc
 Millingtonia hortensis,402154219,2026-09-21,2026,9,21.1785,79.0624,Maharashtra,West,needs_id,0,1,0,0,cc-by-nc
 Millingtonia hortensis,402361913,2026-09-22,2026,9,12.9285,77.6278,Karnataka,South,research,0,1,1,0,cc-by-nc
+Millingtonia hortensis,402651857,2026-09-14,2026,9,13.0761,77.5773,Karnataka,South,needs_id,0,0,0,0,cc-by
 Millingtonia hortensis,402663666,2026-09-23,2026,9,13.0055,80.2687,Tamil Nadu,South,needs_id,0,1,0,0,cc-by-nc
 Millingtonia hortensis,402665855,2026-09-23,2026,9,17.3448,78.5367,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Millingtonia hortensis,403192211,2026-09-25,2026,9,12.9778,77.5944,Karnataka,South,research,0,1,1,0,cc-by-nc
@@ -18659,7 +18734,6 @@ Millingtonia hortensis,415099341,2026-11-13,2026,11,14.9896,74.0404,Goa,West,nee
 Millingtonia hortensis,415376859,2026-11-18,2026,11,13.1399,80.3322,Tamil Nadu,South,research,0,0,0,1,cc-by
 Millingtonia hortensis,415395255,2026-09-19,2026,9,17.6746,73.9804,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millingtonia hortensis,415395498,2026-11-18,2026,11,12.2245,79.0589,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
-Millingtonia hortensis,415566491,2026-11-19,2026,11,19.2154,72.9679,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millingtonia hortensis,415799389,2026-11-18,2026,11,12.9796,80.2642,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Millingtonia hortensis,415799664,2026-11-20,2026,11,11.9868,79.8339,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Millingtonia hortensis,415803778,2026-11-20,2026,11,17.562,78.5799,Telangana,South,casual,1,0,0,1,cc0
@@ -18688,6 +18762,12 @@ Millingtonia hortensis,419684861,2026-12-11,2026,12,11.5785,78.049,Tamil Nadu,So
 Millingtonia hortensis,419685101,2026-12-11,2026,12,13.1245,77.591,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Millingtonia hortensis,419970771,2026-12-13,2026,12,11.7189,78.0753,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Millingtonia hortensis,420124932,2026-12-14,2026,12,21.133,70.5475,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Millingtonia hortensis,420211302,2026-12-13,2026,12,13.1491,77.6919,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Millingtonia hortensis,420560211,2026-12-17,2026,12,19.344,72.8022,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Millingtonia hortensis,420592429,2026-12-17,2026,12,17.3357,78.5845,Telangana,South,research,0,0,0,0,cc-by-nc
+Millingtonia hortensis,420664193,2026-12-18,2026,12,13.1999,77.7193,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Millingtonia hortensis,420885302,2026-12-18,2026,12,12.8872,74.8483,Karnataka,South,research,0,0,0,0,cc-by-nc
+Millingtonia hortensis,421052900,2026-10-19,2026,10,17.5983,81.7135,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,2806940,2016-03-20,2016,3,13.0493,77.5928,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,8872586,2017-11-19,2017,11,13.0715,77.5796,Karnataka,South,research,0,0,0,0,cc-by
 Neolamarckia cadamba,9955744,2018-02-22,2018,2,18.9261,72.8333,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -18918,7 +18998,7 @@ Neolamarckia cadamba,189421547,2023-10-29,2023,10,20.9784,75.5601,Maharashtra,We
 Neolamarckia cadamba,190299223,2023-10-25,2023,10,13.7069,79.5935,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,190543871,2023-11-10,2023,11,22.9168,82.0655,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,192182898,2023-11-26,2023,11,23.1398,79.8786,Madhya Pradesh,Central,research,0,0,0,0,cc-by-nc
-Neolamarckia cadamba,192787125,2023-12-02,2023,12,19.2338,72.9446,Maharashtra,West,research,0,1,0,0,cc-by-nc
+Neolamarckia cadamba,192787125,2023-12-02,2023,12,19.2326,72.9553,Maharashtra,West,research,0,1,0,0,cc-by-nc
 Neolamarckia cadamba,193619687,2023-12-10,2023,12,19.3391,73.3862,Maharashtra,West,needs_id,0,1,0,1,cc-by-nc
 Neolamarckia cadamba,193800977,2013-07-17,2013,7,22.413,82.6513,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,193998897,2023-12-15,2023,12,24.6949,84.9776,Bihar,East,needs_id,0,0,0,0,cc-by-nc
@@ -19186,6 +19266,7 @@ Neolamarckia cadamba,269082700,2025-04-07,2025,4,23.157,80.0032,Madhya Pradesh,C
 Neolamarckia cadamba,269091519,2025-03-27,2025,3,11.9951,79.8234,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Neolamarckia cadamba,269253677,2025-03-30,2025,3,12.0014,79.8109,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Neolamarckia cadamba,269413471,2023-04-18,2023,4,21.2787,81.8661,Chhattisgarh,Central,casual,1,0,0,0,cc-by-nc
+Neolamarckia cadamba,269413886,2025-03-02,2025,3,22.0134,81.2209,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Neolamarckia cadamba,269936305,2025-04-11,2025,4,15.7934,74.0866,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,269939308,2025-04-12,2025,4,18.6619,73.7618,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,269939319,2025-04-12,2025,4,18.6619,73.7618,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -19896,6 +19977,9 @@ Neolamarckia cadamba,419511953,2026-12-10,2026,12,23.883,91.2625,Tripura,Northea
 Neolamarckia cadamba,419546829,2026-12-10,2026,12,17.749,73.179,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,419786609,2026-12-12,2026,12,18.5344,73.7853,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Neolamarckia cadamba,419963511,2026-12-13,2026,12,25.1498,85.4543,Bihar,East,needs_id,0,0,0,0,cc-by-nc
+Neolamarckia cadamba,420283223,2026-12-15,2026,12,19.0828,73.2989,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Neolamarckia cadamba,420461024,2025-06-10,2025,6,12.8622,77.4388,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Neolamarckia cadamba,420624679,2026-12-17,2026,12,17.3669,78.3616,Telangana,South,research,0,0,0,0,cc-by-nc
 Samanea saman,11581838,2018-04-28,2018,4,19.144,72.9636,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Samanea saman,15714139,2018-08-13,2018,8,13.086,80.2241,Tamil Nadu,South,research,0,0,0,0,cc-by
 Samanea saman,21305982,2019-03-17,2019,3,18.5528,73.8218,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
@@ -20936,7 +21020,7 @@ Samanea saman,341625815,2026-03-07,2026,3,18.5628,73.8241,Maharashtra,West,casua
 Samanea saman,341627096,2026-03-07,2026,3,18.5629,73.8242,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Samanea saman,341640302,2026-03-07,2026,3,19.1331,72.9151,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Samanea saman,342018602,2026-03-09,2026,3,12.8476,77.7751,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Samanea saman,342018603,2026-03-09,2026,3,12.8475,77.7751,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Samanea saman,342018603,2026-03-09,2026,3,12.8475,77.7751,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Samanea saman,342018633,2026-03-09,2026,3,12.8452,77.7754,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Samanea saman,342025669,2026-03-09,2026,3,17.4459,78.4975,Telangana,South,casual,1,0,0,0,cc-by
 Samanea saman,342027680,2026-03-09,2026,3,12.8453,77.7769,Karnataka,South,needs_id,0,1,1,0,cc-by-nc
@@ -21223,7 +21307,6 @@ Samanea saman,372582108,2026-06-17,2026,6,19.1048,72.8347,Maharashtra,West,needs
 Samanea saman,373112358,2026-06-19,2026,6,17.4225,78.5462,Telangana,South,needs_id,0,0,0,0,cc-by
 Samanea saman,373114062,2026-06-19,2026,6,17.4222,78.5458,Telangana,South,needs_id,0,0,0,0,cc-by
 Samanea saman,373131814,2026-06-19,2026,6,19.0979,72.9396,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Samanea saman,373471410,2026-06-20,2026,6,19.2149,72.9679,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Samanea saman,373562356,2026-06-20,2026,6,22.3836,87.9773,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Samanea saman,373828236,2026-06-14,2026,6,26.1874,91.7478,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
 Samanea saman,373833229,2026-06-21,2026,6,22.303,88.0415,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
@@ -21586,6 +21669,9 @@ Samanea saman,419701648,2026-12-11,2026,12,13.0474,80.2534,Tamil Nadu,South,need
 Samanea saman,419962027,2026-12-13,2026,12,11.7197,78.0798,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Samanea saman,419971172,2026-12-12,2026,12,10.7652,76.6577,Kerala,South,needs_id,0,0,0,0,cc-by
 Samanea saman,419985691,2026-12-13,2026,12,19.7684,72.8462,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Samanea saman,420182074,2026-10-08,2026,10,11.5844,78.0617,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Samanea saman,420858587,2026-12-19,2026,12,12.31,76.6367,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Samanea saman,420884993,2026-12-19,2026,12,18.5612,73.7952,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,2789604,2016-03-16,2016,3,13.025,77.5956,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Millettia pinnata,2801003,2016-03-19,2016,3,13.0214,77.5975,Karnataka,South,research,0,0,0,0,cc-by-nc
 Millettia pinnata,6586757,2017-05-06,2017,5,24.432,92.3307,Assam,Northeast,research,0,1,1,0,cc-by-nc
@@ -21676,6 +21762,7 @@ Millettia pinnata,62120669,2020-03-17,2020,3,11.6637,78.1587,Tamil Nadu,South,re
 Millettia pinnata,62781102,2020-10-17,2020,10,11.686,78.1754,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Millettia pinnata,64232938,2020-11-05,2020,11,12.6926,80.0222,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Millettia pinnata,64417824,2020-11-08,2020,11,12.8974,79.1356,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Millettia pinnata,64574262,2020-11-10,2020,11,22.0134,81.2207,Chhattisgarh,Central,research,0,0,0,0,cc-by
 Millettia pinnata,65526161,2020-11-24,2020,11,11.6843,78.1769,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Millettia pinnata,65886171,2020-11-29,2020,11,19.0071,73.0101,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millettia pinnata,66080212,2020-12-04,2020,12,19.1736,72.9603,Maharashtra,West,casual,1,0,0,0,cc-by-nc
@@ -21826,7 +21913,7 @@ Millettia pinnata,110069426,2022-04-01,2022,4,17.5029,78.5111,Telangana,South,re
 Millettia pinnata,110156180,2022-04-02,2022,4,19.1702,72.9624,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millettia pinnata,110164152,2022-03-08,2022,3,13.0348,77.573,Karnataka,South,needs_id,0,1,0,0,cc-by-nc
 Millettia pinnata,110164161,2022-03-08,2022,3,13.0348,77.573,Karnataka,South,research,0,1,1,0,cc-by-nc
-Millettia pinnata,110178850,2022-04-02,2022,4,19.2338,72.9446,Maharashtra,West,research,0,1,1,0,cc-by-nc
+Millettia pinnata,110178850,2022-04-02,2022,4,19.2366,72.9572,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Millettia pinnata,110268230,2022-04-02,2022,4,12.9151,77.4697,Karnataka,South,research,0,0,0,0,cc0
 Millettia pinnata,110396470,2022-04-04,2022,4,11.6859,78.1761,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Millettia pinnata,110478574,2022-03-14,2022,3,13.0348,77.573,Karnataka,South,research,0,1,1,0,cc-by-nc
@@ -24618,7 +24705,6 @@ Millettia pinnata,373470429,2026-06-20,2026,6,18.5887,73.7753,Maharashtra,West,r
 Millettia pinnata,373470556,2026-06-20,2026,6,18.5887,73.7755,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millettia pinnata,373470683,2026-06-20,2026,6,18.5887,73.7756,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millettia pinnata,373470754,2026-06-20,2026,6,18.5888,73.7756,Maharashtra,West,research,0,0,0,0,cc-by-nc
-Millettia pinnata,373471232,2026-06-20,2026,6,19.2149,72.9679,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Millettia pinnata,373477520,2026-06-20,2026,6,12.9092,77.6658,Karnataka,South,research,0,0,0,0,cc-by-nc
 Millettia pinnata,373485000,2026-06-20,2026,6,18.5892,73.7758,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Millettia pinnata,373544582,2026-06-20,2026,6,22.3592,88.0079,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
@@ -24777,7 +24863,7 @@ Millettia pinnata,385206363,2026-07-24,2026,7,20.2742,85.7795,Odisha,East,resear
 Millettia pinnata,385573027,2026-07-27,2026,7,21.2702,76.094,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,385876218,2026-07-28,2026,7,17.4239,78.5438,Telangana,South,needs_id,0,0,0,0,cc-by
 Millettia pinnata,385887460,2026-07-19,2026,7,21.2619,75.5179,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Millettia pinnata,386186719,2026-07-29,2026,7,11.0956,76.7894,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,386186719,2026-07-29,2026,7,11.0956,76.7894,Tamil Nadu,South,research,0,1,0,0,cc-by-nc
 Millettia pinnata,386215169,2026-07-29,2026,7,20.7002,77.0366,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,386222230,2026-07-29,2026,7,20.7002,77.0366,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,386222236,2026-07-29,2026,7,20.7002,77.0366,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -25367,6 +25453,21 @@ Millettia pinnata,420002988,2026-12-10,2026,12,13.365,80.3261,Tamil Nadu,South,n
 Millettia pinnata,420037529,2026-12-12,2026,12,18.5638,73.7938,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,420132849,2026-12-14,2026,12,17.7472,73.1758,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Millettia pinnata,420137526,2026-12-14,2026,12,19.0265,73.0407,Maharashtra,West,needs_id,0,1,0,0,cc-by-nc
+Millettia pinnata,420170806,2026-12-14,2026,12,17.7472,73.1757,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420211265,2026-12-13,2026,12,13.1493,77.6925,Karnataka,South,research,0,0,0,0,cc-by-nc
+Millettia pinnata,420211300,2026-12-13,2026,12,13.1491,77.6919,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420446565,2026-11-18,2026,11,17.4188,78.5302,Telangana,South,research,0,0,0,0,cc-by-nc
+Millettia pinnata,420466269,2026-12-16,2026,12,19.2705,72.9695,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420572605,2026-12-17,2026,12,11.9533,79.7608,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Millettia pinnata,420592366,2026-12-17,2026,12,17.3357,78.5844,Telangana,South,research,0,0,0,0,cc-by-nc
+Millettia pinnata,420595104,2026-12-17,2026,12,11.5775,78.0493,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420596376,2026-12-17,2026,12,11.5801,78.0506,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420861781,2026-12-19,2026,12,11.1375,76.1147,Kerala,South,casual,1,0,0,0,cc-by-nc
+Millettia pinnata,420939506,2026-12-05,2026,12,28.5255,77.4869,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420941076,2026-12-05,2026,12,28.5255,77.4869,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420941325,2026-12-05,2026,12,28.6196,77.2286,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
+Millettia pinnata,420942099,2026-12-18,2026,12,28.5155,77.3922,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
+Millettia pinnata,421013518,2026-12-17,2026,12,19.0029,73.0114,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cochlospermum religiosum,4146596,2014-02-11,2014,2,18.5206,73.8186,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Cochlospermum religiosum,19802747,2019-01-20,2019,1,18.39,73.8553,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Cochlospermum religiosum,21383997,2019-03-18,2019,3,23.6133,86.7672,West Bengal,East,casual,1,0,0,0,cc-by
@@ -25524,6 +25625,7 @@ Cochlospermum religiosum,417605409,2026-11-29,2026,11,17.5419,78.4163,Telangana,
 Cochlospermum religiosum,417605581,2026-11-29,2026,11,17.5419,78.4163,Telangana,South,needs_id,0,0,0,0,cc-by
 Cochlospermum religiosum,417656403,2021-04-09,2021,4,13.017,77.5659,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Cochlospermum religiosum,419683937,2026-12-11,2026,12,11.5771,78.0501,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Cochlospermum religiosum,420746973,2026-12-13,2026,12,17.5506,78.4125,Telangana,South,needs_id,0,1,0,0,cc-by
 Magnolia champaca,13263955,2018-06-09,2018,6,22.5704,88.3184,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,16579927,2018-09-16,2018,9,12.976,77.5944,Karnataka,South,research,0,0,0,0,cc-by-nc
 Magnolia champaca,25202872,2019-05-16,2019,5,18.7551,73.9076,Maharashtra,West,casual,1,0,0,1,cc-by-nc
@@ -26014,7 +26116,7 @@ Magnolia champaca,407174049,2026-10-02,2026,10,13.4767,77.3661,Karnataka,South,n
 Magnolia champaca,407745497,2026-10-12,2026,10,12.8516,77.6064,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,407878317,2026-10-10,2026,10,11.8654,75.3648,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,408276672,2026-10-14,2026,10,17.1755,78.2136,Telangana,South,needs_id,0,0,0,0,cc-by-nc
-Magnolia champaca,408463376,2026-10-15,2026,10,15.4931,73.916,Goa,West,needs_id,0,0,0,0,cc-by-nc
+Magnolia champaca,408463376,2026-10-15,2026,10,15.4931,73.916,Goa,West,casual,1,0,0,0,cc-by-nc
 Magnolia champaca,409641055,2026-10-20,2026,10,23.7374,92.6619,Mizoram,Northeast,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,409855345,2026-10-19,2026,10,12.8458,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,409954293,2026-10-21,2026,10,18.4479,73.8807,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -26040,6 +26142,7 @@ Magnolia champaca,418884780,2026-12-06,2026,12,12.3022,76.6755,Karnataka,South,n
 Magnolia champaca,419096074,2026-12-07,2026,12,12.8634,77.4364,Karnataka,South,research,0,0,0,0,cc-by-nc
 Magnolia champaca,419403398,2026-12-08,2026,12,19.9781,72.7781,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Magnolia champaca,419505982,2026-12-10,2026,12,12.9272,77.5779,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Magnolia champaca,420841330,2026-12-19,2026,12,19.5708,72.8309,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cassia javanica,24581440,2019-05-05,2019,5,12.9761,77.5939,Karnataka,South,needs_id,0,1,1,0,cc-by
 Cassia javanica,26140025,2019-05-22,2019,5,17.397,78.5197,Telangana,South,needs_id,0,0,0,0,cc-by
 Cassia javanica,38672260,2020-02-15,2020,2,13.6873,79.3507,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by
@@ -26202,7 +26305,6 @@ Cassia javanica,400904943,2026-08-31,2026,8,13.0083,80.2665,Tamil Nadu,South,res
 Cassia javanica,403432484,2026-09-26,2026,9,30.3387,77.9985,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Cassia javanica,404359885,2026-09-28,2026,9,19.0576,72.8877,Maharashtra,West,needs_id,0,0,0,1,cc-by-nc
 Cassia javanica,418706350,2026-12-05,2026,12,18.6684,73.759,Maharashtra,West,casual,1,0,0,0,cc-by-nc
-Cassia javanica,420034654,2026-06-08,2026,6,30.7451,76.8096,Chandigarh,North,needs_id,0,0,0,0,cc-by-nc
 Plumeria,1492307,2015-04-02,2015,4,19.0728,72.8826,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Plumeria,1530354,2015-05-23,2015,5,12.9648,77.5948,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,1545054,2015-05-23,2015,5,12.2979,76.6393,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -28273,7 +28375,7 @@ Plumeria,272959076,2025-04-25,2025,4,16.7871,74.5519,Maharashtra,West,casual,1,0
 Plumeria,272960670,2025-04-25,2025,4,16.7868,74.5519,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Plumeria,272964445,2025-04-25,2025,4,9.4615,77.5532,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,272968862,2025-04-25,2025,4,10.8332,76.134,Kerala,South,needs_id,0,1,1,0,cc-by-nc
-Plumeria,272970782,2025-04-25,2025,4,28.9264,77.0566,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Plumeria,272970782,2025-04-25,2025,4,28.9264,77.0566,Haryana,North,casual,1,0,0,0,cc-by-nc
 Plumeria,272984449,2025-04-25,2025,4,17.3662,78.4199,Telangana,South,casual,1,0,0,0,cc-by-nc
 Plumeria,272998420,2025-04-25,2025,4,17.5468,78.4577,Telangana,South,casual,1,0,0,0,cc-by-nc
 Plumeria,273004684,2025-04-25,2025,4,15.5416,73.7826,Goa,West,casual,1,0,0,0,cc-by-nc
@@ -29664,7 +29766,7 @@ Plumeria,320590017,2025-10-13,2025,10,28.5954,77.2453,NCT of Delhi,North,casual,
 Plumeria,320590275,2025-10-13,2025,10,28.5955,77.2457,NCT of Delhi,North,casual,1,1,1,0,cc-by-nc
 Plumeria,320591386,2025-10-13,2025,10,28.593,77.2212,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,320591488,2025-10-13,2025,10,28.5943,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Plumeria,320620854,2025-10-13,2025,10,28.9273,77.058,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Plumeria,320620854,2025-10-13,2025,10,28.9273,77.058,Haryana,North,casual,1,0,0,0,cc-by-nc
 Plumeria,320640030,2025-10-12,2025,10,11.8323,75.4665,Kerala,South,casual,1,0,0,0,cc-by-nc
 Plumeria,320643956,2025-10-13,2025,10,29.977,76.0692,Punjab,North,casual,1,0,0,0,cc-by-nc
 Plumeria,320787475,2025-10-14,2025,10,17.3954,78.3391,Telangana,South,casual,1,0,0,0,cc-by-nc
@@ -29865,8 +29967,11 @@ Plumeria,323951451,2025-10-30,2025,10,28.5943,77.1779,NCT of Delhi,North,casual,
 Plumeria,323952000,2025-10-30,2025,10,28.5938,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323952799,2025-10-30,2025,10,28.5941,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323952826,2025-10-30,2025,10,28.5937,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Plumeria,323952893,2025-10-30,2025,10,28.5935,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Plumeria,323952920,2025-10-30,2025,10,28.5935,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323952946,2025-10-30,2025,10,28.5944,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323952965,2025-10-30,2025,10,28.5943,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Plumeria,323953033,2025-10-30,2025,10,28.5935,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323953460,2025-10-30,2025,10,28.5941,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323953584,2025-10-30,2025,10,28.594,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,323953806,2025-10-30,2025,10,28.5959,77.1791,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -30464,7 +30569,7 @@ Plumeria,344617547,2026-03-12,2026,3,12.8432,77.7754,Karnataka,South,casual,1,0,
 Plumeria,344655478,2026-03-23,2026,3,12.278,76.6185,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Plumeria,344718958,2026-03-15,2026,3,18.5474,73.808,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Plumeria,344723226,2026-03-15,2026,3,18.5437,73.8062,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Plumeria,344882666,2026-03-24,2026,3,12.8453,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,344882666,2026-03-24,2026,3,12.8453,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,345019719,2026-03-25,2026,3,23.2036,72.5837,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,345019759,2026-03-25,2026,3,23.2022,72.5835,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,345019947,2026-03-25,2026,3,23.2011,72.5834,Gujarat,West,casual,1,0,0,0,cc-by-nc
@@ -30507,6 +30612,7 @@ Plumeria,346950450,2026-04-03,2026,4,18.7548,73.4037,Maharashtra,West,casual,1,0
 Plumeria,347196794,2026-04-03,2026,4,10.3682,77.9837,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Plumeria,347534447,2026-04-03,2026,4,10.0325,76.8664,Kerala,South,needs_id,0,0,0,0,cc-by
 Plumeria,347758141,2026-04-06,2026,4,23.0382,72.5519,Gujarat,West,casual,1,0,0,0,cc-by-nc
+Plumeria,347758209,2026-04-06,2026,4,23.0374,72.5525,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,347759163,2026-04-06,2026,4,23.0375,72.5521,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,347760164,2026-04-06,2026,4,23.0377,72.5528,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,347760353,2026-04-06,2026,4,23.0376,72.5525,Gujarat,West,casual,1,0,0,0,cc-by-nc
@@ -30565,7 +30671,6 @@ Plumeria,351040378,2026-04-19,2026,4,21.6461,69.6399,Gujarat,West,casual,1,0,0,0
 Plumeria,351066335,2026-04-19,2026,4,25.328,72.3625,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
 Plumeria,351082104,2026-04-19,2026,4,17.7491,73.2009,Maharashtra,West,casual,0,0,0,0,cc-by-nc
 Plumeria,351132966,2026-04-19,2026,4,23.6757,87.6669,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
-Plumeria,351381693,2026-04-09,2026,4,12.8436,77.7752,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Plumeria,351387165,2026-04-19,2026,4,18.5544,73.7885,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Plumeria,351690168,2025-04-29,2025,4,28.6859,77.2069,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,351703858,2026-04-21,2026,4,12.9718,77.6622,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -31169,7 +31274,6 @@ Plumeria,373143628,2026-06-19,2026,6,11.7769,76.5269,Karnataka,South,needs_id,0,
 Plumeria,373235881,2026-06-14,2026,6,28.5361,77.2062,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,373236974,2026-06-19,2026,6,22.3131,88.054,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Plumeria,373460347,2026-06-20,2026,6,12.9919,77.7973,Karnataka,South,needs_id,0,0,0,1,cc-by-nc
-Plumeria,373472548,2026-06-20,2026,6,19.215,72.9679,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Plumeria,373479338,2026-06-20,2026,6,11.9419,79.8308,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Plumeria,373510627,2020-12-12,2020,12,12.8265,77.207,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Plumeria,373599761,2026-06-06,2026,6,26.8395,75.7983,Rajasthan,West,casual,1,0,0,0,cc-by-nc
@@ -31539,6 +31643,7 @@ Plumeria,397868914,2026-09-06,2026,9,24.0021,73.2691,Gujarat,West,research,0,0,0
 Plumeria,398017129,2026-08-25,2026,8,22.455,86.9974,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Plumeria,398037260,2026-09-03,2026,9,13.1094,77.5979,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,398045167,2026-09-07,2026,9,23.0387,72.5539,Gujarat,West,casual,1,0,0,0,cc-by-nc
+Plumeria,398045210,2026-09-07,2026,9,23.0378,72.5524,Gujarat,West,casual,1,1,1,0,cc-by-nc
 Plumeria,398045664,2026-09-07,2026,9,23.0368,72.5526,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,398045711,2026-09-07,2026,9,23.0369,72.5526,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,398046118,2026-09-07,2026,9,23.0369,72.5526,Gujarat,West,casual,1,0,0,0,cc-by-nc
@@ -31681,8 +31786,6 @@ Plumeria,402955426,2026-09-23,2026,9,28.6216,77.0937,NCT of Delhi,North,casual,1
 Plumeria,402984244,2026-09-24,2026,9,18.5625,73.7727,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Plumeria,402996450,2026-09-24,2026,9,28.3655,79.4583,Uttar Pradesh,North,casual,1,0,0,0,cc-by-nc
 Plumeria,403022954,2026-09-23,2026,9,30.7038,76.7909,Chandigarh,North,casual,1,0,0,0,cc-by-nc
-Plumeria,403035129,2019-07-24,2019,7,23.6446,86.7606,West Bengal,East,casual,1,0,0,0,cc-by-nc
-Plumeria,403035223,2019-07-24,2019,7,23.6446,86.7606,West Bengal,East,casual,1,0,0,0,cc-by-nc
 Plumeria,403197858,2026-09-25,2026,9,12.9904,80.2221,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,403197862,2026-09-25,2026,9,12.9904,80.2221,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,403202902,2026-09-25,2026,9,28.5928,77.177,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -31887,7 +31990,6 @@ Plumeria,407177319,2026-10-10,2026,10,12.2978,76.6926,Karnataka,South,needs_id,0
 Plumeria,407194239,2026-10-10,2026,10,25.45,81.7828,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Plumeria,407220371,2026-10-10,2026,10,20.7487,81.6145,Chhattisgarh,Central,needs_id,0,1,1,0,cc-by-nc
 Plumeria,407222916,2026-10-10,2026,10,28.5889,77.1673,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Plumeria,407236299,2026-10-10,2026,10,23.6068,86.7692,West Bengal,East,casual,1,0,0,0,cc-by-nc
 Plumeria,407251518,2026-10-05,2026,10,19.1036,74.7317,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Plumeria,407368397,2026-10-03,2026,10,18.9695,72.8076,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Plumeria,407418670,2026-10-10,2026,10,21.5093,70.4597,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
@@ -31905,7 +32007,7 @@ Plumeria,407760307,2026-10-13,2026,10,12.8454,77.7776,Karnataka,South,casual,1,0
 Plumeria,408001559,2026-10-13,2026,10,28.5939,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,408001654,2026-10-13,2026,10,28.5942,77.1781,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,408001957,2026-10-13,2026,10,15.4919,73.9177,Goa,West,needs_id,0,0,0,0,cc-by-nc
-Plumeria,408002240,2026-10-13,2026,10,15.4917,73.9177,Goa,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,408002240,2026-10-13,2026,10,15.4917,73.9177,Goa,West,casual,1,0,0,0,cc-by-nc
 Plumeria,408007640,2026-10-13,2026,10,9.4503,76.5425,Kerala,South,research,0,0,0,0,cc-by-nc
 Plumeria,408018773,2026-10-13,2026,10,12.8449,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,408019161,2026-10-13,2026,10,11.0806,76.9867,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
@@ -31920,7 +32022,7 @@ Plumeria,408026487,2026-10-13,2026,10,11.0788,76.9895,Tamil Nadu,South,casual,1,
 Plumeria,408052936,2026-09-26,2026,9,12.8445,77.7758,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,408053230,2026-10-13,2026,10,12.845,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,408065019,2026-09-21,2026,9,12.8443,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Plumeria,408092215,2026-10-13,2026,10,12.8453,77.7776,Karnataka,South,needs_id,0,1,1,0,cc-by-nc
+Plumeria,408092215,2026-10-13,2026,10,12.8453,77.7776,Karnataka,South,casual,1,1,1,0,cc-by-nc
 Plumeria,408217688,2026-10-14,2026,10,8.1853,77.4283,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,408233938,2026-10-12,2026,10,28.5238,77.1851,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,408297693,2026-10-14,2026,10,11.077,76.9877,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
@@ -32074,7 +32176,7 @@ Plumeria,412554439,2026-10-30,2026,10,22.4467,73.4987,Gujarat,West,casual,1,0,0,
 Plumeria,412557427,2026-11-02,2026,11,12.8454,77.7776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,412559536,2026-10-13,2026,10,11.0807,76.9866,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,412559907,2026-10-13,2026,10,11.0788,76.9895,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
-Plumeria,412562264,2026-11-03,2026,11,12.8453,77.7776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,412562264,2026-11-03,2026,11,12.8453,77.7776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,412565865,2026-11-03,2026,11,11.0782,76.9868,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,412566002,2026-11-02,2026,11,11.0782,76.9868,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,412569880,2026-10-30,2026,10,19.1161,82.0743,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
@@ -32194,7 +32296,6 @@ Plumeria,419070602,2026-12-03,2026,12,20.827,81.7132,Chhattisgarh,Central,needs_
 Plumeria,419073618,2026-12-07,2026,12,13.101,77.573,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Plumeria,419118130,2026-12-07,2026,12,13.0474,80.2532,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,419121050,2026-12-07,2026,12,13.0463,80.2534,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
-Plumeria,419136535,2022-03-20,2022,3,12.8724,80.0997,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Plumeria,419224890,2026-12-08,2026,12,23.0445,72.5187,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Plumeria,419237853,2026-12-08,2026,12,28.5457,77.1682,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Plumeria,419248102,2026-12-08,2026,12,12.3029,76.6758,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -32236,6 +32337,46 @@ Plumeria,419981591,2026-03-29,2026,3,20.408,72.8343,Daman and Diu,West,needs_id,
 Plumeria,419992960,2026-12-13,2026,12,23.729,92.7406,Mizoram,Northeast,casual,1,0,0,0,cc-by-nc
 Plumeria,420005209,2026-12-13,2026,12,19.6991,72.7731,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Plumeria,420147462,2026-12-13,2026,12,19.6275,72.8659,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420165812,2026-12-14,2026,12,20.1002,72.7341,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420189593,2026-12-13,2026,12,17.5522,78.4197,Telangana,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420271070,2026-12-15,2026,12,11.126,77.9843,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420280301,2026-12-15,2026,12,19.0723,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420280401,2026-12-15,2026,12,19.0724,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420281674,2026-12-15,2026,12,19.0723,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420281680,2026-12-15,2026,12,17.4256,78.5453,Telangana,South,casual,1,0,0,0,cc-by
+Plumeria,420282198,2026-12-15,2026,12,19.0725,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420282448,2026-12-15,2026,12,19.0724,72.898,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420311982,2026-12-15,2026,12,11.578,78.049,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420329739,2026-12-15,2026,12,19.0724,72.8979,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420335383,2026-12-15,2026,12,19.0739,72.8999,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420427837,2026-12-12,2026,12,19.7002,72.7757,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420444000,2026-12-15,2026,12,19.0749,72.9002,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420459469,2026-12-16,2026,12,19.2148,73.1947,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420460177,2026-12-15,2026,12,12.8628,77.4375,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420463363,2026-12-15,2026,12,11.6569,75.9587,Kerala,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420464845,2026-12-16,2026,12,12.658,80.18,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420467839,2026-12-16,2026,12,19.6148,72.7363,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420573071,2026-12-17,2026,12,23.2186,87.876,West Bengal,East,casual,1,0,0,0,cc-by-nc
+Plumeria,420584000,2026-12-17,2026,12,17.5017,78.5434,Telangana,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420584104,2026-12-17,2026,12,17.5018,78.5428,Telangana,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420594770,2026-12-17,2026,12,11.5779,78.0497,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420596217,2026-12-17,2026,12,11.58,78.0507,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420596260,2026-12-17,2026,12,11.5803,78.0511,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420596469,2026-12-17,2026,12,16.4877,80.6941,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420596905,2026-12-17,2026,12,11.578,78.0494,Tamil Nadu,South,casual,0,0,0,0,cc-by-nc
+Plumeria,420598113,2026-12-17,2026,12,16.4878,80.6941,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420636711,2026-10-01,2026,10,21.5097,70.4586,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420714889,2026-12-18,2026,12,12.8612,77.4381,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Plumeria,420737916,2026-10-10,2026,10,28.5899,77.0595,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Plumeria,420737927,2026-10-10,2026,10,28.5898,77.0595,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Plumeria,420814155,2026-12-19,2026,12,18.962,72.802,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420827461,2026-12-16,2026,12,19.6148,72.7363,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420828940,2026-12-19,2026,12,19.0723,72.898,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,420850808,2026-12-19,2026,12,18.5938,73.9549,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Plumeria,420885099,2026-12-19,2026,12,19.2202,72.975,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,420995894,2026-12-20,2026,12,18.5653,73.9122,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Plumeria,421021706,2026-12-19,2026,12,19.0723,72.8979,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Plumeria,421028311,2026-12-20,2026,12,19.1675,73.2815,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,11756026,2018-04-03,2018,4,19.2074,72.8347,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,13108890,2018-06-04,2018,6,16.6477,82.0265,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,17152385,2018-10-03,2018,10,21.3238,81.7039,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
@@ -33336,14 +33477,25 @@ Nyctanthes arbor-tristis,418713817,2026-12-05,2026,12,20.6206,85.9078,Odisha,Eas
 Nyctanthes arbor-tristis,419094129,2026-12-07,2026,12,25.6204,76.0413,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419095434,2026-12-07,2026,12,17.7478,73.181,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419217547,2026-12-08,2026,12,23.6584,87.6887,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
-Nyctanthes arbor-tristis,419237899,2026-12-08,2026,12,28.5454,77.1683,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,419237899,2026-12-08,2026,12,28.5454,77.1683,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419543797,2026-12-10,2026,12,17.748,73.1808,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Nyctanthes arbor-tristis,419569937,2026-12-10,2026,12,13.7084,79.5941,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,419569937,2026-12-10,2026,12,13.7084,79.5941,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419582697,2022-04-06,2022,4,13.125,80.0251,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419794587,2026-12-12,2026,12,11.7186,78.0769,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419828291,2026-12-12,2026,12,25.1263,75.8258,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419854940,2026-12-12,2026,12,25.1263,75.8258,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Nyctanthes arbor-tristis,419963672,2026-12-13,2026,12,13.0538,77.6252,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420264066,2026-12-15,2026,12,19.7986,72.7615,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420310375,2026-12-15,2026,12,11.126,77.9844,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420315547,2026-12-15,2026,12,19.6979,72.7145,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420347931,2026-12-15,2026,12,19.072,72.897,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420449902,2026-12-15,2026,12,28.4821,77.1116,NCT of Delhi,North,needs_id,0,0,0,0,cc-by
+Nyctanthes arbor-tristis,420560984,2026-12-17,2026,12,19.7102,72.7612,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420560990,2026-12-17,2026,12,19.7092,72.761,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420814585,2026-12-19,2026,12,18.5899,73.9543,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420879301,2026-12-19,2026,12,26.747,83.3806,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,420972473,2026-12-20,2026,12,15.1731,73.9462,Goa,West,research,0,0,0,0,cc-by-nc
+Nyctanthes arbor-tristis,421025750,2026-12-19,2026,12,28.5797,77.2496,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,268832,2011-09-20,2011,9,30.3165,78.0322,Uttarakhand,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,1473632,2015-05-03,2015,5,28.5531,77.1916,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Azadirachta indica,1473683,2015-05-03,2015,5,28.5531,77.1916,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
@@ -36685,6 +36837,7 @@ Azadirachta indica,323771031,2025-10-29,2025,10,28.5932,77.1783,NCT of Delhi,Nor
 Azadirachta indica,323772604,2025-10-29,2025,10,28.5944,77.1782,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323773141,2025-10-29,2025,10,28.5947,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323773502,2025-10-29,2025,10,28.5948,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323775492,2025-10-29,2025,10,28.5941,77.1779,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323776008,2025-10-29,2025,10,28.5944,77.1773,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323776305,2025-10-29,2025,10,28.5938,77.1782,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,323776536,2025-10-29,2025,10,28.5964,77.1774,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -36796,13 +36949,16 @@ Azadirachta indica,323951588,2025-10-30,2025,10,28.5943,77.1785,NCT of Delhi,Nor
 Azadirachta indica,323952125,2025-10-30,2025,10,28.5939,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323952374,2025-10-30,2025,10,28.5957,77.1775,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323952461,2025-10-30,2025,10,28.5952,77.1795,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323952744,2025-10-30,2025,10,28.5936,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323952781,2025-10-30,2025,10,28.594,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323953324,2025-10-30,2025,10,28.5941,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323953457,2025-10-30,2025,10,28.5939,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323953490,2025-10-30,2025,10,28.5939,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323953745,2025-10-30,2025,10,28.5936,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323953892,2025-09-23,2025,9,28.5353,77.2276,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Azadirachta indica,323954043,2025-10-30,2025,10,28.5948,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323954265,2025-10-30,2025,10,28.594,77.1782,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323954275,2025-10-30,2025,10,28.5948,77.1785,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323954423,2025-10-30,2025,10,28.5949,77.1785,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323955648,2025-10-30,2025,10,28.5949,77.1782,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323955717,2025-10-30,2025,10,28.5944,77.1785,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -36894,6 +37050,8 @@ Azadirachta indica,323979730,2025-10-30,2025,10,28.5941,77.1783,NCT of Delhi,Nor
 Azadirachta indica,323979863,2025-10-30,2025,10,28.5942,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323985481,2025-04-11,2025,4,28.5946,77.1786,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323990564,2025-10-30,2025,10,28.5944,77.1782,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323991641,2025-10-30,2025,10,28.5943,77.178,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,323991956,2025-10-30,2025,10,28.5947,77.1788,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323992127,2025-10-30,2025,10,28.6713,77.1416,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Azadirachta indica,323993023,2025-10-30,2025,10,28.594,77.1781,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,323994228,2025-10-30,2025,10,28.5949,77.1788,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -36919,6 +37077,7 @@ Azadirachta indica,324107525,2025-10-31,2025,10,28.594,77.1773,NCT of Delhi,Nort
 Azadirachta indica,324107536,2025-10-31,2025,10,28.5941,77.1773,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324109292,2025-04-16,2025,4,28.5943,77.1781,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324109366,2025-10-31,2025,10,28.5938,77.1783,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,324109619,2025-10-31,2025,10,28.5939,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324109959,2025-10-31,2025,10,28.5942,77.1779,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324109974,2025-10-31,2025,10,28.5939,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324110146,2025-10-31,2025,10,28.5937,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -37030,6 +37189,7 @@ Azadirachta indica,324298340,2025-11-01,2025,11,28.6947,77.208,NCT of Delhi,Nort
 Azadirachta indica,324298643,2025-11-01,2025,11,28.6946,77.2082,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Azadirachta indica,324299288,2025-11-01,2025,11,28.695,77.2079,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324300299,2025-11-01,2025,11,28.594,77.1778,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,324304708,2025-11-01,2025,11,28.5949,77.1784,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324329511,2025-10-30,2025,10,28.5938,77.1773,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,324342435,2025-10-29,2025,10,28.6961,77.1139,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Azadirachta indica,324343069,2025-10-30,2025,10,29.6127,77.1355,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
@@ -38264,7 +38424,6 @@ Azadirachta indica,374284130,2026-06-22,2026,6,19.9621,73.7781,Maharashtra,West,
 Azadirachta indica,374291403,2026-06-22,2026,6,22.4478,87.9858,West Bengal,East,research,0,0,0,0,cc-by-nc
 Azadirachta indica,374294992,2026-06-22,2026,6,22.3165,87.9592,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,374305010,2026-06-20,2026,6,8.5198,78.0207,Tamil Nadu,South,research,0,0,0,0,cc-by
-Azadirachta indica,374324807,2026-06-22,2026,6,19.221,73.0878,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Azadirachta indica,374475595,2026-06-04,2026,6,18.1374,79.2091,Telangana,South,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,374504886,2026-06-23,2026,6,22.3137,87.983,West Bengal,East,research,0,0,0,0,cc-by-nc
 Azadirachta indica,374552307,2026-06-22,2026,6,22.3137,87.9827,West Bengal,East,research,0,0,0,0,cc-by-nc
@@ -39083,7 +39242,7 @@ Azadirachta indica,418692289,2026-12-05,2026,12,18.6704,73.7581,Maharashtra,West
 Azadirachta indica,418692984,2026-12-05,2026,12,18.6704,73.7581,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,418693410,2026-12-05,2026,12,18.6704,73.758,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,418705665,2026-12-05,2026,12,18.6683,73.7591,Maharashtra,West,casual,1,0,0,0,cc-by-nc
-Azadirachta indica,418707319,2026-12-05,2026,12,16.4879,80.6936,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,418707319,2026-12-05,2026,12,16.4879,80.6936,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
 Azadirachta indica,418776894,2026-12-04,2026,12,17.4146,78.4125,Telangana,South,research,0,0,0,0,cc-by-nc
 Azadirachta indica,418865903,2026-12-06,2026,12,12.798,78.3026,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,418894741,2026-12-06,2026,12,18.5514,73.8103,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -39118,6 +39277,28 @@ Azadirachta indica,420002763,2026-12-07,2026,12,17.1446,82.3812,Andhra Pradesh,S
 Azadirachta indica,420041949,2026-12-13,2026,12,20.1573,72.7942,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,420129689,2026-12-13,2026,12,19.7685,72.853,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Azadirachta indica,420150552,2026-12-14,2026,12,11.0962,77.3715,Tamil Nadu,South,casual,1,0,0,0,cc-by
+Azadirachta indica,420170999,2026-12-14,2026,12,17.7473,73.1759,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420211272,2026-12-13,2026,12,13.1494,77.692,Karnataka,South,research,0,0,0,0,cc-by-nc
+Azadirachta indica,420274009,2026-12-15,2026,12,19.0737,72.8994,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420274159,2026-12-15,2026,12,19.0737,72.8994,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420274190,2026-12-15,2026,12,19.0737,72.8994,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,420274449,2026-12-15,2026,12,19.0737,72.8994,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420275818,2026-12-15,2026,12,19.0737,72.8995,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420277353,2026-12-15,2026,12,19.0737,72.8994,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420277497,2026-12-15,2026,12,19.0737,72.8995,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,420283291,2026-12-15,2026,12,19.0828,73.2989,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,420304702,2026-12-15,2026,12,19.2922,73.2029,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420311729,2026-12-15,2026,12,9.8888,78.1007,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,420329394,2026-12-15,2026,12,19.0737,72.8993,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420482805,2026-12-16,2026,12,28.9704,77.7366,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
+Azadirachta indica,420570851,2026-12-17,2026,12,15.2938,76.484,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420571426,2026-12-17,2026,12,11.9523,79.76,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420592480,2026-12-17,2026,12,16.4878,80.6941,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
+Azadirachta indica,420593915,2026-12-17,2026,12,11.578,78.0494,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420594895,2026-12-17,2026,12,11.5786,78.0491,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420595560,2026-12-17,2026,12,11.5772,78.0495,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Azadirachta indica,420840027,2026-12-19,2026,12,12.862,77.4375,Karnataka,South,research,0,0,0,0,cc-by-nc
+Azadirachta indica,420864049,2026-12-19,2026,12,19.6148,72.7363,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,1423124,2015-04-25,2015,4,23.4996,87.3054,West Bengal,East,research,0,0,0,0,cc-by
 Mangifera indica,1530339,2015-05-23,2015,5,12.965,77.5951,Karnataka,South,casual,1,1,1,0,cc-by-nc
 Mangifera indica,1554918,2015-05-28,2015,5,13.0198,80.1988,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
@@ -39246,6 +39427,7 @@ Mangifera indica,64178612,2020-11-04,2020,11,23.5409,88.6614,West Bengal,East,re
 Mangifera indica,64352125,2020-11-07,2020,11,23.3369,77.7819,Madhya Pradesh,Central,casual,1,0,0,0,cc-by-nc
 Mangifera indica,64515458,2020-11-09,2020,11,11.0247,75.8608,Kerala,South,research,0,0,0,0,cc-by-nc
 Mangifera indica,64523850,2020-11-09,2020,11,11.2548,75.788,Kerala,South,research,0,0,0,0,cc-by-nc
+Mangifera indica,64573991,2020-11-09,2020,11,22.0134,81.2207,Chhattisgarh,Central,research,0,0,0,0,cc-by
 Mangifera indica,64585472,2020-10-23,2020,10,13.0678,77.5783,Karnataka,South,research,0,0,0,0,cc-by
 Mangifera indica,64588996,2020-11-10,2020,11,9.5944,76.5067,Kerala,South,research,0,0,0,0,cc-by-nc
 Mangifera indica,64614279,2020-11-09,2020,11,28.367,79.4304,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
@@ -42624,7 +42806,7 @@ Mangifera indica,398050743,2026-09-07,2026,9,22.9397,88.7769,West Bengal,East,ne
 Mangifera indica,398354775,2026-09-08,2026,9,13.9552,76.6331,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,398364827,2026-09-08,2026,9,23.9138,91.321,Tripura,Northeast,casual,1,1,0,0,cc-by-nc
 Mangifera indica,398364829,2026-09-08,2026,9,23.9138,91.3206,Tripura,Northeast,casual,1,0,0,0,cc-by-nc
-Mangifera indica,398904352,2026-09-10,2026,9,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,398904352,2026-09-10,2026,9,12.8465,77.7764,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Mangifera indica,398924131,2026-09-09,2026,9,12.8157,74.9216,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,398945793,2026-09-10,2026,9,16.7007,81.0563,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Mangifera indica,398946711,2026-09-10,2026,9,23.9133,91.3191,Tripura,Northeast,research,0,0,0,0,cc-by-nc
@@ -42751,7 +42933,7 @@ Mangifera indica,407773047,2026-10-12,2026,10,15.4919,73.916,Goa,West,needs_id,0
 Mangifera indica,407877531,2026-10-10,2026,10,11.8672,75.3681,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,407962550,2026-10-04,2026,10,12.6163,79.7554,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,408013023,2026-10-13,2026,10,15.4917,73.917,Goa,West,needs_id,0,0,0,0,cc-by-nc
-Mangifera indica,408020185,2026-10-13,2026,10,15.4917,73.917,Goa,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,408020185,2026-10-13,2026,10,15.4917,73.917,Goa,West,casual,1,0,0,0,cc-by-nc
 Mangifera indica,408020344,2026-10-13,2026,10,12.8453,77.7781,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,408022965,2026-10-13,2026,10,15.4943,73.9182,Goa,West,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,408023769,2026-10-13,2026,10,11.0802,76.9867,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
@@ -42813,6 +42995,7 @@ Mangifera indica,410823291,2026-10-11,2026,10,18.519,73.7799,Maharashtra,West,ne
 Mangifera indica,410824006,2026-10-11,2026,10,18.5186,73.7802,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,410825411,2026-10-11,2026,10,18.5187,73.7803,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,410891656,2026-10-26,2026,10,20.076,73.8017,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,410950418,2026-10-26,2026,10,12.8221,78.2941,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,410954404,2026-10-26,2026,10,10.7114,77.5164,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,411093195,2026-10-26,2026,10,23.7335,92.6679,Mizoram,Northeast,casual,1,0,0,0,cc-by-nc
 Mangifera indica,411110639,2026-10-27,2026,10,30.1335,77.2893,Haryana,North,needs_id,0,0,0,0,cc-by-nc
@@ -42850,10 +43033,13 @@ Mangifera indica,411944123,2026-10-31,2026,10,28.5891,77.1677,NCT of Delhi,North
 Mangifera indica,412103107,2026-11-01,2026,11,10.4307,77.3785,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,412104169,2026-10-28,2026,10,12.8041,78.3037,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
 Mangifera indica,412104248,2026-10-28,2026,10,12.8041,78.3037,Andhra Pradesh,South,research,0,0,0,0,cc-by-nc
+Mangifera indica,412104295,2026-10-28,2026,10,12.8041,78.3037,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,412152484,2026-11-01,2026,11,19.0727,82.017,Chhattisgarh,Central,casual,1,0,0,0,cc-by-nc
 Mangifera indica,412331313,2026-11-02,2026,11,19.0239,72.8499,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Mangifera indica,412348981,2026-10-13,2026,10,11.0809,76.99,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,412360129,2026-10-03,2026,10,10.6086,76.476,Kerala,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,412363552,2026-10-28,2026,10,12.8043,78.3033,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,412363581,2026-10-28,2026,10,12.8041,78.3039,Andhra Pradesh,South,needs_id,0,1,0,0,cc-by-nc
 Mangifera indica,412368571,2026-10-30,2026,10,19.0861,82.0188,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,412372411,2026-11-02,2026,11,19.0966,82.0242,Chhattisgarh,Central,research,0,1,0,0,cc-by-nc
 Mangifera indica,412527108,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -42945,7 +43131,28 @@ Mangifera indica,419813259,2026-12-12,2026,12,11.718,78.078,Tamil Nadu,South,nee
 Mangifera indica,420002188,2026-12-03,2026,12,13.0517,77.8153,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,420002653,2026-12-07,2026,12,17.146,82.3827,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Mangifera indica,420002841,2026-12-08,2026,12,17.1574,82.3925,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
-Mangifera indica,420021029,2026-12-13,2026,12,19.6971,72.7125,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420021029,2026-12-13,2026,12,19.6971,72.7125,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Mangifera indica,420171667,2026-12-14,2026,12,12.9714,80.2249,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420172720,2026-12-14,2026,12,11.5789,78.0458,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420190254,2026-12-12,2026,12,19.2746,72.921,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420279849,2026-12-15,2026,12,19.0727,72.8984,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420279926,2026-12-15,2026,12,19.0727,72.8985,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420280043,2026-12-15,2026,12,19.0727,72.8985,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420280100,2026-12-15,2026,12,19.0727,72.8984,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Mangifera indica,420280106,2026-12-15,2026,12,19.0727,72.8984,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420280175,2026-12-15,2026,12,19.0728,72.8999,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420280278,2026-12-15,2026,12,19.0728,72.8985,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420291214,2026-12-15,2026,12,19.0729,72.9007,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420329671,2026-12-15,2026,12,19.0727,72.8983,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420334770,2026-12-15,2026,12,19.0747,72.8999,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420436236,2026-12-16,2026,12,12.6578,80.1799,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420462960,2026-12-16,2026,12,16.4877,80.694,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
+Mangifera indica,420467030,2026-12-16,2026,12,19.677,72.8754,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420580291,2026-12-17,2026,12,19.1038,74.7417,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Mangifera indica,420690541,2026-12-18,2026,12,18.6538,73.8902,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420710184,2026-12-18,2026,12,12.8628,77.4372,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420840770,2026-12-19,2026,12,12.8628,77.4367,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Mangifera indica,420846386,2026-12-19,2026,12,19.0885,73.3003,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Handroanthus impetiginosus,30352783,2017-12-29,2017,12,12.9507,77.5848,Karnataka,South,casual,1,0,0,0,cc-by
 Handroanthus impetiginosus,37189714,2019-12-29,2019,12,12.9138,77.6757,Karnataka,South,casual,1,1,1,0,cc-by
 Handroanthus impetiginosus,37287445,2020-01-04,2020,1,13.02,77.6471,Karnataka,South,casual,1,0,0,1,cc-by-nc
@@ -43019,6 +43226,7 @@ Handroanthus impetiginosus,418395311,2026-12-03,2026,12,12.8627,77.4365,Karnatak
 Handroanthus impetiginosus,418555663,2026-12-04,2026,12,12.9495,77.5864,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Handroanthus impetiginosus,418857767,2026-12-06,2026,12,12.9787,77.5919,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Handroanthus impetiginosus,419970939,2026-12-13,2026,12,12.9494,77.5847,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Handroanthus impetiginosus,420709526,2026-12-07,2026,12,12.8627,77.4366,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,29494002,2010-01-01,2010,1,13.0219,77.5671,Karnataka,South,casual,1,1,1,0,cc-by
 Ceiba speciosa,30752948,2019-08-13,2019,8,23.0373,72.5518,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,36861268,2019-06-30,2019,6,13.0176,77.5671,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -43160,16 +43368,16 @@ Ceiba speciosa,330669656,2025-12-14,2025,12,28.5632,77.2265,NCT of Delhi,North,r
 Ceiba speciosa,335920488,2026-01-24,2026,1,28.6803,77.2248,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,337868157,2026-02-08,2026,2,28.4499,76.913,Haryana,North,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,340937434,2026-02-22,2026,2,12.8464,77.777,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,341853131,2026-03-07,2026,3,12.8453,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,341853131,2026-03-07,2026,3,12.8453,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,342230246,2026-03-04,2026,3,12.8453,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,343142009,2026-03-12,2026,3,12.8453,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,343142009,2026-03-12,2026,3,12.8453,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,343603762,2026-03-18,2026,3,19.1727,72.96,Maharashtra,West,casual,1,1,0,0,cc-by-nc
 Ceiba speciosa,345843964,2026-03-29,2026,3,12.9756,77.589,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,346560747,2026-04-01,2026,4,18.6451,73.8113,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,349719319,2026-04-13,2026,4,12.8456,77.7782,Karnataka,South,research,0,1,1,0,cc-by-nc
-Ceiba speciosa,351143475,2026-04-16,2026,4,12.846,77.7769,Karnataka,South,needs_id,0,1,1,0,cc-by-nc
+Ceiba speciosa,349719319,2026-04-13,2026,4,12.8456,77.7782,Karnataka,South,casual,1,1,1,0,cc-by-nc
+Ceiba speciosa,351143475,2026-04-16,2026,4,12.846,77.7769,Karnataka,South,casual,1,1,1,0,cc-by-nc
 Ceiba speciosa,351815409,2026-04-22,2026,4,13.1995,77.7187,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,351955102,2025-09-14,2025,9,12.8463,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,351955102,2025-09-14,2025,9,12.8463,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,353407510,2026-04-25,2026,4,28.5892,77.1676,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,375838988,2026-06-27,2026,6,17.4354,78.2984,Telangana,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,375885083,2026-06-27,2026,6,17.4353,78.2985,Telangana,South,casual,1,0,0,0,cc-by-nc
@@ -43177,13 +43385,13 @@ Ceiba speciosa,377447917,2018-10-01,2018,10,28.5918,77.2465,NCT of Delhi,North,n
 Ceiba speciosa,388144235,2026-08-04,2026,8,13.0679,80.2485,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,389370120,2026-08-08,2026,8,13.0175,77.5673,Karnataka,South,research,0,1,1,0,cc-by-nc
 Ceiba speciosa,392849955,2026-08-20,2026,8,12.8465,77.7764,Karnataka,South,research,0,1,1,0,cc-by-nc
-Ceiba speciosa,394565592,2026-08-26,2026,8,12.8465,77.777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,394565592,2026-08-26,2026,8,12.8465,77.777,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,394666433,2026-08-22,2026,8,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,395397516,2026-08-29,2026,8,12.9747,77.5912,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,395838655,2026-07-05,2026,7,30.3423,77.9949,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,397982974,2024-10-26,2024,10,28.5907,77.2186,NCT of Delhi,North,research,0,0,0,0,cc-by-nc
 Ceiba speciosa,398890814,2026-09-10,2026,9,13.199,77.7183,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,399327439,2026-09-11,2026,9,12.846,77.778,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,399327439,2026-09-11,2026,9,12.846,77.778,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,404950698,2026-09-30,2026,9,17.429,78.3765,Telangana,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,406508302,2026-10-07,2026,10,19.1012,74.7329,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,406712456,2026-10-08,2026,10,19.101,74.733,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -43197,18 +43405,18 @@ Ceiba speciosa,407207086,2026-10-10,2026,10,12.9443,77.585,Karnataka,South,needs
 Ceiba speciosa,408828002,2026-09-26,2026,9,12.8465,77.7764,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,408878911,2026-10-13,2026,10,28.5578,77.1626,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,409368034,2026-10-16,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,409806061,2026-10-19,2026,10,12.8461,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,409806061,2026-10-19,2026,10,12.8461,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,410041383,2026-09-26,2026,9,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,410227449,2026-10-23,2026,10,12.846,77.7774,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,410227449,2026-10-23,2026,10,12.846,77.7774,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,410480101,2026-10-24,2026,10,28.5134,77.1975,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,411155476,2026-10-20,2026,10,12.8465,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,411155476,2026-10-20,2026,10,12.8465,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,411313877,2026-10-19,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,411372374,2026-10-28,2026,10,12.8457,77.7777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,411372374,2026-10-28,2026,10,12.8457,77.7777,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,411509222,2026-10-29,2026,10,30.7344,76.757,Chandigarh,North,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,411588087,2026-10-29,2026,10,12.846,77.7782,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,411730543,2026-10-30,2026,10,12.8459,77.778,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,411746510,2026-10-30,2026,10,12.8453,77.7779,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,411871086,2026-10-31,2026,10,12.8464,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,411588087,2026-10-29,2026,10,12.846,77.7782,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,411730543,2026-10-30,2026,10,12.8459,77.778,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,411746510,2026-10-30,2026,10,12.8453,77.7779,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,411871086,2026-10-31,2026,10,12.8464,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,411908877,2026-10-31,2026,10,28.5905,77.2319,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,411943124,2026-10-31,2026,10,28.5893,77.1676,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,411943202,2026-10-31,2026,10,28.5892,77.1676,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -43218,22 +43426,22 @@ Ceiba speciosa,411959601,2026-08-08,2026,8,12.2916,76.6394,Karnataka,South,needs
 Ceiba speciosa,411959605,2026-08-08,2026,8,12.3674,76.6737,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,412113250,2026-10-31,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,412164070,2026-11-01,2026,11,12.8465,77.7764,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,412205493,2026-11-01,2026,11,12.8467,77.7768,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412212974,2026-11-01,2026,11,12.8466,77.7768,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412434746,2026-10-24,2026,10,12.8428,77.7754,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,412205493,2026-11-01,2026,11,12.8467,77.7768,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412212974,2026-11-01,2026,11,12.8466,77.7768,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412434746,2026-10-24,2026,10,12.8428,77.7754,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,412438324,2026-11-02,2026,11,28.5944,77.1779,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,412441545,2026-10-25,2026,10,12.8461,77.7773,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412458049,2026-10-04,2026,10,12.846,77.7776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,412441545,2026-10-25,2026,10,12.8461,77.7773,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412458049,2026-10-04,2026,10,12.846,77.7776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,412545236,2026-11-03,2026,11,12.8452,77.7777,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Ceiba speciosa,412556169,2026-11-03,2026,11,12.8445,77.776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412559354,2026-10-25,2026,10,12.8463,77.7766,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412580387,2026-09-21,2026,9,12.8456,77.776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412588073,2026-11-03,2026,11,12.8464,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,412556169,2026-11-03,2026,11,12.8445,77.776,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412559354,2026-10-25,2026,10,12.8463,77.7766,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412580387,2026-09-21,2026,9,12.8456,77.776,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412588073,2026-11-03,2026,11,12.8464,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,412598364,2026-11-03,2026,11,12.8463,77.7779,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,412598568,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412763531,2026-10-24,2026,10,12.8458,77.778,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba speciosa,412783594,2026-10-26,2026,10,12.8454,77.7763,Karnataka,South,research,0,0,0,0,cc-by-nc
-Ceiba speciosa,412785163,2026-11-02,2026,11,12.8456,77.7781,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba speciosa,412763531,2026-10-24,2026,10,12.8458,77.778,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412783594,2026-10-26,2026,10,12.8454,77.7763,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba speciosa,412785163,2026-11-02,2026,11,12.8456,77.7781,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,412804109,2026-10-31,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,413177043,2026-11-06,2026,11,28.5982,77.3174,Uttar Pradesh,North,needs_id,0,1,1,0,cc-by-nc
 Ceiba speciosa,414644424,2026-11-14,2026,11,28.6234,77.2315,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
@@ -43252,6 +43460,7 @@ Ceiba speciosa,418717347,2026-12-05,2026,12,28.591,77.1932,NCT of Delhi,North,ne
 Ceiba speciosa,419172332,2023-07-16,2023,7,13.017,77.5659,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba speciosa,419397774,2026-12-09,2026,12,32.7266,74.857,Jammu and Kashmir,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba speciosa,419970106,2026-12-12,2026,12,10.7705,76.3382,Kerala,South,needs_id,0,0,0,0,cc-by
+Ceiba speciosa,420200384,2026-11-22,2026,11,28.3996,77.0525,Haryana,North,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,10566117,2018-03-31,2018,3,30.236,78.8062,Uttarakhand,North,research,0,0,0,0,cc-by-nc
 Bauhinia purpurea,15666549,2018-08-19,2018,8,13.064,77.5597,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,18963850,2018-12-11,2018,12,23.0372,72.5521,Gujarat,West,needs_id,0,1,1,0,cc-by-nc
@@ -43340,7 +43549,7 @@ Bauhinia purpurea,104743053,2022-01-11,2022,1,25.2382,75.8329,Rajasthan,West,res
 Bauhinia purpurea,104970711,2022-01-15,2022,1,18.2891,73.1358,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Bauhinia purpurea,106482825,2022-02-10,2022,2,19.1726,72.96,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Bauhinia purpurea,106486085,2022-01-21,2022,1,28.6867,77.2218,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
-Bauhinia purpurea,106599024,2022-02-12,2022,2,19.2338,72.9446,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
+Bauhinia purpurea,106599024,2022-02-12,2022,2,19.2366,72.9572,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
 Bauhinia purpurea,108008283,2022-03-06,2022,3,10.3021,76.4274,Kerala,South,needs_id,0,1,1,0,cc-by-nc
 Bauhinia purpurea,109218705,2021-11-19,2021,11,18.7012,73.3886,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Bauhinia purpurea,113731524,2010-03-24,2010,3,26.2981,73.0172,Rajasthan,West,casual,1,0,0,0,cc-by
@@ -43710,6 +43919,7 @@ Bauhinia purpurea,266222534,2025-03-21,2025,3,12.95,77.6424,Karnataka,South,casu
 Bauhinia purpurea,266497030,2025-03-23,2025,3,13.7474,79.6023,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,266510635,2025-03-23,2025,3,18.9543,72.8046,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Bauhinia purpurea,266528621,2025-03-21,2025,3,9.9184,76.7177,Kerala,South,needs_id,0,0,0,0,cc-by
+Bauhinia purpurea,266891356,2025-03-25,2025,3,13.0743,77.5823,Karnataka,South,needs_id,0,0,0,0,cc-by
 Bauhinia purpurea,267660580,2025-03-30,2025,3,25.023,85.3743,Bihar,East,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,268019721,2025-04-01,2025,4,31.6591,74.8788,Punjab,North,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,268181698,2025-04-02,2025,4,25.3795,83.0235,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
@@ -44367,7 +44577,7 @@ Bauhinia purpurea,412182232,2026-09-21,2026,9,10.5303,76.3473,Kerala,South,needs
 Bauhinia purpurea,412358663,2026-11-02,2026,11,20.4066,74.3128,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
 Bauhinia purpurea,412363734,2026-11-02,2026,11,12.8453,77.7765,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,412402780,2026-11-02,2026,11,11.8678,75.3754,Kerala,South,needs_id,0,0,0,0,cc-by-nc
-Bauhinia purpurea,412458863,2026-09-30,2026,9,12.8461,77.7775,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,412458863,2026-09-30,2026,9,12.8461,77.7775,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Bauhinia purpurea,412539842,2026-10-28,2026,10,12.0386,75.3778,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,412548926,2026-10-23,2026,10,12.845,77.7768,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Bauhinia purpurea,412604964,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -44430,7 +44640,7 @@ Bauhinia purpurea,418685411,2026-12-05,2026,12,17.4404,78.5066,Telangana,South,n
 Bauhinia purpurea,418687430,2026-12-05,2026,12,18.4951,73.8222,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,418705789,2026-12-04,2026,12,10.797,79.1262,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Bauhinia purpurea,418707395,2026-12-05,2026,12,26.1547,91.661,Assam,Northeast,research,0,1,1,0,cc-by-nc
-Bauhinia purpurea,418856667,2026-12-06,2026,12,25.3852,81.8784,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,418856667,2026-12-06,2026,12,25.3852,81.8784,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
 Bauhinia purpurea,418878955,2026-12-06,2026,12,18.6704,73.7575,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Bauhinia purpurea,419040926,2026-12-07,2026,12,11.7373,76.6462,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419129121,2026-11-29,2026,11,26.7808,91.7497,Assam,Northeast,needs_id,0,0,0,0,cc-by-nc
@@ -44440,13 +44650,22 @@ Bauhinia purpurea,419575805,2026-12-09,2026,12,13.0463,80.2534,Tamil Nadu,South,
 Bauhinia purpurea,419682371,2026-12-11,2026,12,11.5764,78.0496,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419694323,2026-12-11,2026,12,13.0473,80.2534,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419719127,2026-12-11,2026,12,20.3511,85.1829,Odisha,East,needs_id,0,0,0,0,cc-by-nc
-Bauhinia purpurea,419822872,2026-12-12,2026,12,19.4165,72.9014,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419828635,2026-12-12,2026,12,23.0127,72.4448,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419857627,2026-12-12,2026,12,21.509,70.4599,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,419936873,2026-12-13,2026,12,19.2636,72.795,Maharashtra,West,needs_id,0,0,0,0,cc-by
 Bauhinia purpurea,419970550,2026-12-13,2026,12,26.8354,75.6922,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia purpurea,420014514,2026-12-06,2026,12,19.076,73.0588,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
-Bauhinia purpurea,420131180,2026-12-14,2026,12,11.7225,78.078,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Bauhinia purpurea,420131180,2026-12-14,2026,12,11.7226,78.078,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Bauhinia purpurea,420185669,2026-11-20,2026,11,18.5021,73.8134,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420278505,2026-12-15,2026,12,19.8082,72.7718,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420462495,2026-11-06,2026,11,10.9992,76.8789,Tamil Nadu,South,casual,1,0,0,0,cc-by
+Bauhinia purpurea,420465603,2026-12-16,2026,12,18.9442,72.8338,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420572511,2026-12-17,2026,12,11.9533,79.7608,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420709955,2026-12-18,2026,12,12.8628,77.4363,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420716531,2026-12-18,2026,12,22.5259,88.3527,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420827110,2026-12-19,2026,12,18.6704,73.7601,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,420941034,2026-12-05,2026,12,28.5239,77.4894,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Bauhinia purpurea,421033976,2026-12-20,2026,12,13.1617,77.4673,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Bauhinia × blakeana,18974488,2018-12-11,2018,12,23.036,72.5512,Gujarat,West,casual,1,1,1,0,cc-by-nc
 Bauhinia × blakeana,20336464,2019-02-14,2019,2,19.0705,73.068,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Bauhinia × blakeana,23723178,2018-12-27,2018,12,17.1508,79.5774,Telangana,South,casual,1,1,1,0,cc-by-nc
@@ -44581,6 +44800,7 @@ Bauhinia × blakeana,417364116,2026-11-27,2026,11,9.9377,78.1293,Tamil Nadu,Sout
 Bauhinia × blakeana,417818830,2025-12-03,2025,12,19.0759,72.8776,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Bauhinia × blakeana,419405404,2026-12-08,2026,12,19.9809,72.7726,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Bauhinia × blakeana,419964142,2026-12-13,2026,12,11.7186,78.0782,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Bauhinia × blakeana,420893244,2026-12-19,2026,12,25.1273,75.826,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Gliricidia sepium,1300877,2015-03-16,2015,3,23.5366,87.2973,West Bengal,East,research,0,0,0,0,cc-by
 Gliricidia sepium,21016483,2019-01-15,2019,1,10.2604,77.1676,Kerala,South,research,0,0,0,0,cc-by-nc
 Gliricidia sepium,21129031,2019-03-07,2019,3,12.7999,77.5773,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -45369,6 +45589,7 @@ Gliricidia sepium,373963588,2026-02-15,2026,2,12.352,77.6445,Tamil Nadu,South,ne
 Gliricidia sepium,374252795,2025-03-19,2025,3,16.4073,73.9953,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
 Gliricidia sepium,374566667,2023-01-12,2023,1,17.4293,76.6777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Gliricidia sepium,376134357,2026-03-07,2026,3,11.0821,76.3703,Kerala,South,research,0,0,0,0,cc-by
+Gliricidia sepium,377223038,2026-06-22,2026,6,13.0629,80.2836,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Gliricidia sepium,378309307,2026-07-05,2026,7,12.92,77.6815,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Gliricidia sepium,378664206,2026-07-06,2026,7,23.1805,77.4836,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by-nc
 Gliricidia sepium,379560486,2026-07-09,2026,7,8.4474,76.9969,Kerala,South,research,0,0,0,0,cc-by-nc
@@ -45468,6 +45689,7 @@ Gliricidia sepium,418926384,2026-02-15,2026,2,11.3362,76.1103,Kerala,South,needs
 Gliricidia sepium,419085621,2026-12-07,2026,12,23.0447,72.5188,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Gliricidia sepium,419402770,2026-12-09,2026,12,17.7496,73.1784,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Gliricidia sepium,419519029,2026-12-10,2026,12,23.0462,72.5207,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Gliricidia sepium,420589197,2026-12-17,2026,12,11.9533,79.7608,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Cassia grandis,2806951,2016-03-20,2016,3,13.0475,77.5861,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Cassia grandis,3051757,2016-04-29,2016,4,12.9715,77.6359,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Cassia grandis,3051782,2016-04-29,2016,4,12.9711,77.636,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -45716,8 +45938,6 @@ Senna spectabilis,403197715,2026-09-23,2026,9,13.2433,77.5794,Karnataka,South,ne
 Senna spectabilis,403197808,2026-09-22,2026,9,13.2438,77.5767,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,403197827,2026-09-23,2026,9,13.2433,77.5774,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,403200194,2026-09-24,2026,9,13.2467,77.5769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Senna spectabilis,403320798,2026-05-03,2026,5,23.6271,86.8696,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
-Senna spectabilis,403321191,2026-05-03,2026,5,23.6271,86.8696,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,403487887,2026-09-26,2026,9,12.9845,77.5889,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,403822980,2026-09-27,2026,9,12.9981,77.5928,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,404939158,2026-10-01,2026,10,13.0186,77.3871,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -45749,8 +45969,10 @@ Senna spectabilis,415264666,2026-11-17,2026,11,12.8915,77.5923,Karnataka,South,n
 Senna spectabilis,418947135,2026-12-06,2026,12,11.9982,79.8087,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,419208809,2026-12-08,2026,12,12.9332,77.6253,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,419258226,2026-12-08,2026,12,17.7592,73.1816,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Senna spectabilis,419376948,2026-12-06,2026,12,13.0851,77.5698,Karnataka,South,needs_id,0,0,0,0,cc-by
 Senna spectabilis,419970994,2026-12-12,2026,12,10.0943,78.2236,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Senna spectabilis,420045973,2026-11-19,2026,11,11.882,76.0764,Kerala,South,needs_id,0,0,0,0,cc-by-nc
+Senna spectabilis,420965461,2026-12-18,2026,12,11.9467,79.7357,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,17124875,2018-10-02,2018,10,21.6805,82.3051,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,20964554,2014-12-12,2014,12,29.53,78.7747,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,29695198,2019-07-28,2019,7,12.9349,77.6269,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -45766,6 +45988,7 @@ Senna siamea,61937210,2020-10-07,2020,10,16.5716,80.6183,Andhra Pradesh,South,re
 Senna siamea,63684227,2020-10-18,2020,10,23.6861,87.0487,West Bengal,East,research,0,0,0,0,cc-by
 Senna siamea,63942618,2020-11-01,2020,11,18.5567,73.8877,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Senna siamea,64027615,2020-09-27,2020,9,30.6428,76.8173,Punjab,North,research,0,0,0,0,cc-by-nc
+Senna siamea,64419225,2020-11-07,2020,11,22.0106,81.2359,Chhattisgarh,Central,research,0,0,0,0,cc-by
 Senna siamea,66175368,2020-12-06,2020,12,24.9986,85.4298,Bihar,East,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,66283166,2020-12-08,2020,12,19.1727,72.96,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Senna siamea,66358317,2020-12-09,2020,12,24.9986,85.4298,Bihar,East,research,0,0,0,0,cc-by-nc
@@ -46501,7 +46724,7 @@ Senna siamea,339132112,2026-02-18,2026,2,23.6798,87.674,West Bengal,East,needs_i
 Senna siamea,339143904,2026-02-18,2026,2,23.6797,87.6743,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,339187394,2025-10-30,2025,10,22.5799,78.137,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by
 Senna siamea,339236727,2026-02-19,2026,2,23.6825,87.6775,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
-Senna siamea,339597271,2026-02-21,2026,2,28.9241,77.0559,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,339597271,2026-02-21,2026,2,28.9241,77.0559,Haryana,North,casual,1,0,0,0,cc-by-nc
 Senna siamea,339754421,2026-02-22,2026,2,13.293,77.1744,Karnataka,South,research,0,0,0,0,cc-by-nc
 Senna siamea,340140506,2025-11-12,2025,11,29.9563,78.1645,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,340427227,2026-02-27,2026,2,12.2992,76.673,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -46686,6 +46909,7 @@ Senna siamea,386248492,2026-07-29,2026,7,12.8974,77.705,Karnataka,South,needs_id
 Senna siamea,386271213,2026-07-19,2026,7,18.4445,82.6681,Odisha,East,research,0,0,0,0,cc-by-nc
 Senna siamea,386527882,2026-07-30,2026,7,19.5188,85.0947,Odisha,East,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,386533149,2026-07-19,2026,7,21.1421,75.5504,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,386809177,2026-07-31,2026,7,11.1371,76.696,Tamil Nadu,South,needs_id,0,1,1,0,cc-by-nc
 Senna siamea,387165418,2026-08-01,2026,8,12.871,77.4813,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,387418815,2026-08-02,2026,8,18.5188,73.848,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Senna siamea,387531080,2026-08-02,2026,8,25.4215,81.8543,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
@@ -46870,7 +47094,6 @@ Senna siamea,415416423,2026-11-18,2026,11,23.6802,87.6752,West Bengal,East,needs
 Senna siamea,415586575,2026-11-19,2026,11,23.6759,87.6716,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,415586753,2026-11-19,2026,11,23.6759,87.6716,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,415800988,2026-11-20,2026,11,15.4745,78.4914,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by
-Senna siamea,416039690,2026-11-21,2026,11,19.237,72.9666,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,416048341,2026-11-21,2026,11,12.8606,77.4855,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,416117972,2026-11-21,2026,11,18.6549,73.8034,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Senna siamea,416235865,2026-11-22,2026,11,20.0058,73.7445,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -46889,6 +47112,12 @@ Senna siamea,419513087,2026-12-10,2026,12,12.6679,79.5422,Tamil Nadu,South,resea
 Senna siamea,419549062,2026-12-10,2026,12,17.749,73.1788,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,419970416,2026-12-13,2026,12,11.7185,78.076,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Senna siamea,419970570,2026-12-12,2026,12,25.4215,81.8543,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,419982687,2026-12-13,2026,12,25.1275,75.826,Rajasthan,West,research,0,0,0,0,cc-by-nc
+Senna siamea,420164167,2026-12-13,2026,12,12.5537,77.3655,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,420211399,2026-12-13,2026,12,13.1466,77.6946,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,420211400,2026-12-13,2026,12,13.1466,77.6946,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,420211408,2026-12-13,2026,12,13.1466,77.6946,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Senna siamea,420453515,2026-12-16,2026,12,23.699,72.5394,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Tecoma stans,147995,2012-11-02,2012,11,13.3737,77.2075,Karnataka,South,research,0,0,0,0,cc-by-nc
 Tecoma stans,799799,2014-07-23,2014,7,23.5442,87.318,West Bengal,East,research,0,0,0,0,cc-by
 Tecoma stans,1505602,2014-10-14,2014,10,22.5626,88.363,West Bengal,East,research,0,0,0,0,cc-by-nc
@@ -48308,7 +48537,7 @@ Tecoma stans,340253469,2026-02-23,2026,2,10.8007,78.7602,Tamil Nadu,South,casual
 Tecoma stans,340286636,2025-12-10,2025,12,22.8488,81.9033,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
 Tecoma stans,340410391,2026-02-27,2026,2,21.7297,79.3504,Madhya Pradesh,Central,research,0,0,0,0,cc0
 Tecoma stans,340581850,2026-02-28,2026,2,27.0108,76.8567,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
-Tecoma stans,340747526,2026-03-01,2026,3,28.9239,77.0575,Haryana,North,research,0,0,0,0,cc-by-nc
+Tecoma stans,340747526,2026-03-01,2026,3,28.9239,77.0575,Haryana,North,casual,1,0,0,0,cc-by-nc
 Tecoma stans,341060512,2026-03-02,2026,3,18.5194,73.8371,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Tecoma stans,341090314,2026-02-23,2026,2,15.5805,73.7947,Goa,West,research,0,0,0,0,cc-by-nc
 Tecoma stans,341183979,2026-03-04,2026,3,11.268,76.9581,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
@@ -48576,6 +48805,7 @@ Tecoma stans,379755610,2026-06-16,2026,6,12.9495,80.2407,Tamil Nadu,South,casual
 Tecoma stans,379938184,2026-07-02,2026,7,12.9206,77.6842,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Tecoma stans,380198208,2026-07-11,2026,7,18.4939,73.8143,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Tecoma stans,380198424,2026-07-11,2026,7,18.4938,73.8143,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Tecoma stans,380645492,2026-07-12,2026,7,21.103,81.0597,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Tecoma stans,381682463,2025-02-06,2025,2,18.2739,73.7215,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Tecoma stans,381683500,2026-07-15,2026,7,11.9581,78.4233,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Tecoma stans,382261377,2026-07-17,2026,7,13.01,80.2691,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
@@ -48859,6 +49089,16 @@ Tecoma stans,419960776,2026-12-13,2026,12,11.7207,78.0853,Tamil Nadu,South,needs
 Tecoma stans,419967946,2026-12-12,2026,12,10.5977,76.4859,Kerala,South,needs_id,0,0,0,0,cc-by
 Tecoma stans,419984281,2026-12-13,2026,12,26.1913,86.6215,Bihar,East,needs_id,0,0,0,1,cc-by-nc
 Tecoma stans,420008298,2026-12-13,2026,12,12.0959,76.4013,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420298978,2026-12-15,2026,12,11.5789,78.0495,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420319178,2026-12-13,2026,12,23.7286,92.741,Mizoram,Northeast,casual,1,0,0,0,cc-by-nc
+Tecoma stans,420568978,2026-12-17,2026,12,17.4233,78.5454,Telangana,South,needs_id,0,0,0,0,cc-by
+Tecoma stans,420583861,2026-12-17,2026,12,17.5022,78.543,Telangana,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420595874,2026-12-17,2026,12,11.5803,78.051,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420595883,2026-12-17,2026,12,11.5801,78.0506,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420714945,2026-12-18,2026,12,12.8616,77.4383,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420732967,2026-12-18,2026,12,25.1267,75.8259,Rajasthan,West,research,0,0,0,0,cc-by-nc
+Tecoma stans,420840120,2026-12-14,2026,12,22.3142,73.1871,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Tecoma stans,420862847,2026-12-19,2026,12,17.4728,78.3155,Telangana,South,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,18956133,2018-12-11,2018,12,23.0381,72.552,Gujarat,West,research,0,0,0,0,cc-by-nc
 Melaleuca viminalis,21127903,2019-03-03,2019,3,13.0709,77.5802,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,21493594,2019-03-22,2019,3,17.9348,73.651,Maharashtra,West,research,0,0,0,0,cc-by-nc
@@ -49026,7 +49266,7 @@ Melaleuca viminalis,266719660,2025-03-18,2025,3,12.4148,75.7371,Karnataka,South,
 Melaleuca viminalis,266755789,2025-03-24,2025,3,25.2012,75.8566,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Melaleuca viminalis,266872985,2014-06-06,2014,6,11.7748,78.2097,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,267332709,2025-03-28,2025,3,18.531,73.8416,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
-Melaleuca viminalis,272162562,2025-04-22,2025,4,28.9245,77.0549,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Melaleuca viminalis,272162562,2025-04-22,2025,4,28.9245,77.0549,Haryana,North,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,272200093,2025-04-22,2025,4,17.3902,78.3389,Telangana,South,casual,1,0,0,0,cc0
 Melaleuca viminalis,272887485,2025-04-25,2025,4,28.5934,77.2204,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Melaleuca viminalis,272901982,2025-04-25,2025,4,17.4295,78.4748,Telangana,South,needs_id,0,0,0,0,cc-by-nc
@@ -49211,7 +49451,7 @@ Melaleuca viminalis,344636160,2025-12-12,2025,12,12.958,77.5995,Karnataka,South,
 Melaleuca viminalis,345200597,2026-03-21,2026,3,21.0051,75.4916,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,347176191,2026-03-11,2026,3,28.6933,77.136,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
 Melaleuca viminalis,347496573,2026-03-03,2026,3,13.223,77.1896,Karnataka,South,needs_id,0,0,0,0,cc0
-Melaleuca viminalis,347507683,2026-04-05,2026,4,28.9245,77.0573,Haryana,North,needs_id,0,0,0,0,cc-by-nc
+Melaleuca viminalis,347507683,2026-04-05,2026,4,28.9245,77.0573,Haryana,North,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,348441128,2026-04-09,2026,4,17.4159,78.4077,Telangana,South,casual,1,0,0,0,cc-by-nc
 Melaleuca viminalis,348901081,2026-04-11,2026,4,27.067,93.5479,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
 Melaleuca viminalis,349667955,2026-04-14,2026,4,32.1071,76.5729,Himachal Pradesh,North,needs_id,0,0,0,0,cc-by-nc
@@ -49328,6 +49568,10 @@ Melaleuca viminalis,419968507,2026-12-13,2026,12,30.4156,79.3188,Uttarakhand,Nor
 Melaleuca viminalis,419969401,2026-12-13,2026,12,30.4189,79.3154,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Melaleuca viminalis,419969513,2026-12-13,2026,12,30.4157,79.3191,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Melaleuca viminalis,419993025,2026-12-13,2026,12,30.4103,79.3191,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
+Melaleuca viminalis,420173666,2026-12-14,2026,12,17.7485,73.1809,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Melaleuca viminalis,420583936,2026-12-17,2026,12,28.6199,77.1947,NCT of Delhi,North,needs_id,0,0,0,0,cc-by-nc
+Melaleuca viminalis,420839920,2026-12-19,2026,12,12.8619,77.4376,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Melaleuca viminalis,421007637,2026-12-20,2026,12,12.9104,77.5985,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Couroupita guianensis,1530340,2015-05-23,2015,5,12.9648,77.5952,Karnataka,South,casual,1,1,1,0,cc-by-nc
 Couroupita guianensis,2800934,2016-03-19,2016,3,13.0171,77.591,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Couroupita guianensis,2806974,2016-03-19,2016,3,13.1626,77.4597,Karnataka,South,casual,1,0,0,0,cc-by
@@ -50236,7 +50480,6 @@ Couroupita guianensis,368091254,2026-06-02,2026,6,12.9871,80.2498,Tamil Nadu,Sou
 Couroupita guianensis,368309036,2026-06-03,2026,6,13.0712,77.5795,Karnataka,South,casual,1,0,0,0,cc-by
 Couroupita guianensis,368886066,2026-06-06,2026,6,10.0757,79.0427,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Couroupita guianensis,369227027,2026-06-07,2026,6,9.9818,76.3258,Kerala,South,research,0,1,1,0,cc-by
-Couroupita guianensis,369661284,2026-06-08,2026,6,19.2149,72.968,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Couroupita guianensis,369677203,2026-06-08,2026,6,18.5403,73.8158,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Couroupita guianensis,369721824,2026-02-11,2026,2,9.9678,76.243,Kerala,South,research,0,0,0,0,cc-by-nc
 Couroupita guianensis,369768411,2026-05-15,2026,5,12.3292,75.8627,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -50259,7 +50502,7 @@ Couroupita guianensis,374169136,2026-06-20,2026,6,17.4315,78.4753,Telangana,Sout
 Couroupita guianensis,375111714,2026-06-23,2026,6,10.5055,76.2016,Kerala,South,research,0,1,1,0,cc-by-nc
 Couroupita guianensis,375162884,2026-06-25,2026,6,15.29,73.9809,Goa,West,research,0,0,0,0,cc-by-nc
 Couroupita guianensis,375476626,2026-03-14,2026,3,22.5587,88.2911,West Bengal,East,research,0,0,0,0,cc-by-nc
-Couroupita guianensis,376142009,2026-06-25,2026,6,19.073,72.899,Maharashtra,West,research,0,0,0,0,cc-by-nc
+Couroupita guianensis,376142009,2026-06-25,2026,6,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Couroupita guianensis,376185054,2026-06-28,2026,6,22.2964,88.027,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Couroupita guianensis,376220932,2026-06-28,2026,6,19.2701,72.9554,Maharashtra,West,casual,1,1,1,0,cc-by-nc
 Couroupita guianensis,376805608,2026-06-29,2026,6,18.5002,73.8297,Maharashtra,West,casual,1,0,0,0,cc-by-nc
@@ -50441,6 +50684,37 @@ Couroupita guianensis,419063584,2026-11-30,2026,11,9.9679,76.2431,Kerala,South,n
 Couroupita guianensis,419088685,2026-12-06,2026,12,12.9487,77.5668,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Couroupita guianensis,419367165,2026-12-07,2026,12,9.9676,76.2422,Kerala,South,needs_id,0,0,0,0,cc-by-nc
 Couroupita guianensis,419967085,2026-12-12,2026,12,12.3028,76.6736,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Couroupita guianensis,420211002,2026-12-11,2026,12,9.9467,76.3247,Kerala,South,research,0,0,0,0,cc-by
+Couroupita guianensis,420275345,2026-12-15,2026,12,19.0733,72.8999,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Couroupita guianensis,420276012,2026-12-15,2026,12,19.0734,72.9,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279226,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279234,2026-12-15,2026,12,19.0729,72.8989,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279235,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279268,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279274,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279280,2026-12-15,2026,12,19.0729,72.8998,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Couroupita guianensis,420279288,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279296,2026-12-15,2026,12,19.073,72.8991,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279311,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279379,2026-12-15,2026,12,19.0734,72.8998,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279549,2026-12-15,2026,12,19.0729,72.8989,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420279664,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420280234,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420280240,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420280270,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420280468,2026-12-15,2026,12,19.0729,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420288015,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420288044,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420291121,2026-12-15,2026,12,19.0728,72.9004,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420291141,2026-12-15,2026,12,19.0728,72.9003,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
+Couroupita guianensis,420330292,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420337414,2026-12-12,2026,12,22.5879,88.4155,West Bengal,East,casual,1,0,0,0,cc-by-nc
+Couroupita guianensis,420454428,2026-12-16,2026,12,8.3887,76.9781,Kerala,South,research,0,0,0,0,cc-by-nc
+Couroupita guianensis,420572639,2026-12-17,2026,12,11.9533,79.7608,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Couroupita guianensis,420578493,2026-12-15,2026,12,19.073,72.899,Maharashtra,West,casual,1,1,1,0,cc-by-nc
+Couroupita guianensis,420637679,2026-07-25,2026,7,12.8607,77.4395,Karnataka,South,research,0,0,0,0,cc-by-nc
+Couroupita guianensis,420755488,2026-12-18,2026,12,9.9665,76.241,Kerala,South,research,0,0,0,0,cc-by-nc
+Couroupita guianensis,421035644,2026-12-15,2026,12,19.0652,73.0642,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Alstonia scholaris,4605799,2010-12-30,2010,12,8.4911,76.9578,Kerala,South,research,0,0,0,0,cc-by-nc
 Alstonia scholaris,11478251,2018-04-27,2018,4,19.198,72.971,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Alstonia scholaris,17769751,2018-10-23,2018,10,21.0357,81.7695,Chhattisgarh,Central,research,0,0,0,0,cc-by-nc
@@ -50495,6 +50769,7 @@ Alstonia scholaris,61551481,2016-04-04,2016,4,12.8882,75.6877,Karnataka,South,re
 Alstonia scholaris,62090190,2020-09-26,2020,9,23.0749,70.7801,Gujarat,West,research,0,0,0,0,cc-by-nc
 Alstonia scholaris,62168542,2019-10-31,2019,10,19.3472,72.8023,Maharashtra,West,research,0,0,0,0,cc-by
 Alstonia scholaris,64348045,2020-11-06,2020,11,23.1738,86.4839,West Bengal,East,research,0,0,0,0,cc-by-nc
+Alstonia scholaris,64573746,2020-11-08,2020,11,22.0106,81.2359,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Alstonia scholaris,64663573,2019-10-03,2019,10,16.1336,73.8332,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Alstonia scholaris,64944883,2020-11-08,2020,11,26.7046,89.6096,West Bengal,East,research,0,1,0,0,cc-by
 Alstonia scholaris,65415204,2020-11-22,2020,11,17.4127,78.4653,Telangana,South,research,0,0,0,0,cc-by-nc
@@ -51049,6 +51324,7 @@ Alstonia scholaris,261935382,2025-02-16,2025,2,18.4909,73.8512,Maharashtra,West,
 Alstonia scholaris,261966730,2025-02-17,2025,2,20.7183,81.5522,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
 Alstonia scholaris,262357730,2025-02-16,2025,2,27.0427,88.4576,West Bengal,East,needs_id,0,0,0,0,cc-by
 Alstonia scholaris,262391731,2025-02-20,2025,2,28.553,77.2542,NCT of Delhi,North,research,0,0,0,0,cc-by
+Alstonia scholaris,262478364,2025-02-10,2025,2,22.0133,81.2213,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by
 Alstonia scholaris,262657419,2025-02-22,2025,2,26.8762,80.9578,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
 Alstonia scholaris,263272831,2025-02-27,2025,2,20.6104,79.8721,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Alstonia scholaris,263467409,2025-03-01,2025,3,32.7239,74.8397,Jammu and Kashmir,North,needs_id,0,0,0,0,cc-by-nc
@@ -52079,6 +52355,10 @@ Alstonia scholaris,419418254,2026-12-09,2026,12,17.7496,73.1784,Maharashtra,West
 Alstonia scholaris,419664053,2026-12-11,2026,12,22.3741,69.8403,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Alstonia scholaris,419952359,2026-12-13,2026,12,11.7178,78.0835,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Alstonia scholaris,419964854,2026-12-13,2026,12,25.1497,85.4554,Bihar,East,needs_id,0,0,0,0,cc-by-nc
+Alstonia scholaris,420283892,2026-12-15,2026,12,25.2172,85.5165,Bihar,East,needs_id,0,1,1,0,cc-by-nc
+Alstonia scholaris,420427418,2026-12-16,2026,12,26.7401,83.3646,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
+Alstonia scholaris,420435562,2026-12-16,2026,12,17.4259,78.5442,Telangana,South,casual,1,0,0,0,cc-by
+Alstonia scholaris,420772963,2026-11-27,2026,11,8.5837,77.086,Kerala,South,needs_id,0,0,0,0,cc-by
 Cordia sebestena,7374657,2017-08-06,2017,8,23.2165,72.6671,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Cordia sebestena,20989072,2018-08-25,2018,8,22.4186,69.8876,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Cordia sebestena,25100120,2019-04-15,2019,4,22.8987,72.2219,Gujarat,West,casual,1,0,0,0,cc-by-nc
@@ -52475,7 +52755,6 @@ Cordia sebestena,365384995,2026-05-24,2026,5,12.9757,77.6015,Karnataka,South,cas
 Cordia sebestena,366527619,2020-06-22,2020,6,25.1993,75.8323,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Cordia sebestena,370894903,2026-06-12,2026,6,25.596,85.1121,Bihar,East,casual,1,1,1,0,cc-by-nc
 Cordia sebestena,372566904,2026-06-17,2026,6,9.9377,78.1297,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
-Cordia sebestena,373472866,2026-06-20,2026,6,19.215,72.9679,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cordia sebestena,374000105,2026-06-21,2026,6,19.0558,73.0657,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
 Cordia sebestena,375782776,2025-06-19,2025,6,17.4415,78.3453,Telangana,South,research,0,0,0,0,cc-by-nc
 Cordia sebestena,379654854,2007-06-28,2007,6,26.8736,75.812,Rajasthan,West,research,0,0,0,0,cc-by-nc
@@ -52588,6 +52867,9 @@ Cordia sebestena,418689476,2026-12-05,2026,12,14.4396,79.9676,Andhra Pradesh,Sou
 Cordia sebestena,419252406,2026-12-08,2026,12,12.6427,80.2018,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Cordia sebestena,419257117,2026-12-08,2026,12,14.4396,79.9675,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Cordia sebestena,419813161,2026-12-12,2026,12,11.7177,78.0776,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Cordia sebestena,420586088,2026-12-17,2026,12,18.6057,73.7158,Maharashtra,West,research,0,1,1,0,cc-by-nc
+Cordia sebestena,420867036,2026-12-13,2026,12,10.1537,78.7263,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Cordia sebestena,420876690,2026-12-15,2026,12,21.5105,70.459,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
 Kigelia africana,2745490,2016-02-16,2016,2,12.9592,77.5738,Karnataka,South,research,0,0,0,0,cc-by-nc
 Kigelia africana,2806919,2016-03-20,2016,3,13.0493,77.5928,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Kigelia africana,4077319,2016-08-04,2016,8,18.557,73.8767,Maharashtra,West,research,0,0,0,0,cc-by-nc
@@ -53876,6 +54158,9 @@ Melia azedarach,417041032,2026-11-26,2026,11,27.4962,77.9324,Uttar Pradesh,North
 Melia azedarach,419065583,2026-12-07,2026,12,23.6198,84.669,Jharkhand,East,needs_id,0,0,0,0,cc-by
 Melia azedarach,419299138,2026-11-30,2026,11,29.362,79.1922,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Melia azedarach,419807153,2026-12-12,2026,12,11.7189,78.0757,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Melia azedarach,420211317,2026-12-13,2026,12,13.1491,77.6919,Karnataka,South,research,0,0,0,0,cc-by-nc
+Melia azedarach,420844708,2026-11-17,2026,11,29.3538,79.7613,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
+Melia azedarach,421056479,2023-09-14,2023,9,20.0223,73.7135,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,10856636,2018-04-13,2018,4,30.487,79.2212,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,13148738,2018-04-04,2018,4,30.4867,79.2211,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,18935106,2016-04-09,2016,4,27.0371,88.0762,West Bengal,East,research,0,0,0,0,cc-by-nc
@@ -54050,6 +54335,8 @@ Rhododendron arboreum,151798166,2023-03-21,2023,3,30.0806,80.2363,Uttarakhand,No
 Rhododendron arboreum,151905183,2023-03-22,2023,3,29.507,79.6192,Uttarakhand,North,research,0,0,0,0,cc-by
 Rhododendron arboreum,151905197,2023-03-22,2023,3,29.4557,79.4809,Uttarakhand,North,research,0,0,0,0,cc-by
 Rhododendron arboreum,151905562,2023-03-22,2023,3,29.473,79.6115,Uttarakhand,North,research,0,0,0,0,cc-by
+Rhododendron arboreum,151946399,2023-03-22,2023,3,11.3628,76.8353,Tamil Nadu,South,research,0,1,0,0,cc-by
+Rhododendron arboreum,151957992,2023-03-21,2023,3,11.4071,76.7205,Tamil Nadu,South,needs_id,0,1,0,0,cc-by
 Rhododendron arboreum,152359657,2023-02-27,2023,2,27.2699,88.7949,Sikkim,Northeast,research,0,0,0,0,cc-by-nc
 Rhododendron arboreum,152376555,2023-03-26,2023,3,29.4604,79.6558,Uttarakhand,North,needs_id,0,0,0,0,cc-by
 Rhododendron arboreum,152467796,2023-03-16,2023,3,27.0154,88.2582,West Bengal,East,research,0,0,0,0,cc-by
@@ -54511,7 +54798,6 @@ Rhododendron arboreum,360194855,2023-03-17,2023,3,30.1296,79.6193,Uttarakhand,No
 Rhododendron arboreum,360203100,2026-05-10,2026,5,27.1704,92.4592,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,360286856,2026-04-23,2026,4,27.1267,92.4542,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,360335401,2026-04-23,2026,4,27.1138,92.4364,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
-Rhododendron arboreum,361115119,2026-05-13,2026,5,30.4614,78.0957,Uttarakhand,North,research,0,0,0,0,cc-by-nc
 Rhododendron arboreum,361367142,2026-05-10,2026,5,31.0712,78.1512,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,361367715,2026-02-19,2026,2,29.4042,80.0842,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,361434970,2026-05-12,2026,5,27.1236,92.4514,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
@@ -54556,7 +54842,7 @@ Rhododendron arboreum,389258478,2025-03-06,2025,3,27.2277,88.3859,Sikkim,Northea
 Rhododendron arboreum,389895722,2026-08-09,2026,8,30.0542,79.0193,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,391414460,2026-08-15,2026,8,26.9959,88.2786,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,392610540,2026-04-27,2026,4,30.8477,78.4597,Uttarakhand,North,research,0,1,1,1,cc-by-nc
-Rhododendron arboreum,396652646,2026-06-25,2026,6,11.4049,76.8,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Rhododendron arboreum,396652646,2026-06-25,2026,6,11.4049,76.8,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Rhododendron arboreum,397121184,2026-09-04,2026,9,30.0772,80.2372,Uttarakhand,North,research,0,0,0,0,cc-by-nc
 Rhododendron arboreum,397364749,2026-09-05,2026,9,12.7956,78.3055,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Rhododendron arboreum,402315899,2012-04-04,2012,4,27.0313,88.0685,West Bengal,East,research,0,0,0,0,cc-by
@@ -54588,6 +54874,7 @@ Rhododendron arboreum,418695434,2026-04-09,2026,4,27.4629,92.1058,Arunachal Prad
 Rhododendron arboreum,419105076,2026-12-07,2026,12,11.4022,76.7362,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Rhododendron arboreum,419105133,2026-12-07,2026,12,11.4013,76.7359,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Rhododendron arboreum,419208946,2026-12-08,2026,12,25.5334,91.247,Meghalaya,Northeast,casual,1,0,0,0,cc-by-nc
+Rhododendron arboreum,420575606,2026-12-04,2026,12,27.1092,88.6524,West Bengal,East,needs_id,0,0,0,0,cc-by
 Prunus cerasoides,15909976,2018-08-14,2018,8,10.2299,77.4758,Tamil Nadu,South,casual,1,0,0,0,cc-by
 Prunus cerasoides,31402023,2018-11-14,2018,11,25.1274,94.3934,Manipur,Northeast,research,0,0,0,0,cc-by-nc
 Prunus cerasoides,54207755,2018-07-09,2018,7,30.4592,79.2777,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
@@ -54716,6 +55003,8 @@ Prunus cerasoides,419070000,2026-12-07,2026,12,25.495,92.1722,Meghalaya,Northeas
 Prunus cerasoides,419209176,2026-12-08,2026,12,25.5334,91.2469,Meghalaya,Northeast,needs_id,0,0,0,0,cc-by-nc
 Prunus cerasoides,419535739,2026-12-10,2026,12,25.6474,90.3267,Meghalaya,Northeast,research,0,0,0,0,cc-by-nc
 Prunus cerasoides,419967039,2026-12-13,2026,12,30.4154,79.3182,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
+Prunus cerasoides,420574882,2026-12-04,2026,12,27.1091,88.6524,West Bengal,East,needs_id,0,0,0,0,cc-by
+Prunus cerasoides,420575952,2026-12-04,2026,12,27.1093,88.6521,West Bengal,East,needs_id,0,0,0,0,cc-by
 Tecomella undulata,28927740,2016-11-14,2016,11,8.5353,78.038,Tamil Nadu,South,research,0,0,0,1,cc-by
 Tecomella undulata,31379818,2019-02-21,2019,2,28.0399,73.2022,Rajasthan,West,research,0,0,0,1,cc-by-nc
 Tecomella undulata,38630078,2017-03-19,2017,3,14.3124,77.7957,Andhra Pradesh,South,research,0,1,1,1,cc-by
@@ -55224,7 +55513,7 @@ Thespesia populnea,202524115,2024-02-15,2024,2,15.7381,73.7125,Maharashtra,West,
 Thespesia populnea,202532344,2024-03-15,2024,3,19.1576,72.8666,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Thespesia populnea,202940871,2024-03-17,2024,3,9.7911,76.305,Kerala,South,research,0,0,0,0,cc-by
 Thespesia populnea,203621945,2024-03-23,2024,3,13.0793,80.2883,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,204035041,2024-02-16,2024,2,26.8726,78.5639,Uttar Pradesh,North,research,0,0,0,0,cc-by-nc
+Thespesia populnea,204035041,2024-02-16,2024,2,26.8726,78.5639,Uttar Pradesh,North,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,204510560,2024-01-07,2024,1,8.4064,77.5564,Tamil Nadu,South,research,0,0,0,1,cc-by
 Thespesia populnea,205335778,2024-04-04,2024,4,12.9782,77.5961,Karnataka,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,205373223,2023-04-28,2023,4,12.9741,77.5342,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -55814,12 +56103,12 @@ Thespesia populnea,389996659,2026-08-10,2026,8,18.4745,73.9106,Maharashtra,West,
 Thespesia populnea,389998630,2026-08-10,2026,8,18.4745,73.9107,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,390213074,2026-06-24,2026,6,10.8299,72.1801,Lakshadweep,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,390215951,2026-06-24,2026,6,10.8438,72.1863,Lakshadweep,South,research,0,0,0,0,cc-by-nc
-Thespesia populnea,392016991,2026-08-17,2026,8,23.6985,72.5389,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,392016991,2026-08-17,2026,8,23.6985,72.5389,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,392037900,2026-08-17,2026,8,23.0378,72.5538,Gujarat,West,research,0,0,0,0,cc-by-nc
 Thespesia populnea,392307054,2026-08-18,2026,8,13.0367,80.2481,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,392356017,2026-08-13,2026,8,11.1153,77.3351,Tamil Nadu,South,casual,1,0,0,0,cc-by
 Thespesia populnea,393146678,2026-08-12,2026,8,11.135,77.3249,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
-Thespesia populnea,393381903,2026-08-21,2026,8,23.6988,72.5398,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,393381903,2026-08-21,2026,8,23.6988,72.5398,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,393694823,2026-08-23,2026,8,13.3079,80.33,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,394056245,2025-10-30,2025,10,9.5649,76.4213,Kerala,South,research,0,0,0,0,cc-by
 Thespesia populnea,394457319,2026-08-19,2026,8,12.9472,77.855,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -55858,11 +56147,11 @@ Thespesia populnea,402166750,2026-09-21,2026,9,8.5017,76.949,Kerala,South,resear
 Thespesia populnea,402391804,2026-09-22,2026,9,15.4939,73.9155,Goa,West,research,0,0,0,0,cc-by-nc
 Thespesia populnea,403005936,2026-09-18,2026,9,12.9207,77.6414,Karnataka,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,403298522,2026-09-25,2026,9,24.6111,73.6788,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,403332949,2026-09-25,2026,9,10.7836,78.6948,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
+Thespesia populnea,403332949,2026-09-25,2026,9,10.7836,78.6948,Tamil Nadu,South,casual,1,0,0,0,cc-by
 Thespesia populnea,404049307,2026-09-26,2026,9,11.7668,79.7924,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,404441589,2026-09-29,2026,9,11.0775,76.9886,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,404901692,2026-10-01,2026,10,18.6645,72.8619,Maharashtra,West,research,0,0,0,0,cc-by-nc
-Thespesia populnea,405415890,2026-10-03,2026,10,23.699,72.5393,Gujarat,West,research,0,0,0,0,cc-by-nc
+Thespesia populnea,405415890,2026-10-03,2026,10,23.699,72.5393,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,405444699,2026-10-03,2026,10,19.1013,74.7334,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,405503293,2026-10-03,2026,10,12.6483,80.0387,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,406026985,2026-10-05,2026,10,25.1142,75.9257,Rajasthan,West,needs_id,0,0,0,0,cc-by-nc
@@ -55872,7 +56161,7 @@ Thespesia populnea,406836610,2026-10-08,2026,10,13.0706,80.2482,Tamil Nadu,South
 Thespesia populnea,406935404,2026-10-07,2026,10,12.2513,79.5602,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,406962104,2026-10-09,2026,10,22.0195,82.1005,Chhattisgarh,Central,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,407827905,2026-10-12,2026,10,17.4274,78.5378,Telangana,South,casual,1,0,0,0,cc-by
-Thespesia populnea,408246350,2026-10-12,2026,10,23.699,72.5394,Gujarat,West,research,0,0,0,0,cc-by-nc
+Thespesia populnea,408246350,2026-10-12,2026,10,23.699,72.5394,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,408651279,2026-10-16,2026,10,11.0775,76.9887,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,408671414,2026-10-16,2026,10,10.4591,77.5091,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,408881111,2026-09-26,2026,9,12.8465,77.7764,Karnataka,South,casual,1,0,0,0,cc-by-nc
@@ -55883,7 +56172,7 @@ Thespesia populnea,410005527,2026-10-21,2026,10,12.9889,77.574,Karnataka,South,r
 Thespesia populnea,410225385,2026-10-23,2026,10,17.4268,78.5388,Telangana,South,research,0,0,0,0,cc-by
 Thespesia populnea,410239546,2026-10-21,2026,10,10.103,76.1885,Kerala,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,410291177,2026-10-06,2026,10,19.106,72.9277,Maharashtra,West,research,0,0,0,0,cc-by-nc
-Thespesia populnea,410479634,2026-10-24,2026,10,12.8432,77.7759,Karnataka,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,410479634,2026-10-24,2026,10,12.8432,77.7759,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,410529444,2026-10-24,2026,10,18.5681,73.7682,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Thespesia populnea,410824449,2026-10-11,2026,10,18.5186,73.7803,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,410824597,2026-10-11,2026,10,18.5186,73.7803,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
@@ -55893,10 +56182,10 @@ Thespesia populnea,411127777,2026-09-11,2026,9,12.6483,80.0387,Tamil Nadu,South,
 Thespesia populnea,411151392,2026-10-27,2026,10,12.8433,77.7759,Karnataka,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,411706918,2026-10-30,2026,10,10.4683,77.4702,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,411745903,2026-10-30,2026,10,12.8432,77.7757,Karnataka,South,research,0,0,0,0,cc-by-nc
-Thespesia populnea,411871047,2026-10-30,2026,10,12.8433,77.776,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,411871047,2026-10-30,2026,10,12.8433,77.776,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,411944767,2026-10-31,2026,10,28.589,77.1676,NCT of Delhi,North,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,412146180,2026-10-31,2026,10,12.93,77.4653,Karnataka,South,research,0,0,0,0,cc-by-nc
-Thespesia populnea,412718946,2026-11-01,2026,11,12.8458,77.7761,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,412718946,2026-11-01,2026,11,12.8458,77.7761,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,412764982,2026-11-04,2026,11,12.8432,77.7758,Karnataka,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,413335933,2026-11-07,2026,11,12.9183,77.6801,Karnataka,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,413535059,2026-02-15,2026,2,8.4082,77.0232,Kerala,South,needs_id,0,0,0,0,cc-by-nc
@@ -55909,28 +56198,32 @@ Thespesia populnea,416674091,2026-08-24,2026,8,12.8873,77.5628,Karnataka,South,n
 Thespesia populnea,416674321,2026-08-30,2026,8,12.8847,77.5641,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,416689680,2026-11-24,2026,11,15.0534,73.981,Goa,West,needs_id,0,0,0,0,cc-by
 Thespesia populnea,416714991,2026-11-24,2026,11,12.9328,77.6879,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,417081409,2026-11-22,2026,11,9.49,76.3835,Kerala,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,417081562,2026-11-22,2026,11,9.4893,76.3836,Kerala,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,417081965,2026-11-22,2026,11,9.5,76.3593,Kerala,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,417081409,2026-11-22,2026,11,9.49,76.3835,Kerala,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,417081562,2026-11-22,2026,11,9.4893,76.3836,Kerala,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,417081965,2026-11-22,2026,11,9.5,76.3593,Kerala,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,418011242,2026-11-24,2026,11,11.0454,76.9028,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Thespesia populnea,418014150,2026-12-01,2026,12,12.9918,80.2206,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,418552418,2026-12-04,2026,12,11.0119,76.9384,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,418552418,2026-12-04,2026,12,11.0119,76.9384,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,418664723,2026-12-05,2026,12,18.9981,72.8545,Maharashtra,West,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,418691216,2026-12-05,2026,12,18.6703,73.7579,Maharashtra,West,casual,1,0,0,0,cc-by-nc
-Thespesia populnea,418716697,2026-12-05,2026,12,12.8717,80.2171,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419390500,2025-12-26,2025,12,20.292,86.6715,Odisha,East,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419496188,2026-12-09,2026,12,17.4665,78.4254,Telangana,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419516284,2026-12-10,2026,12,12.9926,80.222,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,418716697,2026-12-05,2026,12,12.8717,80.2171,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,419390500,2025-12-26,2025,12,20.292,86.6715,Odisha,East,research,0,0,0,0,cc-by-nc
+Thespesia populnea,419496188,2026-12-09,2026,12,17.4665,78.4254,Telangana,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,419516284,2026-12-10,2026,12,12.9926,80.222,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Thespesia populnea,419547898,2026-12-10,2026,12,13.1005,77.5738,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,419654198,2026-12-10,2026,12,13.7086,79.5943,Andhra Pradesh,South,casual,1,0,0,0,cc-by-nc
 Thespesia populnea,419661591,2026-12-11,2026,12,19.0267,73.0405,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
-Thespesia populnea,419674454,2026-12-10,2026,12,15.687,73.7057,Goa,West,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,419674454,2026-12-10,2026,12,15.687,73.7057,Goa,West,research,0,0,0,0,cc-by-nc
 Thespesia populnea,419684732,2026-12-11,2026,12,11.5786,78.0485,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,419707618,2026-12-11,2026,12,11.5762,78.0517,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Thespesia populnea,419788923,2026-12-12,2026,12,8.4472,76.9812,Kerala,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419812010,2026-12-12,2026,12,11.7175,78.0774,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419971049,2026-12-11,2026,12,8.4958,78.129,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
-Thespesia populnea,419971583,2026-12-11,2026,12,8.3735,78.0658,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,419812010,2026-12-12,2026,12,11.7175,78.0774,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,419971049,2026-12-11,2026,12,8.4958,78.129,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,419971583,2026-12-11,2026,12,8.3735,78.0658,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
+Thespesia populnea,420428048,2026-12-16,2026,12,12.6569,80.178,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,420570013,2026-12-17,2026,12,17.4226,78.5454,Telangana,South,needs_id,0,0,0,0,cc-by
+Thespesia populnea,420716453,2026-12-18,2026,12,22.5259,88.3525,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
+Thespesia populnea,420840198,2026-12-19,2026,12,12.8626,77.4373,Karnataka,South,research,0,0,0,0,cc-by-nc
 Markhamia lutea,23540157,2019-04-28,2019,4,12.9569,77.7384,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Markhamia lutea,23542020,2019-04-28,2019,4,12.9569,77.7382,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Markhamia lutea,23543759,2019-04-28,2019,4,12.9569,77.7381,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -56116,7 +56409,7 @@ Markhamia lutea,419251179,2026-12-08,2026,12,12.303,76.6758,Karnataka,South,need
 Markhamia lutea,420002582,2026-12-05,2026,12,13.074,77.7237,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Firmiana colorata,1486916,2015-04-16,2015,4,19.6619,72.9809,Maharashtra,West,research,0,0,0,0,cc-by-nc
 Firmiana colorata,19697865,2018-03-24,2018,3,18.5011,73.5138,Maharashtra,West,research,0,0,0,0,cc-by-nc
-Firmiana colorata,23933325,2019-04-28,2019,4,19.2338,72.9446,Maharashtra,West,research,0,1,1,0,cc-by-nc
+Firmiana colorata,23933325,2019-04-28,2019,4,19.2373,72.9581,Maharashtra,West,research,0,1,1,0,cc-by-nc
 Firmiana colorata,26442629,2015-05-09,2015,5,13.0821,77.5769,Karnataka,South,research,0,0,0,0,cc-by
 Firmiana colorata,26443079,2015-03-31,2015,3,13.0833,77.5793,Karnataka,South,research,0,0,0,0,cc-by
 Firmiana colorata,28984444,2019-04-09,2019,4,13.0753,77.5811,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -56231,6 +56524,7 @@ Firmiana colorata,265375606,2025-03-15,2025,3,11.7787,76.4647,Karnataka,South,re
 Firmiana colorata,265670101,2025-03-15,2025,3,25.9831,91.1991,Assam,Northeast,research,0,0,0,0,cc-by-nc
 Firmiana colorata,266594979,2014-03-31,2014,3,11.7748,78.2097,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Firmiana colorata,266888443,2025-03-23,2025,3,17.4267,78.3878,Telangana,South,research,0,0,0,0,cc-by-nc
+Firmiana colorata,266890051,2025-03-25,2025,3,13.0731,77.5823,Karnataka,South,research,0,0,0,0,cc-by
 Firmiana colorata,266896284,2025-03-24,2025,3,17.3623,78.3549,Telangana,South,research,0,0,0,0,cc-by-nc
 Firmiana colorata,267461276,2025-03-29,2025,3,17.3617,78.3551,Telangana,South,research,0,0,0,0,cc-by
 Firmiana colorata,269932387,2025-04-12,2025,4,13.0732,77.5823,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -56323,6 +56617,7 @@ Firmiana colorata,409824049,2026-10-21,2026,10,17.3663,78.3653,Telangana,South,r
 Firmiana colorata,417605310,2026-11-29,2026,11,17.5417,78.4168,Telangana,South,research,0,0,0,0,cc-by
 Firmiana colorata,417673674,2026-11-29,2026,11,15.5259,73.7954,Goa,West,research,0,0,0,0,cc-by-nc
 Firmiana colorata,419439274,2026-11-30,2026,11,26.8957,92.135,Arunachal Pradesh,Northeast,needs_id,0,0,0,0,cc-by-nc
+Firmiana colorata,420616005,2026-12-17,2026,12,17.3642,78.3669,Telangana,South,research,0,1,0,0,cc-by-nc
 Millettia peguensis,21724668,2019-03-29,2019,3,18.5488,73.8249,Maharashtra,West,needs_id,0,1,1,0,cc-by-nc
 Millettia peguensis,56641699,2020-02-20,2020,2,13.0709,77.5802,Karnataka,South,casual,1,0,0,0,cc-by
 Millettia peguensis,71195939,2021-01-20,2021,1,10.5484,76.2857,Kerala,South,needs_id,0,1,1,0,cc-by-nc
@@ -56487,6 +56782,7 @@ Tabebuia heterophylla,264279859,2024-12-14,2024,12,17.414,78.484,Telangana,South
 Tabebuia heterophylla,264612490,2025-03-09,2025,3,17.4168,78.5413,Telangana,South,casual,1,0,0,0,cc-by
 Tabebuia heterophylla,264613603,2025-03-09,2025,3,17.4169,78.5415,Telangana,South,casual,1,0,0,0,cc-by
 Tabebuia heterophylla,265394862,2025-03-15,2025,3,17.8504,79.3767,Telangana,South,casual,1,0,0,0,cc-by-nc
+Tabebuia heterophylla,266891902,2025-03-25,2025,3,13.0754,77.5821,Karnataka,South,needs_id,0,0,0,0,cc-by
 Tabebuia heterophylla,268858775,2025-04-06,2025,4,18.6587,73.8018,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Tabebuia heterophylla,269808338,2025-03-27,2025,3,11.9969,79.8163,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Tabebuia heterophylla,269911154,2025-03-31,2025,3,11.9969,79.8163,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
@@ -57001,12 +57297,12 @@ Lagerstroemia indica,413760013,2026-11-09,2026,11,23.7376,92.6515,Mizoram,Northe
 Lagerstroemia indica,413760129,2026-11-09,2026,11,23.7377,92.6516,Mizoram,Northeast,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,414550635,2026-11-03,2026,11,23.4862,84.2761,Jharkhand,East,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,415258690,2026-07-01,2026,7,29.4786,79.1505,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
-Lagerstroemia indica,415566923,2026-11-19,2026,11,19.2161,72.9678,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,415588128,2026-11-19,2026,11,23.6778,87.673,West Bengal,East,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,415911559,2026-05-01,2026,5,20.4548,85.8795,Odisha,East,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,415911782,2026-05-01,2026,5,20.4548,85.8795,Odisha,East,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,418518791,2026-12-04,2026,12,18.9698,72.8073,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Lagerstroemia indica,419974983,2026-12-13,2026,12,11.7192,78.0772,Tamil Nadu,South,casual,1,0,0,0,cc-by-nc
+Lagerstroemia indica,420170853,2026-12-14,2026,12,17.7472,73.1759,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Cassia roxburghii,22596942,2017-12-09,2017,12,12.9896,80.2372,Tamil Nadu,South,research,0,0,0,0,cc-by-nc
 Cassia roxburghii,26591613,2019-06-08,2019,6,13.0757,77.5696,Karnataka,South,needs_id,0,1,1,0,cc-by-nc
 Cassia roxburghii,27794913,2019-06-28,2019,6,14.4502,75.911,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -57170,18 +57466,18 @@ Erythrina crista-galli,363262356,2026-05-17,2026,5,13.0552,77.5744,Karnataka,Sou
 Erythrina crista-galli,366302639,2026-05-17,2026,5,13.0552,77.5744,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina crista-galli,368078769,2012-02-26,2012,2,13.1663,75.8669,Karnataka,South,research,0,0,0,0,cc-by-nc
 Erythrina crista-galli,375138894,2026-06-25,2026,6,12.3075,76.593,Karnataka,South,research,0,0,0,0,cc-by-nc
-Erythrina crista-galli,397439922,2026-08-28,2026,8,12.8454,77.7758,Karnataka,South,research,0,0,0,0,cc-by-nc
+Erythrina crista-galli,397439922,2026-08-28,2026,8,12.8454,77.7758,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina crista-galli,398891160,2026-09-10,2026,9,13.1998,77.7177,Karnataka,South,research,0,0,0,0,cc-by-nc
 Erythrina crista-galli,407434409,2026-10-11,2026,10,12.9521,77.5866,Karnataka,South,research,0,0,0,0,cc-by-nc
-Erythrina crista-galli,411138386,2026-10-27,2026,10,12.8455,77.7758,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Erythrina crista-galli,411138386,2026-10-27,2026,10,12.8455,77.7758,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina crista-galli,411943506,2026-10-31,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Erythrina crista-galli,412524790,2026-11-02,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Erythrina crista-galli,412531258,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Erythrina crista-galli,412538178,2026-11-03,2026,11,12.8453,77.7756,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Erythrina crista-galli,412538178,2026-11-03,2026,11,12.8453,77.7756,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina crista-galli,412601635,2026-11-03,2026,11,12.8448,77.7761,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Erythrina crista-galli,412604934,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Erythrina crista-galli,412649161,2026-11-03,2026,11,12.8452,77.7758,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Erythrina crista-galli,412753982,2026-11-04,2026,11,12.8449,77.7755,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Erythrina crista-galli,412649161,2026-11-03,2026,11,12.8452,77.7758,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Erythrina crista-galli,412753982,2026-11-04,2026,11,12.8449,77.7755,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Wrightia tinctoria,3441200,2016-04-13,2016,4,21.1814,83.8119,Odisha,East,research,0,0,0,0,cc-by-nc
 Wrightia tinctoria,4784217,2016-12-16,2016,12,12.7489,77.295,Karnataka,South,needs_id,0,1,0,0,cc-by-nc
 Wrightia tinctoria,7118548,2017-05-07,2017,5,12.8776,77.5229,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -57356,6 +57652,7 @@ Wrightia tinctoria,152350025,2023-03-26,2023,3,17.4832,78.974,Telangana,South,re
 Wrightia tinctoria,152372570,2023-03-26,2023,3,27.11,77.6335,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,152477248,2021-04-04,2021,4,13.6363,78.4539,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,153150359,2023-04-02,2023,4,12.1676,76.6062,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,153150778,2023-03-26,2023,3,10.3458,77.2317,Tamil Nadu,South,needs_id,0,1,0,0,cc-by
 Wrightia tinctoria,153171842,2023-04-02,2023,4,8.2426,77.3349,Tamil Nadu,South,research,0,0,0,0,cc-by
 Wrightia tinctoria,153801812,2023-04-07,2023,4,17.4851,78.5242,Telangana,South,needs_id,0,0,0,0,cc-by
 Wrightia tinctoria,153899675,2023-04-08,2023,4,23.2137,77.4101,Madhya Pradesh,Central,research,0,0,0,0,cc-by
@@ -58354,6 +58651,7 @@ Wrightia tinctoria,402126367,2026-09-21,2026,9,12.7977,78.3004,Andhra Pradesh,So
 Wrightia tinctoria,402131061,2026-09-21,2026,9,12.8631,77.4379,Karnataka,South,needs_id,0,0,0,0,cc0
 Wrightia tinctoria,402194368,2026-09-12,2026,9,13.3884,79.6376,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,402396571,2026-09-22,2026,9,12.8018,78.3012,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,402651130,2026-09-19,2026,9,13.0665,77.5853,Karnataka,South,needs_id,0,0,0,0,cc-by
 Wrightia tinctoria,402651566,2026-09-23,2026,9,21.9175,77.1682,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,402975076,2026-09-04,2026,9,20.0283,73.4593,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,403177731,2026-09-25,2026,9,12.7982,78.3045,Andhra Pradesh,South,needs_id,0,0,0,0,cc-by-nc
@@ -58437,6 +58735,15 @@ Wrightia tinctoria,419272989,2022-01-02,2022,1,19.6789,73.503,Maharashtra,West,n
 Wrightia tinctoria,419795966,2026-12-12,2026,12,11.7183,78.077,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,420039602,2026-12-13,2026,12,12.9588,77.309,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Wrightia tinctoria,420121146,2026-12-13,2026,12,9.9465,77.9871,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,420449837,2026-12-15,2026,12,28.4821,77.1116,NCT of Delhi,North,research,0,1,0,0,cc-by
+Wrightia tinctoria,420477445,2026-12-15,2026,12,25.621,76.0429,Rajasthan,West,research,0,0,0,0,cc-by-nc
+Wrightia tinctoria,420564892,2026-12-17,2026,12,22.5096,84.5066,Jharkhand,East,needs_id,0,0,0,0,cc-by
+Wrightia tinctoria,420595061,2026-12-17,2026,12,11.58,78.0507,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,420615683,2026-11-26,2026,11,8.8724,77.017,Kerala,South,needs_id,0,0,0,1,cc-by
+Wrightia tinctoria,420616292,2026-12-17,2026,12,17.3657,78.3662,Telangana,South,research,0,1,0,0,cc-by-nc
+Wrightia tinctoria,420981180,2026-12-20,2026,12,12.4075,77.8355,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,420994686,2026-12-20,2026,12,12.0174,75.871,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Wrightia tinctoria,421039748,2026-12-20,2026,12,16.7515,78.1345,Telangana,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,3938754,2015-08-21,2015,8,18.5178,73.8238,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,15607846,2018-08-18,2018,8,13.0802,77.5772,Karnataka,South,research,0,0,0,0,cc-by-nc
 Ceiba pentandra,22103992,2002-02-25,2002,2,9.627,76.4282,Kerala,South,research,0,0,0,0,cc-by-nc
@@ -58599,7 +58906,7 @@ Ceiba pentandra,201224952,2024-03-03,2024,3,20.5207,76.2794,Maharashtra,West,res
 Ceiba pentandra,201489249,2024-02-10,2024,2,26.0546,76.4116,Rajasthan,West,research,0,0,0,0,cc-by-nc
 Ceiba pentandra,201646262,2024-01-14,2024,1,9.8054,76.3354,Kerala,South,research,0,0,0,0,cc-by
 Ceiba pentandra,201712098,2024-03-08,2024,3,12.9197,77.6815,Karnataka,South,research,0,0,0,0,cc-by-nc
-Ceiba pentandra,202030838,2024-03-11,2024,3,23.0383,72.5523,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,202030838,2024-03-11,2024,3,23.0383,72.5523,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,202990216,2024-03-17,2024,3,11.097,76.7291,Kerala,South,needs_id,0,0,0,0,cc-by
 Ceiba pentandra,203756827,2024-03-12,2024,3,13.0701,77.6591,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,203870039,2024-03-21,2024,3,19.0168,72.8584,Maharashtra,West,casual,1,1,0,0,cc-by
@@ -58936,8 +59243,8 @@ Ceiba pentandra,342021638,2026-02-25,2026,2,12.8444,77.7774,Karnataka,South,casu
 Ceiba pentandra,342044074,2026-03-09,2026,3,8.3165,77.4535,Tamil Nadu,South,needs_id,0,0,0,0,cc-by
 Ceiba pentandra,342379467,2026-03-11,2026,3,23.201,72.5833,Gujarat,West,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,342397889,2026-01-30,2026,1,12.8456,77.7776,Karnataka,South,casual,1,0,0,0,cc-by-nc
-Ceiba pentandra,342602029,2026-02-13,2026,2,12.8467,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,342728918,2026-03-13,2026,3,12.8465,77.7772,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,342602029,2026-02-13,2026,2,12.8467,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba pentandra,342728918,2026-03-13,2026,3,12.8465,77.7772,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,342849341,2026-03-14,2026,3,25.4766,81.8615,Uttar Pradesh,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,343066099,2026-03-15,2026,3,11.6737,78.1864,Tamil Nadu,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,343081135,2026-03-15,2026,3,12.3009,76.6665,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
@@ -58956,7 +59263,7 @@ Ceiba pentandra,350803746,2026-04-18,2026,4,11.4245,77.6925,Tamil Nadu,South,res
 Ceiba pentandra,351045883,2026-04-19,2026,4,18.5337,73.8402,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,351378297,2026-04-11,2026,4,21.0212,75.5661,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,351388957,2026-04-16,2026,4,17.4459,78.718,Telangana,South,casual,1,0,0,0,cc-by-nc
-Ceiba pentandra,351954871,2026-04-21,2026,4,12.846,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,351954871,2026-04-21,2026,4,12.846,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,351956997,2025-09-14,2025,9,12.8463,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,352245002,2026-04-23,2026,4,22.0852,77.8762,Madhya Pradesh,Central,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,352504213,2026-04-24,2026,4,12.8871,77.6973,Karnataka,South,research,0,0,0,0,cc-by-nc
@@ -59051,7 +59358,7 @@ Ceiba pentandra,391100300,2026-08-14,2026,8,17.4262,78.5443,Telangana,South,need
 Ceiba pentandra,391335234,2026-08-15,2026,8,18.2717,74.7961,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,391704912,2026-08-16,2026,8,13.1125,77.5778,Karnataka,South,research,0,0,0,0,cc-by-nc
 Ceiba pentandra,393224494,2022-12-02,2022,12,11.7889,92.7096,Andaman and Nicobar,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,394374031,2026-08-19,2026,8,12.8449,77.7773,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,394374031,2026-08-19,2026,8,12.8449,77.7773,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,394920753,2024-12-09,2024,12,11.506,92.7015,Andaman and Nicobar,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,395344951,2026-08-02,2026,8,21.0204,75.5687,Maharashtra,West,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,396335759,2026-09-01,2026,9,21.5095,70.4598,Gujarat,West,needs_id,0,0,0,0,cc-by-nc
@@ -59093,14 +59400,14 @@ Ceiba pentandra,411739713,2026-10-30,2026,10,22.5616,81.7465,Chhattisgarh,Centra
 Ceiba pentandra,411763775,2026-10-30,2026,10,19.0596,82.0265,Chhattisgarh,Central,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,411868388,2026-10-15,2026,10,12.8463,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,412215194,2026-10-30,2026,10,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,412322632,2026-10-24,2026,10,12.8459,77.7777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,412376420,2026-10-30,2026,10,12.8463,77.7771,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,412322632,2026-10-24,2026,10,12.8459,77.7777,Karnataka,South,casual,1,0,0,0,cc-by-nc
+Ceiba pentandra,412376420,2026-10-30,2026,10,12.8463,77.7771,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,412402868,2026-11-02,2026,11,29.4952,79.1328,Uttarakhand,North,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,412527831,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,412528149,2026-11-03,2026,11,12.8463,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,412546876,2026-11-03,2026,11,12.8461,77.777,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,412546876,2026-11-03,2026,11,12.8461,77.777,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,412596687,2026-11-03,2026,11,12.846,77.7769,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
-Ceiba pentandra,412597499,2026-11-03,2026,11,12.8459,77.7781,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
+Ceiba pentandra,412597499,2026-11-03,2026,11,12.8459,77.7781,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,412599444,2026-11-03,2026,11,12.8465,77.7764,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
 Ceiba pentandra,412778845,2026-11-02,2026,11,12.8462,77.7769,Karnataka,South,casual,1,0,0,0,cc-by-nc
 Ceiba pentandra,413512019,2026-11-08,2026,11,12.9357,77.6717,Karnataka,South,needs_id,0,0,0,0,cc-by-nc
