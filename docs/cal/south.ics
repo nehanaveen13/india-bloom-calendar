@@ -11,14 +11,14 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in South India this January: Hong Kong orchid tree, Wint
- er pink trumpet, Kachnar and 22 more
-DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Winter pink trum
- pet\, Kachnar\, Saptaparni\, Tree rhododendron\, Mango\, African tulip\,
+SUMMARY:Blooming in South India this January: Winter pink trumpet, Hong K
+ ong orchid tree, Saptaparni and 22 more
+DESCRIPTION:In bloom this month: Winter pink trumpet\, Hong Kong orchid t
+ ree\, Saptaparni\, Kachnar\, Tree rhododendron\, Mango\, African tulip\,
   Champak\, Portia tree\, Semal\, Scarlet cordia\, Frangipani\, Golden se
- nna\, Ashoka\, Cannonball tree\, Purple orchid tree\, Bottlebrush\, Pala
- sh\, Indian coral tree\, Copper pod\, Pink trumpet\, Wild Himalayan cher
- ry\, Parijat\, Buttercup tree\, Sausage tree.\n\nSee where: https://neha
+ nna\, Ashoka\, Purple orchid tree\, Palash\, Cannonball tree\, Bottlebru
+ sh\, Indian coral tree\, Copper pod\, Pink trumpet\, Parijat\, Wild Hima
+ layan cherry\, Buttercup tree\, Sausage tree.\n\nSee where: https://neha
  naveen13.github.io/india-bloom-calendar/#a=South&m=1
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=1
 TRANSP:TRANSPARENT
@@ -34,10 +34,10 @@ SUMMARY:Blooming in South India this February: Yellow bells, Tree rhodode
 DESCRIPTION:In bloom this month: Yellow bells\, Tree rhododendron\, Semal
  \, Sausage tree\, Pink trumpet\, Palash\, Moulmein rosewood\, Mango\, Ka
  chnar\, Indian coral tree\, Gliricidia\, Frangipani\, Buttercup tree\, A
- shoka\, Bottlebrush\, Silver trumpet\, Rohida\, Scarlet cordia\, Hong Ko
- ng orchid tree\, Jacaranda\, Pink manjack\, Golden senna\, African tulip
- \, Cannonball tree\, Amaltas\, Copper pod\, Honge\, Winter pink trumpet\
- , Pink shower\, Bonfire tree\, Neem\, Saptaparni\, Rain tree.\n\nSee whe
+ shoka\, Bottlebrush\, Silver trumpet\, Rohida\, Hong Kong orchid tree\, 
+ Scarlet cordia\, Jacaranda\, Pink manjack\, Golden senna\, African tulip
+ \, Amaltas\, Copper pod\, Winter pink trumpet\, Cannonball tree\, Honge\
+ , Pink shower\, Bonfire tree\, Saptaparni\, Neem\, Rain tree.\n\nSee whe
  re: https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=2
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=2
 TRANSP:TRANSPARENT
@@ -55,8 +55,8 @@ DESCRIPTION:In bloom this month: Silver trumpet\, Scarlet cordia\, Rohida
  ottlebrush\, Bonfire tree\, Amaltas\, Moulmein rosewood\, Frangipani\, I
  ndian coral tree\, Pink trumpet\, Ashoka\, Yellow bells\, Sausage tree\,
   Pala indigo\, Semal\, Palash\, Kachnar\, Copper pod\, Buttercup tree\, 
- Tree rhododendron\, Jarul\, Mango\, African tulip\, Kassod\, Cannonball 
- tree\, Silk floss tree.\n\nSee where: https://nehanaveen13.github.io/ind
+ Tree rhododendron\, Jarul\, Mango\, African tulip\, Silk floss tree\, Ka
+ ssod\, Cannonball tree.\n\nSee where: https://nehanaveen13.github.io/ind
  ia-bloom-calendar/#a=South&m=3
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=3
 TRANSP:TRANSPARENT
@@ -72,7 +72,7 @@ SUMMARY:Blooming in South India this April: Pala indigo, Scarlet cordia,
 DESCRIPTION:In bloom this month: Pala indigo\, Scarlet cordia\, Amaltas\,
   Jarul\, Copper pod\, Neem\, Pink manjack\, Frangipani\, Jacaranda\, Bot
  tlebrush\, Rain tree\, Gulmohar\, Java cassia\, Bonfire tree\, Pink show
- er\, Kassod\, Purple orchid tree\, Sausage tree\, Honge.\n\nSee where: h
+ er\, Purple orchid tree\, Sausage tree\, Kassod\, Honge.\n\nSee where: h
  ttps://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=4
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=4
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ SUMMARY:Blooming in South India this May: Jarul, Gulmohar, Copper pod and
   13 more
 DESCRIPTION:In bloom this month: Jarul\, Gulmohar\, Copper pod\, Java cas
  sia\, Champak\, Scarlet cordia\, Pala indigo\, Amaltas\, Frangipani\, Cr
- ape myrtle\, Kassod\, Nile tulip\, Cannonball tree\, Sausage tree\, Kada
+ ape myrtle\, Kassod\, Nile tulip\, Sausage tree\, Cannonball tree\, Kada
  mba\, Red cassia.\n\nSee where: https://nehanaveen13.github.io/india-blo
  om-calendar/#a=South&m=5
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=5
@@ -118,9 +118,9 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in South India this July: Kadamba, Red cassia, Crape myr
  tle and 13 more
 DESCRIPTION:In bloom this month: Kadamba\, Red cassia\, Crape myrtle\, Ca
- nnonball tree\, Frangipani\, Java cassia\, Silk floss tree\, Kassod\, Ni
- le tulip\, Champak\, Scarlet cordia\, Copper pod\, Gulmohar\, Purple orc
- hid tree\, Kachnar\, Portia tree.\n\nSee where: https://nehanaveen13.git
+ nnonball tree\, Frangipani\, Java cassia\, Silk floss tree\, Nile tulip\
+ , Champak\, Kassod\, Scarlet cordia\, Copper pod\, Gulmohar\, Purple orc
+ hid tree\, Portia tree\, Kachnar.\n\nSee where: https://nehanaveen13.git
  hub.io/india-bloom-calendar/#a=South&m=7
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=7
 TRANSP:TRANSPARENT
@@ -150,9 +150,9 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in South India this September: Nile tulip, African tulip
  , Silk floss tree and 13 more
 DESCRIPTION:In bloom this month: Nile tulip\, African tulip\, Silk floss 
- tree\, Kassod\, Golden senna\, Indian cork tree\, Purple orchid tree\, P
- ortia tree\, Scarlet cordia\, Cannonball tree\, Bottlebrush\, Saptaparni
- \, Parijat\, Red cassia\, Frangipani\, Pink manjack.\n\nSee where: https
+ tree\, Golden senna\, Kassod\, Indian cork tree\, Purple orchid tree\, P
+ ortia tree\, Saptaparni\, Scarlet cordia\, Bottlebrush\, Cannonball tree
+ \, Parijat\, Frangipani\, Red cassia\, Pink manjack.\n\nSee where: https
  ://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=9
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=9
 TRANSP:TRANSPARENT
@@ -166,7 +166,7 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in South India this October: Silk floss tree, Indian cor
  k tree, Golden senna and 12 more
 DESCRIPTION:In bloom this month: Silk floss tree\, Indian cork tree\, Gol
- den senna\, Nile tulip\, Cannonball tree\, Kassod\, African tulip\, Port
+ den senna\, Nile tulip\, Cannonball tree\, African tulip\, Kassod\, Port
  ia tree\, Saptaparni\, Purple orchid tree\, Parijat\, Kachnar\, Yellow b
  ells\, Scarlet cordia\, Bottlebrush.\n\nSee where: https://nehanaveen13.
  github.io/india-bloom-calendar/#a=South&m=10
@@ -183,7 +183,7 @@ SUMMARY:Blooming in South India this November: Wild Himalayan cherry, Pur
  ple orchid tree, Portia tree and 11 more
 DESCRIPTION:In bloom this month: Wild Himalayan cherry\, Purple orchid tr
  ee\, Portia tree\, Kassod\, Cannonball tree\, Golden senna\, Parijat\, S
- ilk floss tree\, Indian cork tree\, Saptaparni\, African tulip\, Nile tu
+ ilk floss tree\, Saptaparni\, Indian cork tree\, African tulip\, Nile tu
  lip\, Kachnar\, Yellow bells.\n\nSee where: https://nehanaveen13.github.
  io/india-bloom-calendar/#a=South&m=11
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=11
@@ -195,13 +195,13 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in South India this December: Winter pink trumpet, Sapta
- parni, Parijat and 12 more
-DESCRIPTION:In bloom this month: Winter pink trumpet\, Saptaparni\, Parij
- at\, Portia tree\, Wild Himalayan cherry\, Purple orchid tree\, Kachnar\
+SUMMARY:Blooming in South India this December: Saptaparni, Parijat, Winte
+ r pink trumpet and 11 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, Winter pink trump
+ et\, Portia tree\, Wild Himalayan cherry\, Purple orchid tree\, Kachnar\
  , Hong Kong orchid tree\, African tulip\, Golden senna\, Cannonball tree
- \, Tree rhododendron\, Champak\, Nile tulip\, Scarlet cordia.\n\nSee whe
- re: https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=12
+ \, Tree rhododendron\, Champak\, Nile tulip.\n\nSee where: https://nehan
+ aveen13.github.io/india-bloom-calendar/#a=South&m=12
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=South&m=12
 TRANSP:TRANSPARENT
 END:VEVENT

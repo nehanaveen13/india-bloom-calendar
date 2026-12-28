@@ -11,14 +11,14 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Bengaluru this January: Hong Kong orchid tree, Winter
-  pink trumpet, Kachnar and 17 more
-DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Winter pink trum
- pet\, Kachnar\, Palash\, Saptaparni\, African tulip\, Mango\, Yellow bel
+SUMMARY:Blooming in Bengaluru this January: Winter pink trumpet, Hong Kon
+ g orchid tree, Saptaparni and 18 more
+DESCRIPTION:In bloom this month: Winter pink trumpet\, Hong Kong orchid t
+ ree\, Saptaparni\, Palash\, Kachnar\, African tulip\, Mango\, Yellow bel
  ls\, Champak\, Portia tree\, Semal\, Scarlet cordia\, Pink trumpet\, Ash
- oka\, Bottlebrush\, Indian coral tree\, Parijat\, Frangipani\, Buttercup
-  tree\, Sausage tree.\n\nSee where: https://nehanaveen13.github.io/india
- -bloom-calendar/#a=Bengaluru&m=1
+ oka\, Bottlebrush\, Indian coral tree\, Golden senna\, Parijat\, Frangip
+ ani\, Buttercup tree\, Sausage tree.\n\nSee where: https://nehanaveen13.
+ github.io/india-bloom-calendar/#a=Bengaluru&m=1
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=1
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -32,11 +32,11 @@ SUMMARY:Blooming in Bengaluru this February: Semal, Sausage tree, Pink tr
  umpet and 27 more
 DESCRIPTION:In bloom this month: Semal\, Sausage tree\, Pink trumpet\, Pa
  lash\, Moulmein rosewood\, Mango\, Kachnar\, Indian coral tree\, Glirici
- dia\, Buttercup tree\, Ashoka\, Bottlebrush\, Scarlet cordia\, Hong Kong
-  orchid tree\, Jacaranda\, Yellow bells\, Pink manjack\, Silver trumpet\
- , Frangipani\, Golden senna\, African tulip\, Cannonball tree\, Honge\, 
- Winter pink trumpet\, Copper pod\, Pink shower\, Bonfire tree\, Neem\, S
- aptaparni\, Rain tree.\n\nSee where: https://nehanaveen13.github.io/indi
+ dia\, Buttercup tree\, Ashoka\, Bottlebrush\, Hong Kong orchid tree\, Sc
+ arlet cordia\, Jacaranda\, Yellow bells\, Pink manjack\, Silver trumpet\
+ , Frangipani\, Golden senna\, African tulip\, Winter pink trumpet\, Cann
+ onball tree\, Honge\, Copper pod\, Pink shower\, Bonfire tree\, Saptapar
+ ni\, Neem\, Rain tree.\n\nSee where: https://nehanaveen13.github.io/indi
  a-bloom-calendar/#a=Bengaluru&m=2
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=2
 TRANSP:TRANSPARENT
@@ -118,7 +118,7 @@ SUMMARY:Blooming in Bengaluru this July: Kassod, Kadamba, Red cassia and
  12 more
 DESCRIPTION:In bloom this month: Kassod\, Kadamba\, Red cassia\, Purple o
  rchid tree\, Crape myrtle\, Copper pod\, Yellow bells\, Java cassia\, Ch
- ampak\, Scarlet cordia\, Nile tulip\, Kachnar\, Portia tree\, Jarul\, Gu
+ ampak\, Scarlet cordia\, Nile tulip\, Portia tree\, Kachnar\, Jarul\, Gu
  lmohar.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calenda
  r/#a=Bengaluru&m=7
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=7
@@ -133,7 +133,7 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Bengaluru this August: Purple orchid tree, Yellow bel
  ls, Kadamba and 10 more
 DESCRIPTION:In bloom this month: Purple orchid tree\, Yellow bells\, Kada
- mba\, Kassod\, Red cassia\, Nile tulip\, Copper pod\, Silk floss tree\, 
+ mba\, Kassod\, Nile tulip\, Copper pod\, Silk floss tree\, Red cassia\, 
  Scarlet cordia\, Golden senna\, Bottlebrush\, Pink manjack\, Crape myrtl
  e.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=
  Bengaluru&m=8
@@ -150,8 +150,8 @@ SUMMARY:Blooming in Bengaluru this September: Yellow bells, Purple orchid
   tree, Nile tulip and 12 more
 DESCRIPTION:In bloom this month: Yellow bells\, Purple orchid tree\, Nile
   tulip\, Golden senna\, Silk floss tree\, African tulip\, Indian cork tr
- ee\, Portia tree\, Scarlet cordia\, Bottlebrush\, Saptaparni\, Parijat\,
-  Red cassia\, Kassod\, Pink manjack.\n\nSee where: https://nehanaveen13.
+ ee\, Portia tree\, Saptaparni\, Scarlet cordia\, Bottlebrush\, Parijat\,
+  Kassod\, Red cassia\, Pink manjack.\n\nSee where: https://nehanaveen13.
  github.io/india-bloom-calendar/#a=Bengaluru&m=9
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=9
 TRANSP:TRANSPARENT
@@ -166,7 +166,7 @@ SUMMARY:Blooming in Bengaluru this October: Silk floss tree, Indian cork
  tree, Golden senna and 11 more
 DESCRIPTION:In bloom this month: Silk floss tree\, Indian cork tree\, Gol
  den senna\, African tulip\, Purple orchid tree\, Nile tulip\, Portia tre
- e\, Yellow bells\, Saptaparni\, Parijat\, Kachnar\, Kassod\, Scarlet cor
+ e\, Saptaparni\, Yellow bells\, Parijat\, Kachnar\, Kassod\, Scarlet cor
  dia\, Bottlebrush.\n\nSee where: https://nehanaveen13.github.io/india-bl
  oom-calendar/#a=Bengaluru&m=10
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=10
@@ -181,8 +181,8 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Bengaluru this November: Portia tree, African tulip, 
  Parijat and 9 more
 DESCRIPTION:In bloom this month: Portia tree\, African tulip\, Parijat\, 
- Purple orchid tree\, Golden senna\, Saptaparni\, Silk floss tree\, Kasso
- d\, Indian cork tree\, Kachnar\, Nile tulip\, Yellow bells.\n\nSee where
+ Golden senna\, Purple orchid tree\, Saptaparni\, Silk floss tree\, India
+ n cork tree\, Kachnar\, Kassod\, Nile tulip\, Yellow bells.\n\nSee where
  : https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=11
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=11
 TRANSP:TRANSPARENT
@@ -193,13 +193,13 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Bengaluru this December: Winter pink trumpet, Saptapa
- rni, Parijat and 13 more
-DESCRIPTION:In bloom this month: Winter pink trumpet\, Saptaparni\, Parij
- at\, Portia tree\, African tulip\, Kachnar\, Hong Kong orchid tree\, Cha
- mpak\, Yellow bells\, Nile tulip\, Kassod\, Purple orchid tree\, Frangip
- ani\, Golden senna\, Palash\, Scarlet cordia.\n\nSee where: https://neha
- naveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=12
+SUMMARY:Blooming in Bengaluru this December: Saptaparni, Parijat, Winter 
+ pink trumpet and 12 more
+DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, Winter pink trump
+ et\, Portia tree\, African tulip\, Kachnar\, Hong Kong orchid tree\, Gol
+ den senna\, Yellow bells\, Champak\, Purple orchid tree\, Nile tulip\, F
+ rangipani\, Kassod\, Palash.\n\nSee where: https://nehanaveen13.github.i
+ o/india-bloom-calendar/#a=Bengaluru&m=12
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Bengaluru&m=12
 TRANSP:TRANSPARENT
 END:VEVENT

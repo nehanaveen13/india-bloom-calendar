@@ -16,9 +16,9 @@ SUMMARY:Blooming in Pune this January: Hong Kong orchid tree, Gliricidia,
 DESCRIPTION:In bloom this month: Hong Kong orchid tree\, Gliricidia\, Yel
  low bells\, Saptaparni\, Mango\, African tulip\, Champak\, Portia tree\,
   Gulmohar\, Ashoka\, Golden senna\, Semal\, Frangipani\, Buttercup tree\
- , Pink trumpet\, Kachnar\, Bottlebrush\, Palash\, Parijat\, Nile tulip\,
-  Sausage tree\, Cannonball tree.\n\nSee where: https://nehanaveen13.gith
- ub.io/india-bloom-calendar/#a=Pune&m=1
+ , Pink trumpet\, Kachnar\, Palash\, Bottlebrush\, Parijat\, Sausage tree
+ \, Purple orchid tree\, Nile tulip.\n\nSee where: https://nehanaveen13.g
+ ithub.io/india-bloom-calendar/#a=Pune&m=1
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=1
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -32,9 +32,9 @@ SUMMARY:Blooming in Pune this February: Semal, Sausage tree, Purple orchi
  d tree and 22 more
 DESCRIPTION:In bloom this month: Semal\, Sausage tree\, Purple orchid tre
  e\, Palash\, Mango\, Kachnar\, Buttercup tree\, Ashoka\, Gliricidia\, Pi
- nk trumpet\, Bottlebrush\, Silver trumpet\, Indian coral tree\, Hong Kon
- g orchid tree\, Pink manjack\, Jacaranda\, Yellow bells\, Cannonball tre
- e\, Golden senna\, Gulmohar\, Pink shower\, Neem\, Saptaparni\, Frangipa
+ nk trumpet\, Bottlebrush\, Silver trumpet\, Indian coral tree\, Pink man
+ jack\, Hong Kong orchid tree\, Jacaranda\, Yellow bells\, Cannonball tre
+ e\, Golden senna\, Gulmohar\, Pink shower\, Saptaparni\, Neem\, Frangipa
  ni\, Rain tree.\n\nSee where: https://nehanaveen13.github.io/india-bloom
  -calendar/#a=Pune&m=2
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=2
@@ -95,13 +95,13 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Pune this June: Kadamba, Gulmohar, Frangipani and 14 
+SUMMARY:Blooming in Pune this June: Kadamba, Gulmohar, Frangipani and 13 
  more
 DESCRIPTION:In bloom this month: Kadamba\, Gulmohar\, Frangipani\, Crape 
  myrtle\, Champak\, Cannonball tree\, Pala indigo\, Kassod\, Java cassia\
  , Copper pod\, Nile tulip\, Portia tree\, Jarul\, Amaltas\, Sausage tree
- \, Jacaranda\, Scarlet cordia.\n\nSee where: https://nehanaveen13.github
- .io/india-bloom-calendar/#a=Pune&m=6
+ \, Jacaranda.\n\nSee where: https://nehanaveen13.github.io/india-bloom-c
+ alendar/#a=Pune&m=6
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=6
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -140,10 +140,10 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 RRULE:FREQ=YEARLY
-SUMMARY:Blooming in Pune this September: Nile tulip, Portia tree, Golden 
- senna and 5 more
-DESCRIPTION:In bloom this month: Nile tulip\, Portia tree\, Golden senna\
- , Indian cork tree\, Saptaparni\, Parijat\, Purple orchid tree\, African
+SUMMARY:Blooming in Pune this September: Nile tulip, Portia tree, Saptapa
+ rni and 5 more
+DESCRIPTION:In bloom this month: Nile tulip\, Portia tree\, Saptaparni\, 
+ Golden senna\, Indian cork tree\, Purple orchid tree\, Parijat\, African
   tulip.\n\nSee where: https://nehanaveen13.github.io/india-bloom-calenda
  r/#a=Pune&m=9
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=9
@@ -156,11 +156,11 @@ DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Pune this October: Indian cork tree, Nile tulip, Purp
- le orchid tree and 6 more
+ le orchid tree and 7 more
 DESCRIPTION:In bloom this month: Indian cork tree\, Nile tulip\, Purple o
  rchid tree\, Golden senna\, Portia tree\, Saptaparni\, Jacaranda\, Parij
- at\, African tulip.\n\nSee where: https://nehanaveen13.github.io/india-b
- loom-calendar/#a=Pune&m=10
+ at\, African tulip\, Yellow bells.\n\nSee where: https://nehanaveen13.gi
+ thub.io/india-bloom-calendar/#a=Pune&m=10
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=10
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,8 +173,8 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Pune this November: Yellow bells, Portia tree, Golden
   senna and 9 more
 DESCRIPTION:In bloom this month: Yellow bells\, Portia tree\, Golden senn
- a\, Parijat\, Purple orchid tree\, Indian cork tree\, Nile tulip\, Bottl
- ebrush\, Saptaparni\, African tulip\, Frangipani\, Hong Kong orchid tree
+ a\, Purple orchid tree\, Parijat\, Indian cork tree\, Saptaparni\, Nile 
+ tulip\, Bottlebrush\, African tulip\, Frangipani\, Hong Kong orchid tree
  .\n\nSee where: https://nehanaveen13.github.io/india-bloom-calendar/#a=P
  une&m=11
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=11
@@ -189,8 +189,8 @@ RRULE:FREQ=YEARLY
 SUMMARY:Blooming in Pune this December: Saptaparni, Parijat, African tuli
  p and 9 more
 DESCRIPTION:In bloom this month: Saptaparni\, Parijat\, African tulip\, P
- ortia tree\, Hong Kong orchid tree\, Golden senna\, Nile tulip\, Yellow 
- bells\, Frangipani\, Bottlebrush\, Champak\, Purple orchid tree.\n\nSee 
+ ortia tree\, Hong Kong orchid tree\, Golden senna\, Yellow bells\, Frang
+ ipani\, Nile tulip\, Bottlebrush\, Champak\, Purple orchid tree.\n\nSee 
  where: https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=12
 URL:https://nehanaveen13.github.io/india-bloom-calendar/#a=Pune&m=12
 TRANSP:TRANSPARENT
